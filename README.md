@@ -29,6 +29,30 @@ environment as applicable. Never paste keys into chat or source code.
 
 Copy `.env.example` to `backend/.env` for local runs and fill values there.
 
+### API key rotation (auto-detect, 0..n keys)
+
+Just add keys — the backend auto-detects how many exist and rotates them.
+First key uses the base name; the 2nd and beyond use suffix `_n-1`:
+
+```
+GEMINI_API_KEY=...        # 1st Gemini key
+GEMINI_API_KEY_1=...      # 2nd
+GEMINI_API_KEY_2=...      # 3rd
+GROQ_API_KEY=...          # 1st Groq key
+GROQ_API_KEY_1=...        # 2nd
+GOOGLE_MAPS_API_KEY=...   # same scheme for Maps
+GOOGLE_MAPS_API_KEY_1=...
+APP_SHARED_SECRET=...     # single, no rotation
+```
+
+Requests rotate round-robin. On a quota/auth error (429/401/403) that key
+is parked (quota 5 min, auth 1 h) and the request fails over to the next
+key; it only errors when every key is exhausted. Gaps in numbering are
+tolerated, duplicates ignored. `GET /api/v1/health` reports pool sizes as
+`gemini_keys` / `groq_keys` / `maps_keys` (counts only, never values).
+On Vercel, add each key as its own Environment Variable with exactly
+these names, then redeploy.
+
 ## Run locally
 
 ```bash
@@ -85,5 +109,5 @@ Local APK build (optional, needs Flutter + Android SDK + JDK 17):
 - Backend LIVE on Vercel: https://pakistani-panorama-api-imtiazahmad54544-8406s-projects.vercel.app
   - Verified: GET /api/v1/health -> 200 (89 bundled / 101 total places), POST /api/v1/installs -> token, POST /api/v1/chat predefined Q&A -> local_qa answer without Groq.
   - Serverless entry: api/index.py + [tool.vercel] entrypoint in pyproject.toml; SQLite seeded in /tmp from data/catalog.gz.b64.part* (ephemeral; catalogue reseeds per cold start).
-  - Add these env vars in Vercel project settings (values never in code): GEMINI_API_KEY, GROQ_API_KEY, GOOGLE_MAPS_API_KEY, APP_SHARED_SECRET. Optional: GEMINI_MODEL, GROQ_MODEL. Until added, recognize/chat-AI return honest config errors; health/places/Q&A work.
+  - Add these env vars in Vercel project settings (values never in code): GEMINI_API_KEY (+ GEMINI_API_KEY_1, _2, ... for rotation), GROQ_API_KEY (+ _1, _2, ...), GOOGLE_MAPS_API_KEY (+ _1, ...), APP_SHARED_SECRET. Optional: GEMINI_MODEL, GROQ_MODEL. Until added, recognize/chat-AI return honest config errors; health/places/Q&A work.
 - APK: GitHub Actions workflow .github/workflows/build-apk.yml builds on push to main / manual dispatch with backend URL defaulting to the Vercel URL above. Repo creation via GitHub App is blocked (403 Resource not accessible by integration); create empty public repo `pakistani-panorama` in browser, then push this project.

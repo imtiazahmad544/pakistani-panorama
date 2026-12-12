@@ -173,54 +173,81 @@ def reconcile_recognition(raw: dict[str, Any], session: Session) -> RecognitionR
     )
 
 
-def call_gemini_recognize(image_bytes: bytes, mime_type: str) -> dict[str, Any]:
-    """Call Google Gemini multimodal model with timeout and retry."""
-    if not settings.gemini_api_key.strip():
+def call_gemini_recognize(image_bytes: bytes, mime_type: str, pool=None) -> dict[str, Any]:
+    """Call Gemini with key-pool rotation.
+
+    Keys auto-detected from GEMINI_API_KEY, GEMINI_API_KEY_1, _2, ...
+    Round-robin per request; on quota/auth error that key is parked and
+    the next key is tried within the same request. Only when every key
+    is exhausted does the caller see an honest error.
+    """
+    from .key_pool import classify_key_error
+
+    pool = pool if pool is not None else settings.gemini_key_pool
+    if not pool.configured:
         raise APIError(
             503,
             "recognition_unavailable",
             "Image recognition is not configured on this server (missing GEMINI_API_KEY).",
         )
 
-    client = genai.Client(
-        api_key=settings.gemini_api_key,
-        http_options=types.HttpOptions(timeout=int(settings.provider_timeout_seconds * 1000)),
-    )
+    candidates = pool.candidates()
+    if not candidates:
+        raise APIError(
+            429,
+            "rate_limited",
+            "All Gemini recognition keys are temporarily resting (quota). "
+            "Please try again later or search manually.",
+        )
 
     last_exc: Exception | None = None
-    for attempt in range(2):
-        try:
-            resp = client.models.generate_content(
-                model=settings.gemini_model,
-                contents=[types.Part.from_bytes(data=image_bytes, mime_type=mime_type)],
-                config=types.GenerateContentConfig(
-                    system_instruction=GEMINI_SYSTEM_INSTRUCTION,
-                    temperature=0.1,
-                    response_mime_type="application/json",
-                    response_schema=RESPONSE_SCHEMA,
-                ),
-            )
-            return parse_recognition_json(resp.text or "")
-        except APIError:
-            raise
-        except Exception as exc:
-            last_exc = exc
-            msg = str(exc).lower()
-            if "429" in msg or "quota" in msg or "resource_exhausted" in msg:
-                raise APIError(
-                    429,
-                    "rate_limited",
-                    "Gemini recognition quota temporarily reached. Please try again later or search manually.",
-                ) from exc
-            if "api key" in msg or "401" in msg or "403" in msg:
-                raise APIError(
-                    503,
-                    "recognition_unavailable",
-                    "Image recognition service credentials are invalid or restricted.",
-                ) from exc
-            if attempt == 0:
-                time.sleep(0.8)
+    last_kind: str | None = None
+    for index, key in candidates:
+        client = genai.Client(
+            api_key=key,
+            http_options=types.HttpOptions(
+                timeout=int(settings.provider_timeout_seconds * 1000)
+            ),
+        )
+        for attempt in range(2):
+            try:
+                resp = client.models.generate_content(
+                    model=settings.gemini_model,
+                    contents=[types.Part.from_bytes(data=image_bytes, mime_type=mime_type)],
+                    config=types.GenerateContentConfig(
+                        system_instruction=GEMINI_SYSTEM_INSTRUCTION,
+                        temperature=0.1,
+                        response_mime_type="application/json",
+                        response_schema=RESPONSE_SCHEMA,
+                    ),
+                )
+                return parse_recognition_json(resp.text or "")
+            except APIError:
+                raise
+            except Exception as exc:
+                last_exc = exc
+                last_kind = classify_key_error(exc)
+                if last_kind is not None:
+                    pool.park(index, last_kind)
+                    break  # fail over to next key
+                if attempt == 0:
+                    time.sleep(0.8)
+                # transient error after retry: try next key if any
 
+    if last_kind == "quota":
+        raise APIError(
+            429,
+            "rate_limited",
+            "Gemini recognition quota reached on all configured keys. "
+            "Please try again later or search manually.",
+        )
+    if last_kind == "auth":
+        raise APIError(
+            503,
+            "recognition_unavailable",
+            "Image recognition service credentials are invalid or restricted "
+            "on all configured keys.",
+        )
     raise APIError(
         502,
         "provider_error",

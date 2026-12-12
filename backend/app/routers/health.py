@@ -23,6 +23,9 @@ def get_health(session: Session = Depends(get_session)) -> HealthResponse:
         dataset_version=dataset_version,
         bundled_count=bundled_count,
         total_count=len(places),
-        gemini_configured=bool(settings.gemini_api_key.strip()),
-        groq_configured=bool(settings.groq_api_key.strip()),
+        gemini_configured=settings.gemini_key_pool.configured,
+        groq_configured=settings.groq_key_pool.configured,
+        gemini_keys=settings.gemini_key_pool.count,
+        groq_keys=settings.groq_key_pool.count,
+        maps_keys=settings.maps_key_pool.count,
     )

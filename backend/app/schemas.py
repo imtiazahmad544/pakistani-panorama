@@ -39,6 +39,10 @@ class HealthResponse(BaseModel):
     total_count: int
     gemini_configured: bool
     groq_configured: bool
+    # Auto-detected API key pool sizes (counts only, never values)
+    gemini_keys: int = 0
+    groq_keys: int = 0
+    maps_keys: int = 0
 
 
 class InstallRequest(BaseModel):

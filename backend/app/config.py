@@ -43,6 +43,32 @@ class Settings(BaseSettings):
     provider_timeout_seconds: float = 25.0
     cors_origins: str = "*"
 
+    # --- API key pools (auto-detected rotation) ---------------------------
+    # First key: GEMINI_API_KEY; 2nd and beyond: GEMINI_API_KEY_1, _2, ...
+    # Same scheme for GROQ_API_KEY and GOOGLE_MAPS_API_KEY. Add as many
+    # as you like (0..n); the pool detects them automatically.
+    def _pool(self, name: str, base_env: str, base_value: str):
+        from .services.key_pool import get_pool
+
+        return get_pool(
+            name,
+            base_env,
+            fallback_value=base_value,
+            env_files=(BACKEND_DIR / ".env", ROOT_DIR / ".env"),
+        )
+
+    @property
+    def gemini_key_pool(self):
+        return self._pool("gemini", "GEMINI_API_KEY", self.gemini_api_key)
+
+    @property
+    def groq_key_pool(self):
+        return self._pool("groq", "GROQ_API_KEY", self.groq_api_key)
+
+    @property
+    def maps_key_pool(self):
+        return self._pool("maps", "GOOGLE_MAPS_API_KEY", self.google_maps_api_key)
+
     @property
     def cors_origin_list(self) -> list[str]:
         raw = self.cors_origins.strip()

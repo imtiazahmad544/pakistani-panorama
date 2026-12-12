@@ -78,79 +78,134 @@ def build_messages(
     return msgs
 
 
-def _get_groq_client() -> Groq:
-    if not settings.groq_api_key.strip():
-        raise APIError(
-            503,
-            "chat_unavailable",
-            "AI Heritage Guide is not configured on this server (missing GROQ_API_KEY).",
-        )
+def _get_groq_client(key: str) -> Groq:
     return Groq(
-        api_key=settings.groq_api_key,
+        api_key=key,
         timeout=settings.provider_timeout_seconds,
         max_retries=1,
     )
 
 
-def _map_groq_error(exc: Exception) -> APIError:
-    msg = str(exc).lower()
-    if "429" in msg or "rate" in msg or "quota" in msg:
+def _resolve_pool(pool):
+    pool = pool if pool is not None else settings.groq_key_pool
+    if not pool.configured:
+        raise APIError(
+            503,
+            "chat_unavailable",
+            "AI Heritage Guide is not configured on this server (missing GROQ_API_KEY).",
+        )
+    candidates = pool.candidates()
+    if not candidates:
+        raise APIError(
+            429,
+            "rate_limited",
+            "All AI Heritage Guide keys are temporarily resting (rate limits). "
+            "Try the suggested Q&A questions.",
+        )
+    return pool, candidates
+
+
+def _map_groq_error(exc: Exception, *, all_keys: bool = False) -> APIError:
+    from .key_pool import classify_key_error
+
+    kind = classify_key_error(exc)
+    if kind == "quota":
+        suffix = " on all configured keys" if all_keys else ""
         return APIError(
             429,
             "rate_limited",
-            "The AI Heritage Guide is resting due to rate limits. Try the suggested Q&A questions.",
+            f"The AI Heritage Guide is resting due to rate limits{suffix}. "
+            "Try the suggested Q&A questions.",
         )
-    if "401" in msg or "403" in msg or "api key" in msg:
+    if kind == "auth":
+        suffix = " on all configured keys" if all_keys else ""
         return APIError(
             503,
             "chat_unavailable",
-            "AI Heritage Guide credentials are invalid or unavailable.",
+            f"AI Heritage Guide credentials are invalid or unavailable{suffix}.",
         )
     return APIError(502, "provider_error", f"AI Heritage Guide failed: {exc}")
 
 
-def complete_groq_answer(messages: list[dict[str, str]]) -> str:
-    client = _get_groq_client()
+def complete_groq_answer(messages: list[dict[str, str]], pool=None) -> str:
+    """Groq completion with key-pool rotation.
+
+    Keys auto-detected from GROQ_API_KEY, GROQ_API_KEY_1, _2, ...
+    Round-robin per request; quota/auth errors park that key and fail
+    over to the next within the same request.
+    """
+    from .key_pool import classify_key_error
+
+    pool, candidates = _resolve_pool(pool)
     last_exc: Exception | None = None
-    for attempt in range(2):
+    last_kind: str | None = None
+    for index, key in candidates:
+        client = _get_groq_client(key)
+        for attempt in range(2):
+            try:
+                resp = client.chat.completions.create(
+                    model=settings.groq_model,
+                    messages=messages,
+                    temperature=0.4,
+                    max_tokens=220,
+                    stream=False,
+                )
+                text = (resp.choices[0].message.content or "").strip()
+                if not text:
+                    return "I am not sure about that right now. Please try asking about a Pakistani heritage site."
+                return text
+            except APIError:
+                raise
+            except Exception as exc:
+                last_exc = exc
+                last_kind = classify_key_error(exc)
+                if last_kind is not None:
+                    pool.park(index, last_kind)
+                    break  # fail over to next key
+                if attempt == 0:
+                    time.sleep(0.6)
+    raise _map_groq_error(
+        last_exc or RuntimeError("Unknown Groq error"),
+        all_keys=last_kind is not None,
+    )
+
+
+def stream_groq_answer(messages: list[dict[str, str]], pool=None) -> Iterator[str]:
+    """Streaming Groq answer; failover only before the first chunk."""
+    from .key_pool import classify_key_error
+
+    pool, candidates = _resolve_pool(pool)
+    last_exc: Exception | None = None
+    last_kind: str | None = None
+    for index, key in candidates:
+        client = _get_groq_client(key)
+        yielded = False
         try:
-            resp = client.chat.completions.create(
+            stream = client.chat.completions.create(
                 model=settings.groq_model,
                 messages=messages,
                 temperature=0.4,
                 max_tokens=220,
-                stream=False,
+                stream=True,
             )
-            text = (resp.choices[0].message.content or "").strip()
-            if not text:
-                return "I am not sure about that right now. Please try asking about a Pakistani heritage site."
-            return text
+            for chunk in stream:
+                delta = chunk.choices[0].delta.content if chunk.choices else None
+                if delta:
+                    yielded = True
+                    yield delta
+            return
         except APIError:
             raise
         except Exception as exc:
             last_exc = exc
-            if "429" in str(exc).lower() or "401" in str(exc).lower():
-                raise _map_groq_error(exc) from exc
-            if attempt == 0:
-                time.sleep(0.6)
-    raise _map_groq_error(last_exc or RuntimeError("Unknown Groq error"))
-
-
-def stream_groq_answer(messages: list[dict[str, str]]) -> Iterator[str]:
-    client = _get_groq_client()
-    try:
-        stream = client.chat.completions.create(
-            model=settings.groq_model,
-            messages=messages,
-            temperature=0.4,
-            max_tokens=220,
-            stream=True,
-        )
-        for chunk in stream:
-            delta = chunk.choices[0].delta.content if chunk.choices else None
-            if delta:
-                yield delta
-    except APIError:
-        raise
-    except Exception as exc:
-        raise _map_groq_error(exc) from exc
+            last_kind = classify_key_error(exc)
+            if last_kind is not None:
+                pool.park(index, last_kind)
+                if yielded:
+                    raise _map_groq_error(exc) from exc
+                continue  # fail over to next key
+            raise _map_groq_error(exc) from exc
+    raise _map_groq_error(
+        last_exc or RuntimeError("Unknown Groq error"),
+        all_keys=last_kind is not None,
+    )
