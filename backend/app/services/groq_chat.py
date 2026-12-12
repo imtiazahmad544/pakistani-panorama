@@ -147,7 +147,7 @@ def complete_groq_answer(messages: list[dict[str, str]], pool=None) -> str:
                     model=settings.groq_model,
                     messages=messages,
                     temperature=0.4,
-                    max_completion_tokens=800,
+                    max_completion_tokens=1600,
                     extra_body={"reasoning_effort": "low"},
                     stream=False,
                 )
@@ -186,7 +186,7 @@ def stream_groq_answer(messages: list[dict[str, str]], pool=None) -> Iterator[st
                 model=settings.groq_model,
                 messages=messages,
                 temperature=0.4,
-                max_completion_tokens=800,
+                max_completion_tokens=1600,
                 extra_body={"reasoning_effort": "low"},
                 stream=True,
             )
