@@ -22,6 +22,7 @@ path = "."
 package = "com.pakistanipanorama.app"
 min_sdk_version = 24
 target_sdk_version = 35
+adaptive_icon_background = "#0F4C3A"
 
 [tool.flet.android.permission]
 "android.permission.INTERNET" = true
@@ -30,6 +31,3 @@ target_sdk_version = 35
 "android.permission.ACCESS_FINE_LOCATION" = true
 "android.permission.ACCESS_COARSE_LOCATION" = true
 "android.permission.READ_MEDIA_IMAGES" = true
-
-[tool.flet.android.adaptive_icon_background]
-color = "#0F4C3A"
