@@ -24,18 +24,22 @@ jobs:
           python-version: "3.12"
 
       - name: Set up Java 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: "temurin"
           java-version: "17"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
+      # NOTE: android-actions/setup-android@v3 failed fast on run #1.
+      # GitHub's ubuntu runners already ship the Android SDK
+      # (ANDROID_HOME=/usr/local/lib/android/sdk) with cmdline-tools,
+      # so use that directly instead of reinstalling it.
       - name: Accept Android SDK licenses & install build tools
         run: |
-          yes | sdkmanager --licenses || true
-          sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+          echo "ANDROID_HOME=${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          SDKMANAGER="${ANDROID_HOME:-/usr/local/lib/android/sdk}/cmdline-tools/latest/bin/sdkmanager"
+          ls -l "$SDKMANAGER"
+          yes | "$SDKMANAGER" --licenses || true
+          "$SDKMANAGER" "platform-tools" "platforms;android-34" "build-tools;34.0.0"
 
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
