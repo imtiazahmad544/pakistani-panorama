@@ -1,0 +1,80 @@
+{
+  "id": "rohtas-fort",
+  "slug": "rohtas-fort",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": true,
+  "name_en": "Rohtas Fort (Qila Rohtas)",
+  "name_ur": "قلعہ روہتاس",
+  "aliases": [
+    "qila rohtas",
+    "rohtas jhelum",
+    "sohail gate"
+  ],
+  "city_en": "Jhelum",
+  "city_ur": "جہلم",
+  "province": "Punjab",
+  "latitude": 32.9642,
+  "longitude": 73.5758,
+  "categories": [
+    "fort",
+    "suri",
+    "unesco"
+  ],
+  "era_en": "Suri Era",
+  "era_ur": "سوری دور",
+  "built_period": "1541–1548",
+  "builder_en": "Sher Shah Suri (engineered by Todar Mal Khatri)",
+  "builder_ur": "شیر شاہ سوری (نگرانی: ٹوڈر مل کھتری)",
+  "architecture_style_en": "16th-century Afghan-Islamic military fortification",
+  "architecture_style_ur": "سولہویں صدی کا مضبوط عسکری قلعہ",
+  "material_en": "Ashlar sandstone masonry with massive bastions and 12 gateways",
+  "material_ur": "تراشیدہ ریتلا پتھر، برج اور 12 دروازے",
+  "famous_for_en": "Its colossal 4-km defensive wall, 68 bastions, and monumental gates like Sohail Gate.",
+  "famous_for_ur": "4 کلومیٹر طویل مضبوط فصیل، 68 برجوں اور سہیل دروازے جیسے عظیم ابواب کے لیے مشہور۔",
+  "summary_en": "Built by Sher Shah Suri in the 1540s near Jhelum, Rohtas Fort is an undefeated UNESCO World Heritage fortress.",
+  "summary_ur": "1540 کی دہائی میں شیر شاہ سوری کا تعمیر کردہ قلعہ روہتاس جہلم کے قریب واقع یونیسکو عالمی ورثہ ہے۔",
+  "description_en": "Strategically positioned along the Kahan River gorge to guard against the return of Humayun and subdue local tribes, Rohtas Fort combines Turkish, Afghan, and Subcontinental military architecture on an immense scale.",
+  "description_ur": "دفاعی لحاظ سے انتہائی اہم مقام پر قائم اس قلعے کی فصیلیں اور 12 دروازے آج بھی اپنی اصل حالت میں حیران کن ہیں۔",
+  "facts_en": [
+    "Inscribed on the UNESCO World Heritage List in 1997.",
+    "Never taken by storm in military battle.",
+    "Boasts 12 monumental gates including Sohail Gate, Kabuli Gate, and Khawas Khani Gate."
+  ],
+  "facts_ur": [
+    "1997 میں یونیسکو عالمی ورثہ قرار دیا گیا۔",
+    "تاریخ میں کبھی کسی عسکری حملے سے فتح نہیں ہو سکا۔",
+    "قلعے میں سہیل اور کابلی سمیت 12 بڑے دروازے ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Rohtas Fort (Qila Rohtas) in Jhelum, Punjab. Built during 1541–1548 under Sher Shah Suri (engineered by Todar Mal Khatri), it represents 16th-century Afghan-Islamic military fortification. Built by Sher Shah Suri in the 1540s near Jhelum, Rohtas Fort is an undefeated UNESCO World Heritage fortress. Its colossal 4-km defensive wall, 68 bastions, and monumental gates like Sohail Gate.",
+  "audio_script_ur": "جہلم، Punjab میں واقع قلعہ روہتاس میں خوش آمدید۔ یہ 1541–1548 کے دوران شیر شاہ سوری (نگرانی: ٹوڈر مل کھتری) کے عہد میں تعمیر ہوا اور سولہویں صدی کا مضبوط عسکری قلعہ کا شاہکار ہے۔ 1540 کی دہائی میں شیر شاہ سوری کا تعمیر کردہ قلعہ روہتاس جہلم کے قریب واقع یونیسکو عالمی ورثہ ہے۔ 4 کلومیٹر طویل مضبوط فصیل، 68 برجوں اور سہیل دروازے جیسے عظیم ابواب کے لیے مشہور۔",
+  "timings_en": "Open daily during daylight hours; allow 2–3 hours to explore.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے؛ سیر کے لیے 2 سے 3 گھنٹے درکار ہیں۔",
+  "ticket_en": "Ticketed UNESCO site (local/foreign rates differ; verify at gate).",
+  "ticket_ur": "داخلہ ٹکٹ لاگو ہے (مقامی و غیر ملکی نرخ مختلف؛ گیٹ پر تصدیق کریں)۔",
+  "how_to_reach_en": "Off GT Road near Dina (approx. 16 km northwest of Jhelum, 2 hours from Islamabad/Lahore).",
+  "how_to_reach_ur": "جی ٹی روڈ پر دینہ کے قریب، جہلم سے تقریباً 16 کلومیٹر شمال مغرب میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daylight hours; allow 2–3 hours to explore. | Ticket: Ticketed UNESCO site (local/foreign rates differ; verify at gate). | How to reach: Off GT Road near Dina (approx. 16 km northwest of Jhelum, 2 hours from Islamabad/Lahore).",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا رہتا ہے؛ سیر کے لیے 2 سے 3 گھنٹے درکار ہیں۔ | ٹکٹ: داخلہ ٹکٹ لاگو ہے (مقامی و غیر ملکی نرخ مختلف؛ گیٹ پر تصدیق کریں)۔ | رسائی: جی ٹی روڈ پر دینہ کے قریب، جہلم سے تقریباً 16 کلومیٹر شمال مغرب میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Rohtas Fort (Qila Rohtas)",
+      "caption_ur": "قلعہ روہتاس کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/list/586/",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

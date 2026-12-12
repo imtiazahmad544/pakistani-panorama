@@ -1,0 +1,78 @@
+{
+  "id": "sethi-house",
+  "slug": "sethi-house",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Sethi House Museum",
+  "name_ur": "سیٹھی ہاؤس میوزیم",
+  "aliases": [
+    "sethi mohallah",
+    "sethi haveli peshawar"
+  ],
+  "city_en": "Peshawar",
+  "city_ur": "پشاور",
+  "province": "Khyber Pakhtunkhwa",
+  "latitude": 34.0072,
+  "longitude": 71.5789,
+  "categories": [
+    "palace",
+    "haveli"
+  ],
+  "era_en": "Late 19th Century Merchant Heritage",
+  "era_ur": "انیسویں صدی کی تجارتی حویلی",
+  "built_period": "1882–1884",
+  "builder_en": "Karim Bukhsh Sethi",
+  "builder_ur": "کریم بخش سیٹھی",
+  "architecture_style_en": "Peshawari Central-Asian merchant haveli",
+  "architecture_style_ur": "پشاوری اور وسطی ایشیائی طرز کی حویلی",
+  "material_en": "Carved deodar wood, stained glass, brickwork, and stucco murals",
+  "material_ur": "منقش دیودار لکڑی، رنگین شیشے، اینٹیں اور نقاشی",
+  "famous_for_en": "Exquisite wooden latticework (jharokas), painted ceilings (naqashi), and underground cooling tahkhanas.",
+  "famous_for_ur": "لکڑی کے نفیس جھروکوں، منقش چھتوں اور گرمیوں کے زیرِ زمین تہہ خانوں کے لیے مشہور۔",
+  "summary_en": "Tucked in Mohallah Sethian in old Peshawar, Sethi House showcases the cosmopolitan timber-and-brick mansions of Central Asian caravan merchants.",
+  "summary_ur": "اندرون پشاور کے محلہ سیٹھیاں میں واقع سیٹھی ہاؤس وسطی ایشیا سے تجارت کرنے والے سیٹھی خاندان کی شاندار حویلی ہے۔",
+  "description_en": "Now a provincial museum, the haveli features multi-storey carved deodar balconies, stained-glass ventilators, subterranean summer rooms cooled by windcatchers, and decorative fountains.",
+  "description_ur": "اب یہ عمارت صوبائی عجائب گھر ہے جہاں دیودار کی لکڑی کی جالیاں، رنگین شیشے، فوارے اور تہہ خانے پشاور کی قدیم معاشرت کی عکاسی کرتے ہیں۔",
+  "facts_en": [
+    "Built in 1884 by the prominent Sethi trading family.",
+    "Inspired by Bukhara and Samarkand residential courtyards.",
+    "Acquired by the KP government and opened as a heritage museum."
+  ],
+  "facts_ur": [
+    "1884 میں معروف تاجر سیٹھی خاندان نے تعمیر کی۔",
+    "بخارا اور سمرقند کے طرزِ رہائش سے متاثر ڈیزائن ہے۔",
+    "خیبر پختونخوا حکومت نے اسے خرید کر میوزیم بنا دیا ہے۔"
+  ],
+  "audio_script_en": "Welcome to Sethi House Museum in Peshawar, Khyber Pakhtunkhwa. Built during 1882–1884 under Karim Bukhsh Sethi, it represents Peshawari Central-Asian merchant haveli. Tucked in Mohallah Sethian in old Peshawar, Sethi House showcases the cosmopolitan timber-and-brick mansions of Central Asian caravan merchants. Exquisite wooden latticework (jharokas), painted ceilings (naqashi), and underground cooling tahkhanas.",
+  "audio_script_ur": "پشاور، Khyber Pakhtunkhwa میں واقع سیٹھی ہاؤس میوزیم میں خوش آمدید۔ یہ 1882–1884 کے دوران کریم بخش سیٹھی کے عہد میں تعمیر ہوا اور پشاوری اور وسطی ایشیائی طرز کی حویلی کا شاہکار ہے۔ اندرون پشاور کے محلہ سیٹھیاں میں واقع سیٹھی ہاؤس وسطی ایشیا سے تجارت کرنے والے سیٹھی خاندان کی شاندار حویلی ہے۔ لکڑی کے نفیس جھروکوں، منقش چھتوں اور گرمیوں کے زیرِ زمین تہہ خانوں کے لیے مشہور۔",
+  "timings_en": "Open daytime; check weekly closing days locally.",
+  "timings_ur": "دن کے اوقات میں کھلا رہتا ہے؛ ہفتہ وار تعطیل مقامی طور پر معلوم کریں۔",
+  "ticket_en": "Nominal museum entry fee; verify at gate.",
+  "ticket_ur": "معمولی میوزیم ٹکٹ؛ گیٹ پر معلوم کریں۔",
+  "how_to_reach_en": "In Mohallah Sethian near Gor Khattree and Qissa Khwani Bazaar, Peshawar.",
+  "how_to_reach_ur": "اندرون پشاور میں گور گٹھڑی اور قصہ خوانی بازار کے قریب محلہ سیٹھیاں میں واقع۔",
+  "visiting_notes_en": "Timings: Open daytime; check weekly closing days locally. | Ticket: Nominal museum entry fee; verify at gate. | How to reach: In Mohallah Sethian near Gor Khattree and Qissa Khwani Bazaar, Peshawar.",
+  "visiting_notes_ur": "اوقات: دن کے اوقات میں کھلا رہتا ہے؛ ہفتہ وار تعطیل مقامی طور پر معلوم کریں۔ | ٹکٹ: معمولی میوزیم ٹکٹ؛ گیٹ پر معلوم کریں۔ | رسائی: اندرون پشاور میں گور گٹھڑی اور قصہ خوانی بازار کے قریب محلہ سیٹھیاں میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "palace",
+      "caption_en": "Architectural plate of Sethi House Museum",
+      "caption_ur": "سیٹھی ہاؤس میوزیم کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

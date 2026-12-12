@@ -1,0 +1,79 @@
+{
+  "id": "minar-e-pakistan",
+  "slug": "minar-e-pakistan",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Minar-e-Pakistan",
+  "name_ur": "مینارِ پاکستان",
+  "aliases": [
+    "yadgar",
+    "iqbal park",
+    "qarardad e pakistan"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.5925,
+  "longitude": 74.3095,
+  "categories": [
+    "monument",
+    "modern-heritage"
+  ],
+  "era_en": "Modern Heritage",
+  "era_ur": "جدید قومی ورثہ",
+  "built_period": "1960–1968",
+  "builder_en": "Designed by architect Nasreddin Murat-Khan",
+  "builder_ur": "معمار نصرالدین مراد خان کا ڈیزائن کردہ",
+  "architecture_style_en": "Blend of Mughal, Islamic, and modernist tower architecture",
+  "architecture_style_ur": "مغل، اسلامی اور جدید طرزِ تعمیر کا امتزاج",
+  "material_en": "Reinforced concrete clad in marble and sandstone",
+  "material_ur": "کنکریٹ، سنگِ مرمر اور سرخ پتھر",
+  "famous_for_en": "Marks the site in Iqbal Park where the Lahore Resolution was passed on 23 March 1940.",
+  "famous_for_ur": "گریٹر اقبال پارک میں 23 مارچ 1940 کی قراردادِ لاہور کی تاریخی یادگار۔",
+  "summary_en": "Rising 62 metres above Greater Iqbal Park, Minar-e-Pakistan commemorates the historic 1940 Lahore Resolution.",
+  "summary_ur": "گریٹر اقبال پارک میں 62 میٹر بلند مینارِ پاکستان 1940 کی قراردادِ لاہور کی یاد میں تعمیر کیا گیا۔",
+  "description_en": "Set on a five-pointed star base symbolizing Pakistan's foundation, the tower unfolds like petals before rising into a dome, surrounded by landscaped lawns and fountains.",
+  "description_ur": "پانچ کونوں والے ستارے کی بنیاد پر کھڑا یہ مینار کھلتی ہوئی کلی کی صورت میں اوپر اٹھتا ہے اور اس کے اطراف خوبصورت باغات ہیں۔",
+  "facts_en": [
+    "Foundation stone laid on 23 March 1960; completed in October 1968.",
+    "Inscribed with the text of the Lahore Resolution and Quranic verses.",
+    "Stands roughly 62 metres tall inside Greater Iqbal Park."
+  ],
+  "facts_ur": [
+    "سنگِ بنیاد 23 مارچ 1960 کو رکھا گیا اور 1968 میں مکمل ہوا۔",
+    "بنیاد پر قراردادِ لاہور کا متن مختلف زبانوں میں کندہ ہے۔",
+    "گریٹر اقبال پارک میں تقریباً 62 میٹر بلندی رکھتا ہے۔"
+  ],
+  "audio_script_en": "Welcome to Minar-e-Pakistan in Lahore, Punjab. Built during 1960–1968 under Designed by architect Nasreddin Murat-Khan, it represents Blend of Mughal, Islamic, and modernist tower architecture. Rising 62 metres above Greater Iqbal Park, Minar-e-Pakistan commemorates the historic 1940 Lahore Resolution. Marks the site in Iqbal Park where the Lahore Resolution was passed on 23 March 1940.",
+  "audio_script_ur": "لاہور، Punjab میں واقع مینارِ پاکستان میں خوش آمدید۔ یہ 1960–1968 کے دوران معمار نصرالدین مراد خان کا ڈیزائن کردہ کے عہد میں تعمیر ہوا اور مغل، اسلامی اور جدید طرزِ تعمیر کا امتزاج کا شاہکار ہے۔ گریٹر اقبال پارک میں 62 میٹر بلند مینارِ پاکستان 1940 کی قراردادِ لاہور کی یاد میں تعمیر کیا گیا۔ گریٹر اقبال پارک میں 23 مارچ 1940 کی قراردادِ لاہور کی تاریخی یادگار۔",
+  "timings_en": "Greater Iqbal Park is open daily; tower gallery access depends on local management.",
+  "timings_ur": "گریٹر اقبال پارک روزانہ کھلا رہتا ہے؛ مینار کے اندرونی حصے تک رسائی مقامی انتظام پر منحصر ہے۔",
+  "ticket_en": "Park entry nominal or free; verify tower/parking fees locally.",
+  "ticket_ur": "پارک میں داخلہ مفت یا معمولی فیس کے ساتھ؛ مقامی طور پر تصدیق کریں۔",
+  "how_to_reach_en": "North of Walled City Lahore near Azadi Chowk Metrobus station.",
+  "how_to_reach_ur": "آزادی چوک میٹرو اسٹیشن اور بادشاہی مسجد کے قریب گریٹر اقبال پارک میں واقع۔",
+  "visiting_notes_en": "Timings: Greater Iqbal Park is open daily; tower gallery access depends on local management. | Ticket: Park entry nominal or free; verify tower/parking fees locally. | How to reach: North of Walled City Lahore near Azadi Chowk Metrobus station.",
+  "visiting_notes_ur": "اوقات: گریٹر اقبال پارک روزانہ کھلا رہتا ہے؛ مینار کے اندرونی حصے تک رسائی مقامی انتظام پر منحصر ہے۔ | ٹکٹ: پارک میں داخلہ مفت یا معمولی فیس کے ساتھ؛ مقامی طور پر تصدیق کریں۔ | رسائی: آزادی چوک میٹرو اسٹیشن اور بادشاہی مسجد کے قریب گریٹر اقبال پارک میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "monument",
+      "caption_en": "Architectural plate of Minar-e-Pakistan",
+      "caption_ur": "مینارِ پاکستان کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

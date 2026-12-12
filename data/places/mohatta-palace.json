@@ -1,0 +1,78 @@
+{
+  "id": "mohatta-palace",
+  "slug": "mohatta-palace",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Mohatta Palace Museum",
+  "name_ur": "موہٹہ پیلس میوزیم",
+  "aliases": [
+    "mohatta palace karachi",
+    "fatima jinnah palace"
+  ],
+  "city_en": "Karachi",
+  "city_ur": "کراچی",
+  "province": "Sindh",
+  "latitude": 24.8141,
+  "longitude": 67.0327,
+  "categories": [
+    "palace",
+    "colonial"
+  ],
+  "era_en": "Early 20th Century Heritage",
+  "era_ur": "ابتدائی بیسویں صدی کا ورثہ",
+  "built_period": "1927",
+  "builder_en": "Shivratan Chandraratan Mohatta (architect Agha Ahmed Hussain)",
+  "builder_ur": "شیورتن موہٹہ (معمار آغا احمد حسین)",
+  "architecture_style_en": "Anglo-Mughal / Rajputana summer palace",
+  "architecture_style_ur": "راجپوتانہ اور مغل طرزِ تعمیر کا محل",
+  "material_en": "Pink Jodhpur sandstone and local yellow Gizri stone",
+  "material_ur": "جودھپور کا گلابی پتھر اور مقامی زرد گزری پتھر",
+  "famous_for_en": "Striped pink-and-yellow stone palace in Clifton, later residence of Fatima Jinnah and now an acclaimed museum.",
+  "famous_for_ur": "کلفٹن میں گلابی اور زرد پتھر کا شاندار محل جو مادرِ ملت فاطمہ جناح کی رہائش گاہ اور اب عجائب گھر ہے۔",
+  "summary_en": "Built in 1927 in Clifton, Karachi, Mohatta Palace now serves as a premier museum of art, heritage, and regional textiles.",
+  "summary_ur": "1927 میں کلفٹن کراچی میں تعمیر ہونے والا موہٹہ پیلس اب فن و ثقافت کا ممتاز عجائب گھر ہے۔",
+  "description_en": "Crowned by nine stone cupolas and ornate chhatris, the palace housed Pakistan's Ministry of Foreign Affairs after 1947 and later became the residence of Mohtarma Fatima Jinnah.",
+  "description_ur": "نو گنبدی چھتریوں والا یہ محل قیامِ پاکستان کے بعد وزارتِ خارجہ اور بعد میں محترمہ فاطمہ جناح کی رہائش گاہ رہا۔",
+  "facts_en": [
+    "Completed in 1927 by architect Agha Ahmed Hussain.",
+    "Built using alternating bands of pink Jodhpur stone and yellow Gizri limestone.",
+    "Operated as a public museum with rotating exhibitions since 1999."
+  ],
+  "facts_ur": [
+    "1927 میں معمار آغا احمد حسین نے مکمل کیا۔",
+    "گلابی اور زرد پتھروں کی تہوں سے خوبصورت امتزاج بنایا گیا۔",
+    "1999 سے باقاعدہ عوامی عجائب گھر کے طور پر فعال ہے۔"
+  ],
+  "audio_script_en": "Welcome to Mohatta Palace Museum in Karachi, Sindh. Built during 1927 under Shivratan Chandraratan Mohatta (architect Agha Ahmed Hussain), it represents Anglo-Mughal / Rajputana summer palace. Built in 1927 in Clifton, Karachi, Mohatta Palace now serves as a premier museum of art, heritage, and regional textiles. Striped pink-and-yellow stone palace in Clifton, later residence of Fatima Jinnah and now an acclaimed museum.",
+  "audio_script_ur": "کراچی، Sindh میں واقع موہٹہ پیلس میوزیم میں خوش آمدید۔ یہ 1927 کے دوران شیورتن موہٹہ (معمار آغا احمد حسین) کے عہد میں تعمیر ہوا اور راجپوتانہ اور مغل طرزِ تعمیر کا محل کا شاہکار ہے۔ 1927 میں کلفٹن کراچی میں تعمیر ہونے والا موہٹہ پیلس اب فن و ثقافت کا ممتاز عجائب گھر ہے۔ کلفٹن میں گلابی اور زرد پتھر کا شاندار محل جو مادرِ ملت فاطمہ جناح کی رہائش گاہ اور اب عجائب گھر ہے۔",
+  "timings_en": "Typically open Tuesday–Sunday daytime; closed Mondays (verify exhibition schedule locally).",
+  "timings_ur": "عموماً منگل سے اتوار کھلا رہتا ہے اور پیر کو بند ہوتا ہے؛ اوقات مقامی طور پر معلوم کریں۔",
+  "ticket_en": "Ticketed museum (verify current admission fee at gate).",
+  "ticket_ur": "میوزیم ٹکٹ لاگو ہے؛ گیٹ پر نرخ معلوم کریں۔",
+  "how_to_reach_en": "On Hatim Alvi Road, Clifton Block 5, Karachi.",
+  "how_to_reach_ur": "کلفٹن بلاک 5، حاتم علوی روڈ کراچی پر واقع۔",
+  "visiting_notes_en": "Timings: Typically open Tuesday–Sunday daytime; closed Mondays (verify exhibition schedule locally). | Ticket: Ticketed museum (verify current admission fee at gate). | How to reach: On Hatim Alvi Road, Clifton Block 5, Karachi.",
+  "visiting_notes_ur": "اوقات: عموماً منگل سے اتوار کھلا رہتا ہے اور پیر کو بند ہوتا ہے؛ اوقات مقامی طور پر معلوم کریں۔ | ٹکٹ: میوزیم ٹکٹ لاگو ہے؛ گیٹ پر نرخ معلوم کریں۔ | رسائی: کلفٹن بلاک 5، حاتم علوی روڈ کراچی پر واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "palace",
+      "caption_en": "Architectural plate of Mohatta Palace Museum",
+      "caption_ur": "موہٹہ پیلس میوزیم کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

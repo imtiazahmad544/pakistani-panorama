@@ -1,0 +1,78 @@
+{
+  "id": "tomb-of-malik-ayaz",
+  "slug": "tomb-of-malik-ayaz",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Tomb of Malik Ayaz",
+  "name_ur": "مقبرہ ملک ایاز",
+  "aliases": [
+    "malik ayaz lahore",
+    "rang mahal tomb"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.5803,
+  "longitude": 74.3164,
+  "categories": [
+    "tomb",
+    "ghaznavid"
+  ],
+  "era_en": "11th Century Ghaznavid Era",
+  "era_ur": "گیارہویں صدی کا غزنوی دور",
+  "built_period": "11th century (modern marble shrine reconstructed later)",
+  "builder_en": "Ghaznavid Lahore administration",
+  "builder_ur": "غزنوی عہد کا لاہور (جدید مزار بعد میں تعمیر ہوا)",
+  "architecture_style_en": "Compact urban domed tomb inside Rang Mahal",
+  "architecture_style_ur": "اندرون لاہور رنگ محل میں واقع تاریخی مقبرہ",
+  "material_en": "Marble and brick masonry",
+  "material_ur": "سنگِ مرمر اور اینٹیں",
+  "famous_for_en": "Resting place of Malik Ayaz, first Muslim governor of Lahore under Sultan Mahmud of Ghazni.",
+  "famous_for_ur": "سلطان محمود غزنوی کے دور میں لاہور کے پہلے مسلم گورنر ملک ایاز کی آخری آرام گاہ۔",
+  "summary_en": "Inside Rang Mahal in Lahore's Walled City lies Malik Ayaz, celebrated 11th-century governor who rebuilt Lahore's walls.",
+  "summary_ur": "اندرون لاہور کے رنگ محل چوک میں گیارہویں صدی کے معروف گورنر ملک ایاز مدفون ہیں۔",
+  "description_en": "Immortalized in Persian literature and Allama Iqbal's poetry ('Ek hi saf mein khare ho gaye Mahmud o Ayaz'), Malik Ayaz governed Lahore from 1021 until his death in 1041.",
+  "description_ur": "اقبال کے مشہور شعر 'ایک ہی صف میں کھڑے ہو گئے محمود و ایاز' کی نسبت سے معروف ملک ایاز نے 1021 سے 1041 تک لاہور کی تعمیر و ترقی میں اہم کردار ادا کیا۔",
+  "facts_en": [
+    "Malik Ayaz served as Governor of Lahore from 1021 to 1041 CE.",
+    "Credited with rebuilding Lahore's masonry fortifications after early Ghaznavid campaigns.",
+    "Sits in a small courtyard off Chowk Rang Mahal inside the Walled City."
+  ],
+  "facts_ur": [
+    "ملک ایاز 1021 سے 1041 عیسوی تک لاہور کے گورنر رہے۔",
+    "لاہور کی فصیل اور شہری آبادی کی ازسرِ نو تعمیر انہی سے منسوب ہے۔",
+    "اندرون لاہور میں چوک رنگ محل کے اندر ایک احاطے میں واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Tomb of Malik Ayaz in Lahore, Punjab. Built during 11th century (modern marble shrine reconstructed later) under Ghaznavid Lahore administration, it represents Compact urban domed tomb inside Rang Mahal. Inside Rang Mahal in Lahore's Walled City lies Malik Ayaz, celebrated 11th-century governor who rebuilt Lahore's walls. Resting place of Malik Ayaz, first Muslim governor of Lahore under Sultan Mahmud of Ghazni.",
+  "audio_script_ur": "لاہور، Punjab میں واقع مقبرہ ملک ایاز میں خوش آمدید۔ یہ 11th century (modern marble shrine reconstructed later) کے دوران غزنوی عہد کا لاہور (جدید مزار بعد میں تعمیر ہوا) کے عہد میں تعمیر ہوا اور اندرون لاہور رنگ محل میں واقع تاریخی مقبرہ کا شاہکار ہے۔ اندرون لاہور کے رنگ محل چوک میں گیارہویں صدی کے معروف گورنر ملک ایاز مدفون ہیں۔ سلطان محمود غزنوی کے دور میں لاہور کے پہلے مسلم گورنر ملک ایاز کی آخری آرام گاہ۔",
+  "timings_en": "Open daily during daytime.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "At Chowk Rang Mahal inside Walled City Lahore.",
+  "how_to_reach_ur": "اندرون لاہور چوک رنگ محل میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daytime. | Ticket: Free entry. | How to reach: At Chowk Rang Mahal inside Walled City Lahore.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا رہتا ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: اندرون لاہور چوک رنگ محل میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Tomb of Malik Ayaz",
+      "caption_ur": "مقبرہ ملک ایاز کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

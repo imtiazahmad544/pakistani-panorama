@@ -1,0 +1,80 @@
+{
+  "id": "mohenjo-daro",
+  "slug": "mohenjo-daro",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": true,
+  "name_en": "Mohenjo-daro",
+  "name_ur": "موہنجوداڑو",
+  "aliases": [
+    "mohenjodaro",
+    "mound of the dead",
+    "indus valley"
+  ],
+  "city_en": "Larkana",
+  "city_ur": "لاڑکانہ",
+  "province": "Sindh",
+  "latitude": 27.3292,
+  "longitude": 68.1389,
+  "categories": [
+    "archaeology",
+    "indus",
+    "unesco"
+  ],
+  "era_en": "Indus Valley Civilization (Bronze Age)",
+  "era_ur": "وادیِ سندھ کی تہذیب (کانسی کا دور)",
+  "built_period": "c. 2500–1900 BCE",
+  "builder_en": "Urban planners of the Indus Valley Civilization",
+  "builder_ur": "وادیِ سندھ کی قدیم تہذیب کے معمار",
+  "architecture_style_en": "Grid-planned Bronze Age metropolis with covered drainage",
+  "architecture_style_ur": "منظم شہری منصوبہ بندی، پختہ نالیاں اور عظیم حمام",
+  "material_en": "Baked mud bricks of standardized 4:2:1 ratios and bitumen waterproofing",
+  "material_ur": "مخصوص تناسب کی پختہ اینٹیں اور رال کی تہہ",
+  "famous_for_en": "The Great Bath, Granary, Priest-King sculpture, and one of humanity's earliest planned cities.",
+  "famous_for_ur": "عظیم حمام (گریٹ باتھ)، اناج گھر اور دنیا کے قدیم ترین منظم شہروں میں سے ایک۔",
+  "summary_en": "Built around 2500 BCE in Sindh, Mohenjo-daro is the flagship UNESCO World Heritage city of the Indus Valley Civilization.",
+  "summary_ur": "تقریباً 2500 قبل مسیح میں آباد ہونے والا موہنجوداڑو وادیِ سندھ کی تہذیب کا عظیم ترین اور یونیسکو عالمی ورثہ شہر ہے۔",
+  "description_en": "Rising on an artificial brick citadel and an expansive lower town, Mohenjo-daro pioneered standardized baked bricks, multi-storey courtyard houses, covered street drains, and the waterproofed Great Bath.",
+  "description_ur": "قلعہ نما بالائی حصے اور منظم زیریں شہر پر مشتمل موہنجوداڑو میں پکی سڑکیں، ڈھکی ہوئی نالیاں اور عظیم حمام آج بھی قدیم انجینئرنگ کا ثبوت ہیں۔",
+  "facts_en": [
+    "Flourished around 2500–1900 BCE alongside ancient Egypt and Mesopotamia.",
+    "Inscribed on the UNESCO World Heritage List in 1980.",
+    "Site museum exhibits seals, weights, jewellery, and replicas of the Priest-King."
+  ],
+  "facts_ur": [
+    "2500 تا 1900 قبل مسیح میں قدیم مصر اور میسوپوٹیمیا کے ہم عصر پروان چڑھا۔",
+    "1980 میں یونیسکو عالمی ورثہ میں شامل ہوا۔",
+    "ملحقہ میوزیم میں قدیم مہریں، باٹ اور زیورات محفوظ ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Mohenjo-daro in Larkana, Sindh. Built during c. 2500–1900 BCE under Urban planners of the Indus Valley Civilization, it represents Grid-planned Bronze Age metropolis with covered drainage. Built around 2500 BCE in Sindh, Mohenjo-daro is the flagship UNESCO World Heritage city of the Indus Valley Civilization. The Great Bath, Granary, Priest-King sculpture, and one of humanity's earliest planned cities.",
+  "audio_script_ur": "لاڑکانہ، Sindh میں واقع موہنجوداڑو میں خوش آمدید۔ یہ c. 2500–1900 BCE کے دوران وادیِ سندھ کی قدیم تہذیب کے معمار کے عہد میں تعمیر ہوا اور منظم شہری منصوبہ بندی، پختہ نالیاں اور عظیم حمام کا شاہکار ہے۔ تقریباً 2500 قبل مسیح میں آباد ہونے والا موہنجوداڑو وادیِ سندھ کی تہذیب کا عظیم ترین اور یونیسکو عالمی ورثہ شہر ہے۔ عظیم حمام (گریٹ باتھ)، اناج گھر اور دنیا کے قدیم ترین منظم شہروں میں سے ایک۔",
+  "timings_en": "Open daily during daylight hours; best visited October–March due to extreme summer heat.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا؛ گرمی کی شدت کے باعث اکتوبر تا مارچ بہترین موسم ہے۔",
+  "ticket_en": "Ticketed UNESCO site and museum (verify local/foreign rates at counter).",
+  "ticket_ur": "ٹکٹ لاگو ہے (مقامی و غیر ملکی نرخ کاؤنٹر پر معلوم کریں)۔",
+  "how_to_reach_en": "About 28 km south of Larkana near Dokri; accessible by road, railway (Mohenjo-daro/Dokri), or Larkana/Mohenjo-daro airport.",
+  "how_to_reach_ur": "لاڑکانہ سے تقریباً 28 کلومیٹر جنوب میں ڈوکری کے قریب سڑک یا ریل کے ذریعے۔",
+  "visiting_notes_en": "Timings: Open daily during daylight hours; best visited October–March due to extreme summer heat. | Ticket: Ticketed UNESCO site and museum (verify local/foreign rates at counter). | How to reach: About 28 km south of Larkana near Dokri; accessible by road, railway (Mohenjo-daro/Dokri), or Larkana/Mohenjo-daro airport.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا؛ گرمی کی شدت کے باعث اکتوبر تا مارچ بہترین موسم ہے۔ | ٹکٹ: ٹکٹ لاگو ہے (مقامی و غیر ملکی نرخ کاؤنٹر پر معلوم کریں)۔ | رسائی: لاڑکانہ سے تقریباً 28 کلومیٹر جنوب میں ڈوکری کے قریب سڑک یا ریل کے ذریعے۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "archaeology",
+      "caption_en": "Architectural plate of Mohenjo-daro",
+      "caption_ur": "موہنجوداڑو کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/list/138/",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

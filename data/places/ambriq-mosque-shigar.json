@@ -1,0 +1,78 @@
+{
+  "id": "ambriq-mosque-shigar",
+  "slug": "ambriq-mosque-shigar",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Amburiq Mosque",
+  "name_ur": "امبوریق مسجد شگر",
+  "aliases": [
+    "amburiq masjid",
+    "shigar wooden mosque"
+  ],
+  "city_en": "Shigar",
+  "city_ur": "شگر",
+  "province": "Gilgit-Baltistan",
+  "latitude": 35.4244,
+  "longitude": 75.7478,
+  "categories": [
+    "mosque",
+    "mountain-heritage"
+  ],
+  "era_en": "14th Century Balti Heritage",
+  "era_ur": "چودہویں صدی کا بلتی ورثہ",
+  "built_period": "c. 14th century",
+  "builder_en": "Attributed to Mir Sayyid Ali Hamadani's era with Kashmiri artisans",
+  "builder_ur": "حضرت سید علی ہمدانی کے عہد میں کشمیری کاریگروں کی تعمیر",
+  "architecture_style_en": "Timber-cribbage and mud-brick Balti mosque",
+  "architecture_style_ur": "لکڑی اور مٹی سے بنی قدیم بلتی مسجد",
+  "material_en": "Cedar timber beams, mud plaster, and carved wooden veranda",
+  "material_ur": "دیودار لکڑی، مٹی کا پلستر اور منقش برآمدہ",
+  "famous_for_en": "UNESCO Asia-Pacific Award-winning 14th-century wooden mosque in Shigar Valley.",
+  "famous_for_ur": "وادیِ شگر میں چودہویں صدی کی یونیسکو ایوارڈ یافتہ قدیم لکڑی کی مسجد۔",
+  "summary_en": "Standing near Shigar Fort, Amburiq Mosque is one of Baltistan's oldest mosques and a UNESCO-recognized conservation jewel.",
+  "summary_ur": "شگر قلعہ کے قریب واقع امبوریق مسجد بلتستان کی قدیم ترین مساجد میں شامل اور یونیسکو تحفظِ ورثہ ایوارڈ یافتہ ہے۔",
+  "description_en": "Saved from structural collapse by community-led conservation, its carved deodar portico and intimate prayer room preserve centuries-old Balti wood artistry.",
+  "description_ur": "مقامی برادری کے تعاون سے محفوظ کی جانے والی اس مسجد کا دیودار برآمدہ اور منقش لکڑی صدیوں پرانا فن پیش کرتے ہیں۔",
+  "facts_en": [
+    "Built in the 14th century using Kashmiri-Balti timber joinery.",
+    "Awarded the UNESCO Asia-Pacific Heritage Award of Merit in 2005.",
+    "Houses a small community museum room beside the prayer hall."
+  ],
+  "facts_ur": [
+    "چودہویں صدی میں کشمیری اور بلتی لکڑی سازی کے فن سے تعمیر ہوئی۔",
+    "2005 میں یونیسکو ایشیا پیسیفک تحفظِ ورثہ ایوارڈ حاصل کیا۔",
+    "شگر فورٹ کے بالکل قریب واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Amburiq Mosque in Shigar, Gilgit-Baltistan. Built during c. 14th century under Attributed to Mir Sayyid Ali Hamadani's era with Kashmiri artisans, it represents Timber-cribbage and mud-brick Balti mosque. Standing near Shigar Fort, Amburiq Mosque is one of Baltistan's oldest mosques and a UNESCO-recognized conservation jewel. UNESCO Asia-Pacific Award-winning 14th-century wooden mosque in Shigar Valley.",
+  "audio_script_ur": "شگر، Gilgit-Baltistan میں واقع امبوریق مسجد شگر میں خوش آمدید۔ یہ c. 14th century کے دوران حضرت سید علی ہمدانی کے عہد میں کشمیری کاریگروں کی تعمیر کے عہد میں تعمیر ہوا اور لکڑی اور مٹی سے بنی قدیم بلتی مسجد کا شاہکار ہے۔ شگر قلعہ کے قریب واقع امبوریق مسجد بلتستان کی قدیم ترین مساجد میں شامل اور یونیسکو تحفظِ ورثہ ایوارڈ یافتہ ہے۔ وادیِ شگر میں چودہویں صدی کی یونیسکو ایوارڈ یافتہ قدیم لکڑی کی مسجد۔",
+  "timings_en": "Open daily during daytime.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلی رہتی ہے۔",
+  "ticket_en": "Free or voluntary community donation.",
+  "ticket_ur": "داخلہ مفت یا رضاکارانہ عطیہ۔",
+  "how_to_reach_en": "In Amburiq village near Shigar Fort, ~32 km north of Skardu.",
+  "how_to_reach_ur": "سکردو سے تقریباً 32 کلومیٹر شمال میں شگر قلعہ کے قریب واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daytime. | Ticket: Free or voluntary community donation. | How to reach: In Amburiq village near Shigar Fort, ~32 km north of Skardu.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلی رہتی ہے۔ | ٹکٹ: داخلہ مفت یا رضاکارانہ عطیہ۔ | رسائی: سکردو سے تقریباً 32 کلومیٹر شمال میں شگر قلعہ کے قریب واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "mosque",
+      "caption_en": "Architectural plate of Amburiq Mosque",
+      "caption_ur": "امبوریق مسجد شگر کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

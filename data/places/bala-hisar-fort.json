@@ -1,0 +1,79 @@
+{
+  "id": "bala-hisar-fort",
+  "slug": "bala-hisar-fort",
+  "pack_id": "kp-gandhara",
+  "bundled": false,
+  "unesco": false,
+  "name_en": "Bala Hisar Fort",
+  "name_ur": "قلعہ بالا حصار پشاور",
+  "aliases": [
+    "bala hisar peshawar",
+    "sumeragarh"
+  ],
+  "city_en": "Peshawar",
+  "city_ur": "پشاور",
+  "province": "Khyber Pakhtunkhwa",
+  "latitude": 34.0119,
+  "longitude": 71.5694,
+  "categories": [
+    "fort",
+    "durrani",
+    "sikh"
+  ],
+  "era_en": "Durrani, Sikh & Modern Eras (atop ancient mound)",
+  "era_ur": "درانی، سکھ اور جدید ادوار",
+  "built_period": "1747–1834 (ancient mound referenced by Xuanzang in 7th century CE)",
+  "builder_en": "Ahmad Shah Durrani / Taimur Shah Durrani; rebuilt 1834 by Hari Singh Nalwa",
+  "builder_ur": "احمد شاہ درانی اور تیمور شاہ درانی؛ 1834 میں سکھ عہد میں تعمیرِ نو",
+  "architecture_style_en": "Elevated red-brick citadel overlooking old Peshawar",
+  "architecture_style_ur": "بلند ٹیلے پر سرخ اینٹوں کا مضبوط قلعہ",
+  "material_en": "Kiln-baked red bricks and thick terraced battlements",
+  "material_ur": "پکی سرخ اینٹیں اور مضبوط فصیلیں",
+  "famous_for_en": "Towering brick fortress overlooking Peshawar city, serving as Frontier Corps headquarters with a heritage museum inside.",
+  "famous_for_ur": "پشاور شہر کے اوپر ایستادہ بلند سرخ قلعہ جو اس وقت فرنٹیئر کور کا ہیڈکوارٹر اور میوزیم رکھتا ہے۔",
+  "summary_en": "Rising on an ancient mound at the northwest edge of old Peshawar, Bala Hisar ('Elevated Fort') has guarded the city for centuries.",
+  "summary_ur": "قدیم پشاور کے کنارے ایک بلند ٹیلے پر قائم قلعہ بالا حصار صدیوں سے شہر کی حفاظت کا نشان رہا ہے۔",
+  "description_en": "Mentioned by Chinese pilgrim Xuanzang in 630 CE, later serving as the Durrani winter capital palace and rebuilt in brick in 1834, Bala Hisar now houses Frontier Corps KP HQ and a military heritage museum.",
+  "description_ur": "630 عیسوی میں چینی سیاح ہیون سانگ نے بھی اس ٹیلے کا ذکر کیا؛ درانی اور سکھ ادوار سے گزر کر اب یہاں ایف سی ہیڈکوارٹر اور میوزیم قائم ہے۔",
+  "facts_en": [
+    "Name 'Bala Hisar' means 'High Fort' in Persian/Dari.",
+    "Served as winter court under Timur Shah Durrani in the late 18th century.",
+    "Active military compound; public visits require prior official clearance/weekends arrangement."
+  ],
+  "facts_ur": [
+    "فارسی میں بالا حصار کے معنی 'بلند قلعہ' کے ہیں۔",
+    "اٹھارہویں صدی میں تیمور شاہ درانی کا سرمائی دربار رہا۔",
+    "عسکری احاطہ ہونے کے باعث اندرونی دورے کے لیے پیشگی اجازت درکار ہوتی ہے۔"
+  ],
+  "audio_script_en": "Welcome to Bala Hisar Fort in Peshawar, Khyber Pakhtunkhwa. Built during 1747–1834 (ancient mound referenced by Xuanzang in 7th century CE) under Ahmad Shah Durrani / Taimur Shah Durrani; rebuilt 1834 by Hari Singh Nalwa, it represents Elevated red-brick citadel overlooking old Peshawar. Rising on an ancient mound at the northwest edge of old Peshawar, Bala Hisar ('Elevated Fort') has guarded the city for centuries. Towering brick fortress overlooking Peshawar city, serving as Frontier Corps headquarters with a heritage museum inside.",
+  "audio_script_ur": "پشاور، Khyber Pakhtunkhwa میں واقع قلعہ بالا حصار پشاور میں خوش آمدید۔ یہ 1747–1834 (ancient mound referenced by Xuanzang in 7th century CE) کے دوران احمد شاہ درانی اور تیمور شاہ درانی؛ 1834 میں سکھ عہد میں تعمیرِ نو کے عہد میں تعمیر ہوا اور بلند ٹیلے پر سرخ اینٹوں کا مضبوط قلعہ کا شاہکار ہے۔ قدیم پشاور کے کنارے ایک بلند ٹیلے پر قائم قلعہ بالا حصار صدیوں سے شہر کی حفاظت کا نشان رہا ہے۔ پشاور شہر کے اوپر ایستادہ بلند سرخ قلعہ جو اس وقت فرنٹیئر کور کا ہیڈکوارٹر اور میوزیم رکھتا ہے۔",
+  "timings_en": "Exterior visible from GT Road; interior access only by prior official permission.",
+  "timings_ur": "جی ٹی روڈ سے بیرونی نظارہ ہر وقت؛ اندرونی دورے کے لیے پیشگی سرکاری اجازت ضروری ہے۔",
+  "ticket_en": "No public ticketing.",
+  "ticket_ur": "عوامی ٹکٹ کا نظام نہیں۔",
+  "how_to_reach_en": "On GT Road / Khyber Road at the northwest edge of Walled City Peshawar.",
+  "how_to_reach_ur": "پشاور میں جی ٹی روڈ پر اندرون شہر کے شمال مغربی کنارے پر واقع۔",
+  "visiting_notes_en": "Timings: Exterior visible from GT Road; interior access only by prior official permission. | Ticket: No public ticketing. | How to reach: On GT Road / Khyber Road at the northwest edge of Walled City Peshawar.",
+  "visiting_notes_ur": "اوقات: جی ٹی روڈ سے بیرونی نظارہ ہر وقت؛ اندرونی دورے کے لیے پیشگی سرکاری اجازت ضروری ہے۔ | ٹکٹ: عوامی ٹکٹ کا نظام نہیں۔ | رسائی: پشاور میں جی ٹی روڈ پر اندرون شہر کے شمال مغربی کنارے پر واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Bala Hisar Fort",
+      "caption_ur": "قلعہ بالا حصار پشاور کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

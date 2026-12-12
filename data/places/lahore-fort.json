@@ -1,0 +1,80 @@
+{
+  "id": "lahore-fort",
+  "slug": "lahore-fort",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": true,
+  "name_en": "Lahore Fort (Shahi Qila)",
+  "name_ur": "شاہی قلعہ لاہور",
+  "aliases": [
+    "shahi qila",
+    "lahore qila",
+    "sheesh mahal"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.5882,
+  "longitude": 74.3155,
+  "categories": [
+    "fort",
+    "mughal",
+    "unesco"
+  ],
+  "era_en": "Mughal & Sikh Eras",
+  "era_ur": "مغل اور سکھ دور",
+  "built_period": "1566 onwards (rebuilt by Akbar; expanded by Jahangir, Shah Jahan, Aurangzeb)",
+  "builder_en": "Mughal Emperors Akbar, Jahangir, Shah Jahan, and Aurangzeb",
+  "builder_ur": "مغل شہنشاہ اکبر، جہانگیر، شاہ جہاں اور اورنگزیب",
+  "architecture_style_en": "Mughal imperial citadel and palace complex",
+  "architecture_style_ur": "مغل شاہی قلعہ اور محل کمپلیکس",
+  "material_en": "Brickwork, red sandstone, white marble, pietra dura, and mirror work",
+  "material_ur": "اینٹیں، سرخ پتھر، سفید سنگِ مرمر، پچی کاری اور آئینہ کاری",
+  "famous_for_en": "Sheesh Mahal (Palace of Mirrors), Alamgiri Gate, Naulakha Pavilion, and the Pictured Wall.",
+  "famous_for_ur": "شیش محل، عالمگیری دروازہ، نولکھا بارہ دری اور مصور دیوار (پکچرڈ وال) کے لیے مشہور۔",
+  "summary_en": "A UNESCO World Heritage citadel at the northern edge of Lahore's Walled City showcasing centuries of Mughal royal life.",
+  "summary_ur": "اندرون لاہور کے شمالی کنارے پر واقع یونیسکو عالمی ورثہ قلعہ جو مغل شاہی فنِ تعمیر کا مرقع ہے۔",
+  "description_en": "Rebuilt in masonry under Emperor Akbar in 1566, Lahore Fort evolved through successive emperors into a fortified palace of gardens, audience halls, and private pavilions including the glittering Sheesh Mahal commissioned by Shah Jahan.",
+  "description_ur": "1566 میں اکبرِ اعظم کے عہد میں پختہ تعمیر کے بعد جہانگیر، شاہ جہاں اور اورنگزیب نے اس قلعے میں دیوانِ عام، شیش محل اور عالمگیری دروازے جیسے شاہکاروں کا اضافہ کیا۔",
+  "facts_en": [
+    "Inscribed as a UNESCO World Heritage Site in 1981 alongside Shalamar Gardens.",
+    "Houses 21 notable monuments including Sheesh Mahal and Diwan-i-Aam.",
+    "The Pictured Wall stretches along the northern facade with glazed tile mosaics."
+  ],
+  "facts_ur": [
+    "1981 میں شالامار باغ کے ساتھ یونیسکو عالمی ورثہ قرار پایا۔",
+    "قلعے کے اندر شیش محل اور دیوانِ عام سمیت 21 تاریخی عمارات موجود ہیں۔",
+    "شمالی دیوار پر کاشی کاری کی شاندار مصور پٹی موجود ہے۔"
+  ],
+  "audio_script_en": "Welcome to Lahore Fort (Shahi Qila) in Lahore, Punjab. Built during 1566 onwards (rebuilt by Akbar; expanded by Jahangir, Shah Jahan, Aurangzeb) under Mughal Emperors Akbar, Jahangir, Shah Jahan, and Aurangzeb, it represents Mughal imperial citadel and palace complex. A UNESCO World Heritage citadel at the northern edge of Lahore's Walled City showcasing centuries of Mughal royal life. Sheesh Mahal (Palace of Mirrors), Alamgiri Gate, Naulakha Pavilion, and the Pictured Wall.",
+  "audio_script_ur": "لاہور، Punjab میں واقع شاہی قلعہ لاہور میں خوش آمدید۔ یہ 1566 onwards (rebuilt by Akbar; expanded by Jahangir, Shah Jahan, Aurangzeb) کے دوران مغل شہنشاہ اکبر، جہانگیر، شاہ جہاں اور اورنگزیب کے عہد میں تعمیر ہوا اور مغل شاہی قلعہ اور محل کمپلیکس کا شاہکار ہے۔ اندرون لاہور کے شمالی کنارے پر واقع یونیسکو عالمی ورثہ قلعہ جو مغل شاہی فنِ تعمیر کا مرقع ہے۔ شیش محل، عالمگیری دروازہ، نولکھا بارہ دری اور مصور دیوار (پکچرڈ وال) کے لیے مشہور۔",
+  "timings_en": "Typically open daily morning to sunset; verify exact seasonal hours with Walled City Lahore Authority.",
+  "timings_ur": "عموماً صبح سے غروبِ آفتاب تک کھلا رہتا ہے؛ درست اوقات والڈ سٹی اتھارٹی سے معلوم کریں۔",
+  "ticket_en": "Entry ticket required (local and foreign visitor rates differ; verify at gate).",
+  "ticket_ur": "داخلہ ٹکٹ لاگو ہے (مقامی اور غیر ملکی سیاحوں کے نرخ مختلف ہیں؛ گیٹ پر تصدیق کریں)۔",
+  "how_to_reach_en": "Adjacent to Badshahi Mosque and Greater Iqbal Park; accessible from Azadi Chowk Metrobus station.",
+  "how_to_reach_ur": "بادشاہی مسجد اور گریٹر اقبال پارک کے متصل واقع؛ آزادی چوک میٹرو اسٹیشن سے پیدل یا رکشہ کے ذریعے۔",
+  "visiting_notes_en": "Timings: Typically open daily morning to sunset; verify exact seasonal hours with Walled City Lahore Authority. | Ticket: Entry ticket required (local and foreign visitor rates differ; verify at gate). | How to reach: Adjacent to Badshahi Mosque and Greater Iqbal Park; accessible from Azadi Chowk Metrobus station.",
+  "visiting_notes_ur": "اوقات: عموماً صبح سے غروبِ آفتاب تک کھلا رہتا ہے؛ درست اوقات والڈ سٹی اتھارٹی سے معلوم کریں۔ | ٹکٹ: داخلہ ٹکٹ لاگو ہے (مقامی اور غیر ملکی سیاحوں کے نرخ مختلف ہیں؛ گیٹ پر تصدیق کریں)۔ | رسائی: بادشاہی مسجد اور گریٹر اقبال پارک کے متصل واقع؛ آزادی چوک میٹرو اسٹیشن سے پیدل یا رکشہ کے ذریعے۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Lahore Fort (Shahi Qila)",
+      "caption_ur": "شاہی قلعہ لاہور کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/list/171/",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

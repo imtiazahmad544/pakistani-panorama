@@ -1,0 +1,78 @@
+{
+  "id": "umar-hayat-mahal",
+  "slug": "umar-hayat-mahal",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Umar Hayat Mahal (Gulzar Manzil)",
+  "name_ur": "عمر حیات محل (گلزار منزل)",
+  "aliases": [
+    "gulzar manzil",
+    "chiniot palace"
+  ],
+  "city_en": "Chiniot",
+  "city_ur": "چنیوٹ",
+  "province": "Punjab",
+  "latitude": 31.7186,
+  "longitude": 72.9803,
+  "categories": [
+    "palace",
+    "haveli"
+  ],
+  "era_en": "Early 20th Century Craft Heritage",
+  "era_ur": "ابتدائی بیسویں صدی کی حویلی",
+  "built_period": "1923–1935",
+  "builder_en": "Sheikh Umar Hayat",
+  "builder_ur": "شیخ عمر حیات",
+  "architecture_style_en": "Multi-storey Chinioti wood-and-brick haveli mansion",
+  "architecture_style_ur": "چنیوٹی لکڑی اور اینٹوں کا کثیر المنزلہ محل",
+  "material_en": "Carved rosewood/deodar jharokas, cut brickwork, and stucco frescoes",
+  "material_ur": "منقش شیشم و دیودار لکڑی کے جھروکے اور فریسکو نقاشی",
+  "famous_for_en": "Masterpiece of Chiniot wood carving, ornate wooden balconies, and painted ceilings.",
+  "famous_for_ur": "چنیوٹ کی لکڑی کی کندہ کاری، خوبصورت جھروکوں اور منقش چھتوں کا شاہکار۔",
+  "summary_en": "Built in the 1920s–30s, Umar Hayat Mahal in Chiniot celebrates the legendary wood-carvers and masons of the Chenab valley.",
+  "summary_ur": "1923 تا 1935 میں تعمیر ہونے والا عمر حیات محل چنیوٹ کے ماہر بڑھئیوں اور معماروں کے فن کی معراج ہے۔",
+  "description_en": "Rising around a central courtyard with balconies of intricate Chinioti carpentry, stucco floral ceilings, and cut-brick jalis, the mansion now serves as a municipal library and heritage gallery.",
+  "description_ur": "وسطی صحن کے گرد بنی منزلوں میں لکڑی کے جالی دار جھروکے اور رنگین چھتیں دیکھنے سے تعلق رکھتی ہیں؛ اب یہاں لائبریری قائم ہے۔",
+  "facts_en": [
+    "Construction spanned roughly a decade from 1923 under local artisans led by Elahi Bakhsh.",
+    "Showcases Chiniot's famed wood carving and cut-brick masonry.",
+    "Preserved today as a public library and cultural center."
+  ],
+  "facts_ur": [
+    "1923 سے تقریباً دس سال میں مقامی کاریگروں نے تعمیر کیا۔",
+    "چنیوٹ کی عالمی شہرت یافتہ لکڑی کی نقاشی کا بہترین نمونہ ہے۔",
+    "اب عوامی لائبریری اور ثقافتی مرکز کے طور پر محفوظ ہے۔"
+  ],
+  "audio_script_en": "Welcome to Umar Hayat Mahal (Gulzar Manzil) in Chiniot, Punjab. Built during 1923–1935 under Sheikh Umar Hayat, it represents Multi-storey Chinioti wood-and-brick haveli mansion. Built in the 1920s–30s, Umar Hayat Mahal in Chiniot celebrates the legendary wood-carvers and masons of the Chenab valley. Masterpiece of Chiniot wood carving, ornate wooden balconies, and painted ceilings.",
+  "audio_script_ur": "چنیوٹ، Punjab میں واقع عمر حیات محل (گلزار منزل) میں خوش آمدید۔ یہ 1923–1935 کے دوران شیخ عمر حیات کے عہد میں تعمیر ہوا اور چنیوٹی لکڑی اور اینٹوں کا کثیر المنزلہ محل کا شاہکار ہے۔ 1923 تا 1935 میں تعمیر ہونے والا عمر حیات محل چنیوٹ کے ماہر بڑھئیوں اور معماروں کے فن کی معراج ہے۔ چنیوٹ کی لکڑی کی کندہ کاری، خوبصورت جھروکوں اور منقش چھتوں کا شاہکار۔",
+  "timings_en": "Open daytime (library hours; verify weekly off-day locally).",
+  "timings_ur": "دن کے اوقات میں کھلا؛ ہفتہ وار تعطیل مقامی طور پر معلوم کریں۔",
+  "ticket_en": "Free or nominal fee; verify at gate.",
+  "ticket_ur": "مفت یا معمولی فیس؛ گیٹ پر معلوم کریں۔",
+  "how_to_reach_en": "In Mohallah Mooranwala, central Chiniot near Shahi Mosque.",
+  "how_to_reach_ur": "چنیوٹ کے وسط میں شاہی مسجد کے قریب محلہ مورانوالہ میں واقع۔",
+  "visiting_notes_en": "Timings: Open daytime (library hours; verify weekly off-day locally). | Ticket: Free or nominal fee; verify at gate. | How to reach: In Mohallah Mooranwala, central Chiniot near Shahi Mosque.",
+  "visiting_notes_ur": "اوقات: دن کے اوقات میں کھلا؛ ہفتہ وار تعطیل مقامی طور پر معلوم کریں۔ | ٹکٹ: مفت یا معمولی فیس؛ گیٹ پر معلوم کریں۔ | رسائی: چنیوٹ کے وسط میں شاہی مسجد کے قریب محلہ مورانوالہ میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "palace",
+      "caption_en": "Architectural plate of Umar Hayat Mahal (Gulzar Manzil)",
+      "caption_ur": "عمر حیات محل (گلزار منزل) کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

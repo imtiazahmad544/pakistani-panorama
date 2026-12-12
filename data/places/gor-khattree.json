@@ -1,0 +1,80 @@
+{
+  "id": "gor-khattree",
+  "slug": "gor-khattree",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Gor Khattree Heritage Complex",
+  "name_ur": "گور گٹھڑی تاریخی کمپلیکس",
+  "aliases": [
+    "gor khatri",
+    "serai jahanabad",
+    "gorkhattree"
+  ],
+  "city_en": "Peshawar",
+  "city_ur": "پشاور",
+  "province": "Khyber Pakhtunkhwa",
+  "latitude": 34.0078,
+  "longitude": 71.5781,
+  "categories": [
+    "archaeology",
+    "mughal",
+    "caravanserai"
+  ],
+  "era_en": "Ancient to Mughal & Sikh Eras",
+  "era_ur": "قدیم تا مغل و سکھ ادوار",
+  "built_period": "1640 (Mughal caravanserai) atop 2,000+ years of archaeological strata",
+  "builder_en": "Jahanara Begum (Mughal caravanserai Serai Jahanabad)",
+  "builder_ur": "شہزادی جہاں آرا بیگم (مغل کارواں سرائے)",
+  "architecture_style_en": "Mughal caravanserai compound housing ancient excavations, temple, and museum",
+  "architecture_style_ur": "مغل کارواں سرائے، قدیم کھدائی اور عجائب گھر",
+  "material_en": "Brickwork, stone walls, and timber colonnades",
+  "material_ur": "اینٹیں، پتھر اور لکڑی کے ستون",
+  "famous_for_en": "One of South Asia's longest continuously occupied urban mounds, revealing 2,000+ years of Peshawar's history.",
+  "famous_for_ur": "پشاور کا قدیم ترین آباد مقام جہاں دو ہزار سال پرانی تہذیبی تہیں کھدائی میں دریافت ہوئیں۔",
+  "summary_en": "At the highest mound in old Peshawar, Gor Khattree unites a 1640 Mughal caravanserai, deep Indo-Greek/Kushan trenches, and the Gorakhnath temple.",
+  "summary_ur": "قدیم پشاور کے بلند ترین ٹیلے پر واقع گور گٹھڑی میں مغل کارواں سرائے، قدیم تہذیبی آثار اور تاریخی مندر یکجا ہیں۔",
+  "description_en": "Commissioned as Serai Jahanabad by Princess Jahanara in 1640, the compound also preserves deep archaeological excavations proving Peshawar's continuous habitation since at least the Mauryan/Indo-Greek era.",
+  "description_ur": "1640 میں شہزادی جہاں آرا کی تعمیر کردہ سرائے جہاں آباد میں کی گئی کھدائی نے پشاور کی دو ہزار سال سے زائد مسلسل آبادی کا ثبوت دیا۔",
+  "facts_en": [
+    "Deep trench excavations uncovered layers dating back to the 3rd–2nd century BCE.",
+    "Houses a Mughal caravanserai, a British-era fire station museum, and Gorakhnath Temple.",
+    "Stands steps away from Sethi House and Qissa Khwani Bazaar."
+  ],
+  "facts_ur": [
+    "کھدائی میں تیسری تا دوسری صدی قبل مسیح تک کی تہیں دریافت ہوئی ہیں۔",
+    "احاطے میں مغل سرائے، تاریخی فائر اسٹیشن میوزیم اور گورکھ ناتھ مندر شامل ہیں۔",
+    "سیٹھی ہاؤس اور قصہ خوانی بازار سے پیدل فاصلے پر واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Gor Khattree Heritage Complex in Peshawar, Khyber Pakhtunkhwa. Built during 1640 (Mughal caravanserai) atop 2,000+ years of archaeological strata under Jahanara Begum (Mughal caravanserai Serai Jahanabad), it represents Mughal caravanserai compound housing ancient excavations, temple, and museum. At the highest mound in old Peshawar, Gor Khattree unites a 1640 Mughal caravanserai, deep Indo-Greek/Kushan trenches, and the Gorakhnath temple. One of South Asia's longest continuously occupied urban mounds, revealing 2,000+ years of Peshawar's history.",
+  "audio_script_ur": "پشاور، Khyber Pakhtunkhwa میں واقع گور گٹھڑی تاریخی کمپلیکس میں خوش آمدید۔ یہ 1640 (Mughal caravanserai) atop 2,000+ years of archaeological strata کے دوران شہزادی جہاں آرا بیگم (مغل کارواں سرائے) کے عہد میں تعمیر ہوا اور مغل کارواں سرائے، قدیم کھدائی اور عجائب گھر کا شاہکار ہے۔ قدیم پشاور کے بلند ترین ٹیلے پر واقع گور گٹھڑی میں مغل کارواں سرائے، قدیم تہذیبی آثار اور تاریخی مندر یکجا ہیں۔ پشاور کا قدیم ترین آباد مقام جہاں دو ہزار سال پرانی تہذیبی تہیں کھدائی میں دریافت ہوئیں۔",
+  "timings_en": "Open daily during daytime; check gallery timings locally.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا؛ گیلری کے اوقات مقامی طور پر معلوم کریں۔",
+  "ticket_en": "Nominal entry fee; verify at gate.",
+  "ticket_ur": "معمولی داخلی فیس؛ گیٹ پر معلوم کریں۔",
+  "how_to_reach_en": "In the Walled City of Peshawar east of Qissa Khwani Bazaar.",
+  "how_to_reach_ur": "اندرون پشاور میں قصہ خوانی بازار کے مشرق میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daytime; check gallery timings locally. | Ticket: Nominal entry fee; verify at gate. | How to reach: In the Walled City of Peshawar east of Qissa Khwani Bazaar.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا؛ گیلری کے اوقات مقامی طور پر معلوم کریں۔ | ٹکٹ: معمولی داخلی فیس؛ گیٹ پر معلوم کریں۔ | رسائی: اندرون پشاور میں قصہ خوانی بازار کے مشرق میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "archaeology",
+      "caption_en": "Architectural plate of Gor Khattree Heritage Complex",
+      "caption_ur": "گور گٹھڑی تاریخی کمپلیکس کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

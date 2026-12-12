@@ -1,0 +1,37 @@
+[project]
+name = "pakistani-panorama"
+version = "1.0.0"
+description = "Pakistani Panorama — Offline-first Heritage Explorer with Gemini AI Recognition & Groq Guide"
+requires-python = ">=3.12"
+dependencies = [
+    "flet>=1.0,<2",
+    "httpx>=0.27.0",
+    "pillow>=11.0.0",
+    "pydantic>=2.9.0",
+]
+
+[tool.flet]
+org = "com.pakistanipanorama"
+product = "Pakistani Panorama"
+company = "Pakistani Panorama"
+copyright = "Copyright (C) 2026 Pakistani Panorama"
+
+[tool.flet.app]
+path = "."
+
+[tool.flet.android]
+package = "com.pakistanipanorama.app"
+min_sdk_version = 24
+target_sdk_version = 34
+permissions = [
+    "android.permission.INTERNET",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.CAMERA",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.READ_MEDIA_IMAGES",
+    "android.permission.READ_EXTERNAL_STORAGE",
+]
+
+[tool.flet.android.adaptive_icon_background]
+color = "#0F4C3A"

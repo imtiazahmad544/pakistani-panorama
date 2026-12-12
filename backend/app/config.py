@@ -1,0 +1,54 @@
+"""Environment-driven settings for Pakistani Panorama backend."""
+
+from __future__ import annotations
+
+from pathlib import Path
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+ROOT_DIR = Path(__file__).resolve().parent.parent.parent
+BACKEND_DIR = Path(__file__).resolve().parent.parent
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(
+        env_file=(str(BACKEND_DIR / ".env"), str(ROOT_DIR / ".env")),
+        env_file_encoding="utf-8",
+        extra="ignore",
+    )
+
+    app_env: str = "development"
+    database_url: str = f"sqlite:///{(BACKEND_DIR / 'panorama.db').as_posix()}"
+    log_level: str = "INFO"
+
+    # AI providers — Gemini = image recognition ONLY, Groq = chatbot ONLY
+    gemini_api_key: str = ""
+    gemini_model: str = "gemini-2.5-flash"
+    groq_api_key: str = ""
+    groq_model: str = "llama-3.3-70b-versatile"
+
+    # Restricted Google Maps JS key served only to authenticated map config clients
+    google_maps_api_key: str = ""
+    google_maps_map_id: str | None = None
+
+    # Anonymous install token HMAC signing secret
+    app_shared_secret: str = "dev-insecure-change-in-production"
+
+    # Quotas, limits & timeouts
+    rate_limit_recognize_per_day: int = 20
+    rate_limit_chat_per_day: int = 60
+    global_daily_recognize_limit: int = 500
+    global_daily_chat_limit: int = 1500
+    cache_ttl_hours: int = 720
+    max_image_bytes: int = 2 * 1024 * 1024  # 2 MB
+    provider_timeout_seconds: float = 25.0
+    cors_origins: str = "*"
+
+    @property
+    def cors_origin_list(self) -> list[str]:
+        raw = self.cors_origins.strip()
+        if not raw or raw == "*":
+            return ["*"]
+        return [item.strip() for item in raw.split(",") if item.strip()]
+
+
+settings = Settings()

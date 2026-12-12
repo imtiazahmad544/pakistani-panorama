@@ -1,0 +1,79 @@
+{
+  "id": "meri-kalat-fort",
+  "slug": "meri-kalat-fort",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Miri Fort (Meri-e-Kalat) Turbat",
+  "name_ur": "میری قلات قلعہ تربت",
+  "aliases": [
+    "miri kalat",
+    "punnu fort",
+    "turbat fort"
+  ],
+  "city_en": "Turbat (Kech)",
+  "city_ur": "تربت (کیچ)",
+  "province": "Balochistan",
+  "latitude": 26.0,
+  "longitude": 63.0333,
+  "categories": [
+    "fort",
+    "archaeology"
+  ],
+  "era_en": "Bronze Age Mound to Medieval Makran Era",
+  "era_ur": "قدیم و قرون وسطیٰ مکران دور",
+  "built_period": "Multi-period mound (3rd millennium BCE – medieval era)",
+  "builder_en": "Successive Makran and Kech valley civilizations",
+  "builder_ur": "وادیِ کیچ اور مکران کی قدیم تہذیبیں",
+  "architecture_style_en": "Stratified mud-brick citadel mound",
+  "architecture_style_ur": "قدیم تہوں پر مشتمل مٹی کا قلعہ",
+  "material_en": "Mud brick, stone foundations, and earthen ramparts",
+  "material_ur": "کچی اینٹیں، پتھر کی بنیادیں اور مٹی کی فصیل",
+  "famous_for_en": "Ancient Makran archaeological mound linked in folklore to Punnu of Sassi-Punnu.",
+  "famous_for_ur": "مکران کی قدیم تہذیبی یادگار جو لوک داستان سسی پنوں کے شہزادہ پنوں سے منسوب ہے۔",
+  "summary_en": "Rising above the Kech River near Turbat, Meri-e-Kalat preserves thousands of years of Makran's archaeological layers.",
+  "summary_ur": "تربت کے قریب دریائے کیچ کے کنارے واقع میری قلات مکران کی ہزاروں سال پرانی تاریخ محفوظ رکھے ہوئے ہے۔",
+  "description_en": "French-Pakistani archaeological excavations at Miri Kalat uncovered prehistoric pottery and settlement strata stretching back to the 3rd–4th millennium BCE alongside medieval mud-brick fortifications.",
+  "description_ur": "ماہرینِ آثارِ قدیمہ کی کھدائی میں یہاں سے قبل از تاریخ کے مٹی کے برتن اور قرونِ وسطیٰ کے قلعے کے آثار دریافت ہوئے ہیں۔",
+  "facts_en": [
+    "Excavated by the French Archaeological Mission in Makran with Pakistani archaeologists.",
+    "Revealed occupation layers spanning Chalcolithic, Harappan-era, and Islamic periods.",
+    "Local tradition links the citadel to Mir Punnu Khan of the Sassi-Punnu ballad."
+  ],
+  "facts_ur": [
+    "پاکستانی اور فرانسیسی ماہرینِ آثارِ قدیمہ نے یہاں مشترکہ کھدائی کی۔",
+    "قبل از تاریخ، ہڑپہ دور اور اسلامی عہد تک کی تہیں ملی ہیں۔",
+    "مقامی روایات میں اسے سسی پنوں کے پنوں خان کا قلعہ کہا جاتا ہے۔"
+  ],
+  "audio_script_en": "Welcome to Miri Fort (Meri-e-Kalat) Turbat in Turbat (Kech), Balochistan. Built during Multi-period mound (3rd millennium BCE – medieval era) under Successive Makran and Kech valley civilizations, it represents Stratified mud-brick citadel mound. Rising above the Kech River near Turbat, Meri-e-Kalat preserves thousands of years of Makran's archaeological layers. Ancient Makran archaeological mound linked in folklore to Punnu of Sassi-Punnu.",
+  "audio_script_ur": "تربت (کیچ)، Balochistan میں واقع میری قلات قلعہ تربت میں خوش آمدید۔ یہ Multi-period mound (3rd millennium BCE – medieval era) کے دوران وادیِ کیچ اور مکران کی قدیم تہذیبیں کے عہد میں تعمیر ہوا اور قدیم تہوں پر مشتمل مٹی کا قلعہ کا شاہکار ہے۔ تربت کے قریب دریائے کیچ کے کنارے واقع میری قلات مکران کی ہزاروں سال پرانی تاریخ محفوظ رکھے ہوئے ہے۔ مکران کی قدیم تہذیبی یادگار جو لوک داستان سسی پنوں کے شہزادہ پنوں سے منسوب ہے۔",
+  "timings_en": "Open archaeological mound during daylight hours.",
+  "timings_ur": "دن کی روشنی میں کھلا آثارِ قدیمہ مقام۔",
+  "ticket_en": "Free access; check local travel guidance before visiting.",
+  "ticket_ur": "داخلہ مفت؛ سفر سے قبل مقامی رہنمائی حاصل کریں۔",
+  "how_to_reach_en": "In Turbat (Kech district), accessible via M-8 highway or Turbat Airport.",
+  "how_to_reach_ur": "ضلع کیچ، تربت میں ایم ایٹ شاہراہ یا تربت ایئرپورٹ کے ذریعے رسائی۔",
+  "visiting_notes_en": "Timings: Open archaeological mound during daylight hours. | Ticket: Free access; check local travel guidance before visiting. | How to reach: In Turbat (Kech district), accessible via M-8 highway or Turbat Airport.",
+  "visiting_notes_ur": "اوقات: دن کی روشنی میں کھلا آثارِ قدیمہ مقام۔ | ٹکٹ: داخلہ مفت؛ سفر سے قبل مقامی رہنمائی حاصل کریں۔ | رسائی: ضلع کیچ، تربت میں ایم ایٹ شاہراہ یا تربت ایئرپورٹ کے ذریعے رسائی۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Miri Fort (Meri-e-Kalat) Turbat",
+      "caption_ur": "میری قلات قلعہ تربت کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

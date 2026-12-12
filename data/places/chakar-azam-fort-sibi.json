@@ -1,0 +1,79 @@
+{
+  "id": "chakar-azam-fort-sibi",
+  "slug": "chakar-azam-fort-sibi",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Mir Chakar Khan Rind Fort",
+  "name_ur": "قلعہ میر چاکر خان رند",
+  "aliases": [
+    "sibi fort",
+    "chakar fort",
+    "mir chakar fort"
+  ],
+  "city_en": "Sibi",
+  "city_ur": "سبی",
+  "province": "Balochistan",
+  "latitude": 29.5467,
+  "longitude": 67.8783,
+  "categories": [
+    "fort",
+    "baloch-heritage"
+  ],
+  "era_en": "15th–16th Century Baloch Era",
+  "era_ur": "پندرہویں تا سولہویں صدی کا بلوچ دور",
+  "built_period": "Late 15th century",
+  "builder_en": "Mir Chakar Khan Rind",
+  "builder_ur": "میر چاکر خان رند",
+  "architecture_style_en": "Mud-brick and baked-brick desert frontier fortress",
+  "architecture_style_ur": "کچی و پختہ اینٹوں کا صحرائی سرحدی قلعہ",
+  "material_en": "Sun-dried mud brick, burnt brick, and rounded corner towers",
+  "material_ur": "کچی اور پکی اینٹیں اور گول حفاظتی برج",
+  "famous_for_en": "Historic 15th-century stronghold of legendary Baloch hero Mir Chakar Khan Rind.",
+  "famous_for_ur": "پندرہویں صدی کے عظیم بلوچ سردار میر چاکر خان رند کا تاریخی قلعہ۔",
+  "summary_en": "Standing on the edge of Sibi, this mud-and-brick fortress recalls the 15th-century confederacy led by Mir Chakar Khan Rind.",
+  "summary_ur": "سبی کے کنارے واقع یہ قلعہ پندرہویں صدی کے معروف بلوچ سردار میر چاکر خان رند کی تاریخ کا امین ہے۔",
+  "description_en": "Overlooking the Kacchi plain near the mouth of the Bolan Pass, the weathered walls and rounded bastions symbolize Baloch oral history and epic poetry.",
+  "description_ur": "درہ بولان کے دہانے کے قریب کچھی کے میدان پر واقع اس قلعے کی شکستہ مگر باوقار فصیلیں بلوچ تاریخ و رزم کی علامت ہیں۔",
+  "facts_en": [
+    "Associated with Mir Chakar Khan Rind (1468–1565), central figure of classical Baloch epics.",
+    "Guarded the strategic Bolan Pass corridor between Balochistan and Sindh.",
+    "Protected heritage site managed under provincial archaeology."
+  ],
+  "facts_ur": [
+    "بلوچ تاریخ کی معروف شخصیت میر چاکر خان رند (1468–1565) سے منسوب۔",
+    "درہ بولان اور سندھ کے درمیان اہم تجارتی راستے پر واقع تھا۔",
+    "صوبائی محکمہ آثارِ قدیمہ کے تحت محفوظ یادگار ہے۔"
+  ],
+  "audio_script_en": "Welcome to Mir Chakar Khan Rind Fort in Sibi, Balochistan. Built during Late 15th century under Mir Chakar Khan Rind, it represents Mud-brick and baked-brick desert frontier fortress. Standing on the edge of Sibi, this mud-and-brick fortress recalls the 15th-century confederacy led by Mir Chakar Khan Rind. Historic 15th-century stronghold of legendary Baloch hero Mir Chakar Khan Rind.",
+  "audio_script_ur": "سبی، Balochistan میں واقع قلعہ میر چاکر خان رند میں خوش آمدید۔ یہ Late 15th century کے دوران میر چاکر خان رند کے عہد میں تعمیر ہوا اور کچی و پختہ اینٹوں کا صحرائی سرحدی قلعہ کا شاہکار ہے۔ سبی کے کنارے واقع یہ قلعہ پندرہویں صدی کے معروف بلوچ سردار میر چاکر خان رند کی تاریخ کا امین ہے۔ پندرہویں صدی کے عظیم بلوچ سردار میر چاکر خان رند کا تاریخی قلعہ۔",
+  "timings_en": "Open exterior site during daylight; best visited November–February due to Sibi summer heat.",
+  "timings_ur": "دن کے اوقات میں کھلا؛ سبی کی شدید گرمی کے باعث نومبر تا فروری بہترین موسم ہے۔",
+  "ticket_en": "Free or nominal local entry; verify at site.",
+  "ticket_ur": "مفت یا معمولی فیس؛ موقع پر معلوم کریں۔",
+  "how_to_reach_en": "In Sibi town along N-65 highway, ~165 km southeast of Quetta.",
+  "how_to_reach_ur": "کوئٹہ سے تقریباً 165 کلومیٹر جنوب مشرق میں این 65 شاہراہ پر سبی میں واقع۔",
+  "visiting_notes_en": "Timings: Open exterior site during daylight; best visited November–February due to Sibi summer heat. | Ticket: Free or nominal local entry; verify at site. | How to reach: In Sibi town along N-65 highway, ~165 km southeast of Quetta.",
+  "visiting_notes_ur": "اوقات: دن کے اوقات میں کھلا؛ سبی کی شدید گرمی کے باعث نومبر تا فروری بہترین موسم ہے۔ | ٹکٹ: مفت یا معمولی فیس؛ موقع پر معلوم کریں۔ | رسائی: کوئٹہ سے تقریباً 165 کلومیٹر جنوب مشرق میں این 65 شاہراہ پر سبی میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Mir Chakar Khan Rind Fort",
+      "caption_ur": "قلعہ میر چاکر خان رند کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

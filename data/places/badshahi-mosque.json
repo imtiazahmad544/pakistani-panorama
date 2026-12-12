@@ -1,0 +1,79 @@
+{
+  "id": "badshahi-mosque",
+  "slug": "badshahi-mosque",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Badshahi Mosque",
+  "name_ur": "بادشاہی مسجد",
+  "aliases": [
+    "badshahi masjid",
+    "shahi masjid lahore",
+    "aurangzeb mosque"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.588,
+  "longitude": 74.3106,
+  "categories": [
+    "mosque",
+    "mughal"
+  ],
+  "era_en": "Mughal Era",
+  "era_ur": "مغل دور",
+  "built_period": "1671–1673",
+  "builder_en": "Emperor Aurangzeb Alamgir (supervised by Fidai Khan Koka)",
+  "builder_ur": "شہنشاہ اورنگزیب عالمگیر (نگرانی: فدائی خان کوکہ)",
+  "architecture_style_en": "Late Mughal imperial mosque architecture",
+  "architecture_style_ur": "عہدِ مغلیہ کا شاہی طرزِ تعمیر",
+  "material_en": "Red sandstone with white marble inlays and domes",
+  "material_ur": "سرخ ریتلا پتھر اور سفید سنگِ مرمر کے گنبد",
+  "famous_for_en": "One of the largest historic mosques in the world, framed by four monumental minarets and facing Lahore Fort across Hazuri Bagh.",
+  "famous_for_ur": "دنیا کی عظیم تاریخی مساجد میں شمار، چار بلند میناروں اور حضوری باغ کے پار شاہی قلعے کے روبرو واقع۔",
+  "summary_en": "Commissioned by Aurangzeb in 1671, Badshahi Mosque stands as the crowning monument of late Mughal Lahore.",
+  "summary_ur": "1671 میں اورنگزیب کی تعمیر کردہ بادشاہی مسجد مغل دورِ آخر کے لاہور کی شاندار یادگار ہے۔",
+  "description_en": "Built in just over two years between 1671 and 1673, Badshahi Mosque features a vast red sandstone courtyard, three bulbous white marble domes, and four octagonal corner minarets. A small museum inside the entrance gateway preserves sacred relics.",
+  "description_ur": "1671 سے 1673 کے درمیان تعمیر ہونے والی بادشاہی مسجد کا وسیع صحن سرخ پتھر سے بنا ہے جبکہ تین سفید سنگِ مرمر کے گنبد اور چار ہشت پہلو مینار اس کی پہچان ہیں۔ داخلی دروازے کے اوپر تبرکات کا عجائب گھر بھی موجود ہے۔",
+  "facts_en": [
+    "Completed in 1673 during the reign of Mughal Emperor Aurangzeb.",
+    "Its courtyard can accommodate tens of thousands of worshippers.",
+    "Four octagonal red sandstone minarets stand at the outer corners."
+  ],
+  "facts_ur": [
+    "1673 میں مغل شہنشاہ اورنگزیب کے دور میں مکمل ہوئی۔",
+    "اس کے وسیع صحن میں بیک وقت ہزاروں نمازی سما سکتے ہیں۔",
+    "کونوں پر سرخ پتھر کے چار بلند ہشت پہلو مینار قائم ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Badshahi Mosque in Lahore, Punjab. Built during 1671–1673 under Emperor Aurangzeb Alamgir (supervised by Fidai Khan Koka), it represents Late Mughal imperial mosque architecture. Commissioned by Aurangzeb in 1671, Badshahi Mosque stands as the crowning monument of late Mughal Lahore. One of the largest historic mosques in the world, framed by four monumental minarets and facing Lahore Fort across Hazuri Bagh.",
+  "audio_script_ur": "لاہور، Punjab میں واقع بادشاہی مسجد میں خوش آمدید۔ یہ 1671–1673 کے دوران شہنشاہ اورنگزیب عالمگیر (نگرانی: فدائی خان کوکہ) کے عہد میں تعمیر ہوا اور عہدِ مغلیہ کا شاہی طرزِ تعمیر کا شاہکار ہے۔ 1671 میں اورنگزیب کی تعمیر کردہ بادشاہی مسجد مغل دورِ آخر کے لاہور کی شاندار یادگار ہے۔ دنیا کی عظیم تاریخی مساجد میں شمار، چار بلند میناروں اور حضوری باغ کے پار شاہی قلعے کے روبرو واقع۔",
+  "timings_en": "Open daily from dawn until evening; verify seasonal closing times locally.",
+  "timings_ur": "روزانہ فجر سے شام تک کھلی رہتی ہے؛ موسمی اوقات مقامی طور پر تصدیق کریں۔",
+  "ticket_en": "No entry fee for prayer/courtyard; nominal shoe-keeping or museum fees may apply (verify locally).",
+  "ticket_ur": "نماز اور صحن میں داخلہ مفت ہے؛ جوتوں کی حفاظت یا عجائب گھر کی معمولی فیس مقامی طور پر معلوم کریں۔",
+  "how_to_reach_en": "Located in Walled City Lahore opposite Lahore Fort; reachable via Lahore Metrobus (Azadi Chowk) or Circular Road.",
+  "how_to_reach_ur": "اندرون لاہور میں شاہی قلعے کے سامنے واقع؛ میٹرو بس (آزادی چوک) یا سرکلر روڈ سے آسانی سے پہنچا جا سکتا ہے۔",
+  "visiting_notes_en": "Timings: Open daily from dawn until evening; verify seasonal closing times locally. | Ticket: No entry fee for prayer/courtyard; nominal shoe-keeping or museum fees may apply (verify locally). | How to reach: Located in Walled City Lahore opposite Lahore Fort; reachable via Lahore Metrobus (Azadi Chowk) or Circular Road.",
+  "visiting_notes_ur": "اوقات: روزانہ فجر سے شام تک کھلی رہتی ہے؛ موسمی اوقات مقامی طور پر تصدیق کریں۔ | ٹکٹ: نماز اور صحن میں داخلہ مفت ہے؛ جوتوں کی حفاظت یا عجائب گھر کی معمولی فیس مقامی طور پر معلوم کریں۔ | رسائی: اندرون لاہور میں شاہی قلعے کے سامنے واقع؛ میٹرو بس (آزادی چوک) یا سرکلر روڈ سے آسانی سے پہنچا جا سکتا ہے۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "mosque",
+      "caption_en": "Architectural plate of Badshahi Mosque",
+      "caption_ur": "بادشاہی مسجد کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://walledcitylahore.gop.pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

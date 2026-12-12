@@ -1,0 +1,78 @@
+{
+  "id": "tomb-of-sachall-sarmast",
+  "slug": "tomb-of-sachall-sarmast",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Shrine of Sachal Sarmast",
+  "name_ur": "مزار سچل سرمست",
+  "aliases": [
+    "sachal sarmast",
+    "daraza sharif"
+  ],
+  "city_en": "Daraza (Khairpur)",
+  "city_ur": "درازہ (خیرپور)",
+  "province": "Sindh",
+  "latitude": 27.3672,
+  "longitude": 68.5892,
+  "categories": [
+    "tomb",
+    "sufi"
+  ],
+  "era_en": "Talpur Era (19th Century)",
+  "era_ur": "تالپور دور (انیسویں صدی)",
+  "built_period": "c. 1827 onwards",
+  "builder_en": "Mir Rustam Khan Talpur and devotees",
+  "builder_ur": "میر رستم خان تالپور اور عقیدت مند",
+  "architecture_style_en": "Kashi-tiled domed Sindhi Sufi mausoleum",
+  "architecture_style_ur": "کاشی کاری اور سفید گنبد والا سندھی مزار",
+  "material_en": "Brickwork clad in blue, green, and white glazed ceramic tiles",
+  "material_ur": "اینٹیں اور نیلی، سبز و سفید کاشی ٹائلیں",
+  "famous_for_en": "Resting place of multilingual Sufi poet Sachal Sarmast ('Poet of Seven Languages').",
+  "famous_for_ur": "ہفت زبان صوفی شاعر حضرت سچل سرمست کی آخری آرام گاہ۔",
+  "summary_en": "In Daraza Sharif near Khairpur, the shrine of Sachal Sarmast honours the famed 18th–19th century mystic poet.",
+  "summary_ur": "خیرپور کے قریب درازہ شریف میں واقع مزار سچل سرمست ہفت زبان صوفی شاعر کی عظیم روحانی یادگار ہے۔",
+  "description_en": "Revered for poetry in Sindhi, Saraiki, Persian, Urdu, Punjabi, Balochi, and Arabic, Sachal Sarmast's luminous tiled shrine draws musicians and visitors year-round.",
+  "description_ur": "سندھی، سرائیکی، فارسی، اردو، پنجابی، بلوچی اور عربی میں شاعری کرنے والے سچل سرمست کا مزار رنگین کاشی کاری سے مزین ہے۔",
+  "facts_en": [
+    "Sachal Sarmast (1739–1827) is celebrated across Pakistan as Shair-e-Haft-Zaban.",
+    "Original tomb was commissioned by Khairpur ruler Mir Rustam Khan Talpur.",
+    "Hosts an annual Urs and Sufi music gatherings in Ramazan."
+  ],
+  "facts_ur": [
+    "سچل سرمست (1739–1827) شاعرِ ہفت زبان کے لقب سے معروف ہیں۔",
+    "ابتدائی مزار خیرپور کے حکمران میر رستم خان تالپور نے بنوایا۔",
+    "ماہِ رمضان میں یہاں سالانہ عرس منعقد ہوتا ہے۔"
+  ],
+  "audio_script_en": "Welcome to Shrine of Sachal Sarmast in Daraza (Khairpur), Sindh. Built during c. 1827 onwards under Mir Rustam Khan Talpur and devotees, it represents Kashi-tiled domed Sindhi Sufi mausoleum. In Daraza Sharif near Khairpur, the shrine of Sachal Sarmast honours the famed 18th–19th century mystic poet. Resting place of multilingual Sufi poet Sachal Sarmast ('Poet of Seven Languages').",
+  "audio_script_ur": "درازہ (خیرپور)، Sindh میں واقع مزار سچل سرمست میں خوش آمدید۔ یہ c. 1827 onwards کے دوران میر رستم خان تالپور اور عقیدت مند کے عہد میں تعمیر ہوا اور کاشی کاری اور سفید گنبد والا سندھی مزار کا شاہکار ہے۔ خیرپور کے قریب درازہ شریف میں واقع مزار سچل سرمست ہفت زبان صوفی شاعر کی عظیم روحانی یادگار ہے۔ ہفت زبان صوفی شاعر حضرت سچل سرمست کی آخری آرام گاہ۔",
+  "timings_en": "Open daily; modest attire required.",
+  "timings_ur": "روزانہ کھلا رہتا ہے؛ باوقار لباس لازمی ہے۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "In Daraza Sharif near Ranipur, Khairpur district off N-5 National Highway.",
+  "how_to_reach_ur": "ضلع خیرپور میں رانی پور کے قریب نیشنل ہائی وے سے درازہ شریف میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily; modest attire required. | Ticket: Free entry. | How to reach: In Daraza Sharif near Ranipur, Khairpur district off N-5 National Highway.",
+  "visiting_notes_ur": "اوقات: روزانہ کھلا رہتا ہے؛ باوقار لباس لازمی ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: ضلع خیرپور میں رانی پور کے قریب نیشنل ہائی وے سے درازہ شریف میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Shrine of Sachal Sarmast",
+      "caption_ur": "مزار سچل سرمست کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

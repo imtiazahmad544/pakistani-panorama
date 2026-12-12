@@ -1,0 +1,79 @@
+{
+  "id": "tomb-of-shah-rukn-e-alam",
+  "slug": "tomb-of-shah-rukn-e-alam",
+  "pack_id": "punjab-heritage",
+  "bundled": false,
+  "unesco": false,
+  "name_en": "Tomb of Hazrat Shah Rukn-e-Alam",
+  "name_ur": "مزار حضرت شاہ رکنِ عالم",
+  "aliases": [
+    "shah rukn e alam",
+    "multan dome"
+  ],
+  "city_en": "Multan",
+  "city_ur": "ملتان",
+  "province": "Punjab",
+  "latitude": 30.1992,
+  "longitude": 71.4718,
+  "categories": [
+    "tomb",
+    "sufi",
+    "sultanate"
+  ],
+  "era_en": "Tughluq / Multani Era (14th Century)",
+  "era_ur": "تغلق اور ملتانی دور (چودہویں صدی)",
+  "built_period": "1320–1324",
+  "builder_en": "Ghiyasuddin Tughluq",
+  "builder_ur": "سلطان غیاث الدین تغلق",
+  "architecture_style_en": "Monumental octagonal brick mausoleum with tapering buttresses and kashi tiles",
+  "architecture_style_ur": "ہشت پہلو میناروں اور نیلی کاشی کاری والا عظیم مقبرہ",
+  "material_en": "Baked brick, carved shisham timber framing, and blue/white glazed kashi tiles",
+  "material_ur": "پختہ اینٹیں، منقش شیشم لکڑی اور نیلی و سفید کاشی ٹائلیں",
+  "famous_for_en": "Masterpiece of pre-Mughal Tughluq-Multani architecture and recipient of the Aga Khan Award for restoration.",
+  "famous_for_ur": "تغلق و ملتانی فنِ تعمیر کا شاہکار اور بحالی پر آغا خان ایوارڈ یافتہ عظیم مقبرہ۔",
+  "summary_en": "Built between 1320 and 1324 on Multan Fort mound, the Tomb of Shah Rukn-e-Alam is an acknowledged pinnacle of pre-Mughal Islamic architecture.",
+  "summary_ur": "1320 سے 1324 کے درمیان تعمیر ہونے والا مزار شاہ رکنِ عالم برصغیر میں قبل از مغل اسلامی فنِ تعمیر کی معراج ہے۔",
+  "description_en": "Rising in three distinct stages—a sloping octagonal base reinforced by corner turrets, a narrower second octagonal tier, and a vast hemispherical dome—it houses carved wooden mihrab art and radiant Multani tilework.",
+  "description_ur": "تین تدریجی منزلوں، کونوں پر ڈھلوان میناروں، منقش لکڑی کے محراب اور نیلی کاشی کاری کے باعث یہ مقبرہ پوری اسلامی دنیا میں منفرد مقام رکھتا ہے۔",
+  "facts_en": [
+    "Constructed 1320–1324 under Ghiyasuddin Tughluq.",
+    "Won the Aga Khan Award for Architecture in 1983 for its conservation.",
+    "On Pakistan's UNESCO World Heritage Tentative List."
+  ],
+  "facts_ur": [
+    "1320 تا 1324 میں غیاث الدین تغلق کے عہد میں تعمیر ہوا۔",
+    "1983 میں عمارت کے تحفظ پر آغا خان ایوارڈ حاصل کیا۔",
+    "پاکستان کی یونیسکو عارضی فہرست میں شامل ہے۔"
+  ],
+  "audio_script_en": "Welcome to Tomb of Hazrat Shah Rukn-e-Alam in Multan, Punjab. Built during 1320–1324 under Ghiyasuddin Tughluq, it represents Monumental octagonal brick mausoleum with tapering buttresses and kashi tiles. Built between 1320 and 1324 on Multan Fort mound, the Tomb of Shah Rukn-e-Alam is an acknowledged pinnacle of pre-Mughal Islamic architecture. Masterpiece of pre-Mughal Tughluq-Multani architecture and recipient of the Aga Khan Award for restoration.",
+  "audio_script_ur": "ملتان، Punjab میں واقع مزار حضرت شاہ رکنِ عالم میں خوش آمدید۔ یہ 1320–1324 کے دوران سلطان غیاث الدین تغلق کے عہد میں تعمیر ہوا اور ہشت پہلو میناروں اور نیلی کاشی کاری والا عظیم مقبرہ کا شاہکار ہے۔ 1320 سے 1324 کے درمیان تعمیر ہونے والا مزار شاہ رکنِ عالم برصغیر میں قبل از مغل اسلامی فنِ تعمیر کی معراج ہے۔ تغلق و ملتانی فنِ تعمیر کا شاہکار اور بحالی پر آغا خان ایوارڈ یافتہ عظیم مقبرہ۔",
+  "timings_en": "Open daily; modest attire required.",
+  "timings_ur": "روزانہ کھلا رہتا ہے؛ باوقار لباس لازمی ہے۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "Atop Qila Kohna Qasim Bagh in central Multan.",
+  "how_to_reach_ur": "وسطی ملتان میں قلعہ کہنہ قاسم باغ کی بلندی پر واقع۔",
+  "visiting_notes_en": "Timings: Open daily; modest attire required. | Ticket: Free entry. | How to reach: Atop Qila Kohna Qasim Bagh in central Multan.",
+  "visiting_notes_ur": "اوقات: روزانہ کھلا رہتا ہے؛ باوقار لباس لازمی ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: وسطی ملتان میں قلعہ کہنہ قاسم باغ کی بلندی پر واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Tomb of Hazrat Shah Rukn-e-Alam",
+      "caption_ur": "مزار حضرت شاہ رکنِ عالم کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

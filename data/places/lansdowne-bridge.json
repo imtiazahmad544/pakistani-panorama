@@ -1,0 +1,78 @@
+{
+  "id": "lansdowne-bridge",
+  "slug": "lansdowne-bridge",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Lansdowne Bridge",
+  "name_ur": "لینس ڈاؤن پل",
+  "aliases": [
+    "sukkur bridge",
+    "lansdowne sukkur"
+  ],
+  "city_en": "Sukkur–Rohri",
+  "city_ur": "سکھر۔روہڑی",
+  "province": "Sindh",
+  "latitude": 27.6939,
+  "longitude": 68.8886,
+  "categories": [
+    "monument",
+    "colonial"
+  ],
+  "era_en": "19th Century Engineering Heritage",
+  "era_ur": "انیسویں صدی کا انجینئرنگ ورثہ",
+  "built_period": "1887–1889",
+  "builder_en": "Designed by Sir Alexander Meadows Rendel",
+  "builder_ur": "سر الیگزینڈر میڈوز رینڈل کا ڈیزائن کردہ",
+  "architecture_style_en": "Cantilever steel truss railway-and-road bridge",
+  "architecture_style_ur": "کینٹی لیور اسٹیل ٹرس پل",
+  "material_en": "Riveted wrought iron and steel trusses on masonry abutments",
+  "material_ur": "فولاد اور لوہے کے ڈھانچے پر مشتمل پل",
+  "famous_for_en": "Once the longest rigid-girder cantilever bridge in the world when opened across the Indus in 1889.",
+  "famous_for_ur": "1889 میں افتتاح کے وقت دنیا کا طویل ترین کینٹی لیور پل تھا جو سکھر اور روہڑی کو جوڑتا ہے۔",
+  "summary_en": "Spanning the Indus between Sukkur and Rohri since 1889, Lansdowne Bridge is an iconic 19th-century railway engineering feat.",
+  "summary_ur": "1889 سے سکھر اور روہڑی کے درمیان دریائے سندھ پر قائم لینس ڈاؤن پل انیسویں صدی کی عظیم انجینئرنگ یادگار ہے۔",
+  "description_en": "Standing immediately beside the newer Ayub Arch Bridge, its dramatic twin steel cantilevers linked Karachi's railway network with Punjab and Quetta.",
+  "description_ur": "نئے ایوب پل کے بالکل ساتھ کھڑا یہ پل برصغیر میں ریلوے نیٹ ورک کی تاریخی کڑی رہا ہے اور اب مقامی ٹریفک کے کام آتا ہے۔",
+  "facts_en": [
+    "Inaugurated on 25 March 1889 with a main span of roughly 250 metres.",
+    "Fabricated in London and assembled at Sukkur across the Indus gorge.",
+    "Stands alongside the 1962 Ayub Bridge near Bukkur Island."
+  ],
+  "facts_ur": [
+    "25 مارچ 1889 کو افتتاح ہوا اور مرکزی اسپین تقریباً 250 میٹر ہے۔",
+    "لندن میں تیار کر کے سکھر میں دریائے سندھ پر جوڑا گیا۔",
+    "بکھر جزیرے کے قریب 1962 کے ایوب پل کے ساتھ واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Lansdowne Bridge in Sukkur–Rohri, Sindh. Built during 1887–1889 under Designed by Sir Alexander Meadows Rendel, it represents Cantilever steel truss railway-and-road bridge. Spanning the Indus between Sukkur and Rohri since 1889, Lansdowne Bridge is an iconic 19th-century railway engineering feat. Once the longest rigid-girder cantilever bridge in the world when opened across the Indus in 1889.",
+  "audio_script_ur": "سکھر۔روہڑی، Sindh میں واقع لینس ڈاؤن پل میں خوش آمدید۔ یہ 1887–1889 کے دوران سر الیگزینڈر میڈوز رینڈل کا ڈیزائن کردہ کے عہد میں تعمیر ہوا اور کینٹی لیور اسٹیل ٹرس پل کا شاہکار ہے۔ 1889 سے سکھر اور روہڑی کے درمیان دریائے سندھ پر قائم لینس ڈاؤن پل انیسویں صدی کی عظیم انجینئرنگ یادگار ہے۔ 1889 میں افتتاح کے وقت دنیا کا طویل ترین کینٹی لیور پل تھا جو سکھر اور روہڑی کو جوڑتا ہے۔",
+  "timings_en": "Open continuously as a public road crossing.",
+  "timings_ur": "عوامی آمدورفت کے لیے ہر وقت کھلا ہے۔",
+  "ticket_en": "Free crossing.",
+  "ticket_ur": "گزرنا مفت ہے۔",
+  "how_to_reach_en": "Between Sukkur and Rohri along the Indus Riverfront.",
+  "how_to_reach_ur": "سکھر اور روہڑی کے درمیان دریائے سندھ کے کنارے واقع۔",
+  "visiting_notes_en": "Timings: Open continuously as a public road crossing. | Ticket: Free crossing. | How to reach: Between Sukkur and Rohri along the Indus Riverfront.",
+  "visiting_notes_ur": "اوقات: عوامی آمدورفت کے لیے ہر وقت کھلا ہے۔ | ٹکٹ: گزرنا مفت ہے۔ | رسائی: سکھر اور روہڑی کے درمیان دریائے سندھ کے کنارے واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "monument",
+      "caption_en": "Architectural plate of Lansdowne Bridge",
+      "caption_ur": "لینس ڈاؤن پل کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

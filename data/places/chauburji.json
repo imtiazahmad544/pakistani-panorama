@@ -1,0 +1,78 @@
+{
+  "id": "chauburji",
+  "slug": "chauburji",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Chauburji Gateway",
+  "name_ur": "چوبرجی",
+  "aliases": [
+    "choburji",
+    "chauburji lahore"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.5529,
+  "longitude": 74.3036,
+  "categories": [
+    "monument",
+    "mughal"
+  ],
+  "era_en": "Mughal Era",
+  "era_ur": "مغل دور",
+  "built_period": "1646",
+  "builder_en": "Attributed to Princess Jahanara Begum / Zeb-un-Nisa era",
+  "builder_ur": "شہزادی جہاں آرا بیگم کے دور سے منسوب",
+  "architecture_style_en": "Four-towered Mughal garden gateway",
+  "architecture_style_ur": "چار برجوں والا مغل باغ کا دروازہ",
+  "material_en": "Brickwork covered in glazed kashi tile mosaics",
+  "material_ur": "اینٹیں اور چمکدار کاشی کاری ٹائلیں",
+  "famous_for_en": "Its four octagonal corner towers clad in blue, turquoise, and yellow Mughal tilework.",
+  "famous_for_ur": "نیلی، فیروزی اور زرد کاشی کاری سے مزین چار خوبصورت برجوں کے لیے مشہور۔",
+  "summary_en": "Chauburji ('Four Towers') is a surviving 1646 Mughal garden gateway standing along Multan Road in Lahore.",
+  "summary_ur": "چوبرجی لاہور کی ملتان روڈ پر واقع 1646 کا ایک خوبصورت مغل باغی دروازہ ہے۔",
+  "description_en": "Once the entrance to a sprawling Mughal garden, Chauburji retains vivid blue-and-yellow tile panels, Quranic calligraphy, and four octagonal corner turrets.",
+  "description_ur": "ماضی میں ایک وسیع مغل باغ کا داخلی دروازہ رہنے والی یہ عمارت اپنے چار میناروں اور کاشی کاری کے باعث لاہور کی شناخت ہے۔",
+  "facts_en": [
+    "Dated by inscription to 1056 AH (1646 CE).",
+    "One corner tower collapsed in an 1843 earthquake and was later restored.",
+    "Served as a gateway to a vanished riverside Mughal garden."
+  ],
+  "facts_ur": [
+    "کتبے کے مطابق 1056 ہجری (1646 عیسوی) میں تعمیر ہوا۔",
+    "1843 کے زلزلے میں ایک برج گر گیا تھا جسے بعد میں بحال کیا گیا۔",
+    "یہ دروازہ ایک قدیم مغل باغ کا حصہ تھا۔"
+  ],
+  "audio_script_en": "Welcome to Chauburji Gateway in Lahore, Punjab. Built during 1646 under Attributed to Princess Jahanara Begum / Zeb-un-Nisa era, it represents Four-towered Mughal garden gateway. Chauburji ('Four Towers') is a surviving 1646 Mughal garden gateway standing along Multan Road in Lahore. Its four octagonal corner towers clad in blue, turquoise, and yellow Mughal tilework.",
+  "audio_script_ur": "لاہور، Punjab میں واقع چوبرجی میں خوش آمدید۔ یہ 1646 کے دوران شہزادی جہاں آرا بیگم کے دور سے منسوب کے عہد میں تعمیر ہوا اور چار برجوں والا مغل باغ کا دروازہ کا شاہکار ہے۔ چوبرجی لاہور کی ملتان روڈ پر واقع 1646 کا ایک خوبصورت مغل باغی دروازہ ہے۔ نیلی، فیروزی اور زرد کاشی کاری سے مزین چار خوبصورت برجوں کے لیے مشہور۔",
+  "timings_en": "Visible continuously from the roundabout; perimeter access during daytime.",
+  "timings_ur": "چوک سے ہر وقت نظر آتا ہے؛ اندرونی احاطہ دن کے اوقات میں دیکھا جا سکتا ہے۔",
+  "ticket_en": "No ticket required for exterior viewing.",
+  "ticket_ur": "بیرونی مشاہدے کے لیے کوئی ٹکٹ نہیں۔",
+  "how_to_reach_en": "At Chauburji Chowk on Multan Road, Lahore; Orange Line Metro Chauburji station stops right nearby.",
+  "how_to_reach_ur": "ملتان روڈ چوبرجی چوک لاہور؛ اورنج لائن میٹرو کے چوبرجی اسٹیشن کے بالکل قریب۔",
+  "visiting_notes_en": "Timings: Visible continuously from the roundabout; perimeter access during daytime. | Ticket: No ticket required for exterior viewing. | How to reach: At Chauburji Chowk on Multan Road, Lahore; Orange Line Metro Chauburji station stops right nearby.",
+  "visiting_notes_ur": "اوقات: چوک سے ہر وقت نظر آتا ہے؛ اندرونی احاطہ دن کے اوقات میں دیکھا جا سکتا ہے۔ | ٹکٹ: بیرونی مشاہدے کے لیے کوئی ٹکٹ نہیں۔ | رسائی: ملتان روڈ چوبرجی چوک لاہور؛ اورنج لائن میٹرو کے چوبرجی اسٹیشن کے بالکل قریب۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "monument",
+      "caption_en": "Architectural plate of Chauburji Gateway",
+      "caption_ur": "چوبرجی کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

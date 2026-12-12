@@ -1,0 +1,58 @@
+[
+  {
+    "id": "punjab-heritage",
+    "title_en": "Punjab Heritage Expansion",
+    "title_ur": "پنجاب ورثہ توسیعی پیک",
+    "description_en": "Additional forts, tombs, and historic sites across Bahawalpur, Multan, and central Punjab.",
+    "description_ur": "بہاولپور، ملتان اور وسطی پنجاب کے اضافی قلعے، مقبرے اور تاریخی مقامات۔",
+    "province": "Punjab",
+    "version": 1,
+    "place_ids": [
+      "derawar-fort",
+      "tomb-of-shah-rukn-e-alam",
+      "noor-mahal"
+    ]
+  },
+  {
+    "id": "sindh-heritage",
+    "title_en": "Sindh Heritage Expansion",
+    "title_ur": "سندھ ورثہ توسیعی پیک",
+    "description_en": "Historic mosques, forts, and palaces across Thatta, Jamshoro, and Khairpur.",
+    "description_ur": "ٹھٹھہ، جامشورو اور خیرپور کی تاریخی مساجد، قلعے اور محلات۔",
+    "province": "Sindh",
+    "version": 1,
+    "place_ids": [
+      "shah-jahan-mosque-thatta",
+      "ranikot-fort",
+      "kot-diji-fort"
+    ]
+  },
+  {
+    "id": "kp-gandhara",
+    "title_en": "Khyber Pakhtunkhwa & Gandhara",
+    "title_ur": "خیبر پختونخوا اور گندھارا پیک",
+    "description_en": "Iconic Peshawar monuments, Swat Buddhist sites, and frontier forts.",
+    "description_ur": "پشاور کی یادگاریں، سوات کے بدھ مت آثار اور سرحدی قلعے۔",
+    "province": "Khyber Pakhtunkhwa",
+    "version": 1,
+    "place_ids": [
+      "mahabat-khan-mosque",
+      "bala-hisar-fort",
+      "butkara-stupa"
+    ]
+  },
+  {
+    "id": "north-balochistan",
+    "title_en": "North & Balochistan Explorer",
+    "title_ur": "شمالی علاقہ جات اور بلوچستان پیک",
+    "description_en": "Neolithic Balochistan, Himalayan forts of Hunza & Baltistan, and northern heritage.",
+    "description_ur": "بلوچستان کے قدیم آثار، ہنزہ و بلتستان کے قلعے اور شمالی ورثہ۔",
+    "province": "Gilgit-Baltistan & Balochistan",
+    "version": 1,
+    "place_ids": [
+      "mehrgarh",
+      "altit-fort",
+      "shigar-fort"
+    ]
+  }
+]

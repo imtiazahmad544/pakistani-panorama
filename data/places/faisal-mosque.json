@@ -1,0 +1,78 @@
+{
+  "id": "faisal-mosque",
+  "slug": "faisal-mosque",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Faisal Mosque",
+  "name_ur": "فیصل مسجد",
+  "aliases": [
+    "shah faisal masjid",
+    "faisal masjid islamabad"
+  ],
+  "city_en": "Islamabad",
+  "city_ur": "اسلام آباد",
+  "province": "Islamabad Capital Territory",
+  "latitude": 33.7295,
+  "longitude": 73.0372,
+  "categories": [
+    "mosque",
+    "modern-heritage"
+  ],
+  "era_en": "Modern Heritage",
+  "era_ur": "جدید قومی ورثہ",
+  "built_period": "1976–1986",
+  "builder_en": "Designed by Turkish architect Vedat Dalokay; funded by Saudi Arabia",
+  "builder_ur": "ترک معمار ودات دالوکے کا ڈیزائن کردہ",
+  "architecture_style_en": "Contemporary modernist Bedouin-tent mosque without a traditional dome",
+  "architecture_style_ur": "بغیر گنبد کے جدید خیمہ نما اسلامی طرزِ تعمیر",
+  "material_en": "White concrete shells clad in white marble with four 88-metre minarets",
+  "material_ur": "سفید کنکریٹ اور سنگِ مرمر، چار 88 میٹر بلند مینار",
+  "famous_for_en": "Iconic eight-sided tent-like prayer hall set against the Margalla Hills.",
+  "famous_for_ur": "مارگلہ کی پہاڑیوں کے دامن میں خیمہ نما مرکزی ہال اور چار بلند میناروں کے لیے دنیا بھر میں مشہور۔",
+  "summary_en": "Cradled at the foot of the Margalla Hills, Faisal Mosque is Pakistan's national mosque and a landmark of 20th-century Islamic architecture.",
+  "summary_ur": "مارگلہ کے دامن میں واقع فیصل مسجد پاکستان کی قومی مسجد اور جدید اسلامی فنِ تعمیر کا شاہکار ہے۔",
+  "description_en": "Replacing the traditional dome with an angular eight-faceted concrete shell inspired by a desert Bedouin tent, Vedat Dalokay's design accommodates tens of thousands across its prayer hall and terraced courtyard.",
+  "description_ur": "روایتی گنبد کے بجائے صحرائی خیمے سے متاثر آٹھ کونوں والا ڈھانچہ اور 88 میٹر بلند چار مینار اسے منفرد بناتے ہیں۔",
+  "facts_en": [
+    "Construction ran from 1976 to 1986; named after King Faisal bin Abdulaziz.",
+    "Four pencil-like minarets stand approximately 88–90 metres tall.",
+    "Can hold over 100,000 worshippers across the hall, courtyard, and grounds."
+  ],
+  "facts_ur": [
+    "1976 سے 1986 تک تعمیر ہوئی اور شاہ فیصل بن عبدالعزیز سے منسوب ہے۔",
+    "چاروں میناروں کی بلندی تقریباً 88 سے 90 میٹر ہے۔",
+    "ہال، صحن اور احاطے میں ایک لاکھ سے زائد نمازیوں کی گنجائش ہے۔"
+  ],
+  "audio_script_en": "Welcome to Faisal Mosque in Islamabad, Islamabad Capital Territory. Built during 1976–1986 under Designed by Turkish architect Vedat Dalokay; funded by Saudi Arabia, it represents Contemporary modernist Bedouin-tent mosque without a traditional dome. Cradled at the foot of the Margalla Hills, Faisal Mosque is Pakistan's national mosque and a landmark of 20th-century Islamic architecture. Iconic eight-sided tent-like prayer hall set against the Margalla Hills.",
+  "audio_script_ur": "اسلام آباد، Islamabad Capital Territory میں واقع فیصل مسجد میں خوش آمدید۔ یہ 1976–1986 کے دوران ترک معمار ودات دالوکے کا ڈیزائن کردہ کے عہد میں تعمیر ہوا اور بغیر گنبد کے جدید خیمہ نما اسلامی طرزِ تعمیر کا شاہکار ہے۔ مارگلہ کے دامن میں واقع فیصل مسجد پاکستان کی قومی مسجد اور جدید اسلامی فنِ تعمیر کا شاہکار ہے۔ مارگلہ کی پہاڑیوں کے دامن میں خیمہ نما مرکزی ہال اور چار بلند میناروں کے لیے دنیا بھر میں مشہور۔",
+  "timings_en": "Open daily; non-Muslim visitors are generally welcome outside congregational prayer hours.",
+  "timings_ur": "روزانہ کھلی رہتی ہے؛ باجماعت نماز کے اوقات کے علاوہ سیاح زیارت کر سکتے ہیں۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "At the northern end of Faisal Avenue in Sector E-7/E-8, Islamabad.",
+  "how_to_reach_ur": "اسلام آباد میں فیصل ایونیو کے شمالی سرے پر سیکٹر ای سیون/ای ایٹ کے دامن میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily; non-Muslim visitors are generally welcome outside congregational prayer hours. | Ticket: Free entry. | How to reach: At the northern end of Faisal Avenue in Sector E-7/E-8, Islamabad.",
+  "visiting_notes_ur": "اوقات: روزانہ کھلی رہتی ہے؛ باجماعت نماز کے اوقات کے علاوہ سیاح زیارت کر سکتے ہیں۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: اسلام آباد میں فیصل ایونیو کے شمالی سرے پر سیکٹر ای سیون/ای ایٹ کے دامن میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "mosque",
+      "caption_en": "Architectural plate of Faisal Mosque",
+      "caption_ur": "فیصل مسجد کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

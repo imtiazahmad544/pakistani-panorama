@@ -1,0 +1,71 @@
+{
+  "dataset_version": 1,
+  "bundled_count": 89,
+  "total_count": 101,
+  "packs": [
+    {
+      "id": "punjab-heritage",
+      "title_en": "Punjab Heritage Expansion",
+      "title_ur": "پنجاب ورثہ توسیعی پیک",
+      "description_en": "Additional forts, tombs, and historic sites across Bahawalpur, Multan, and central Punjab.",
+      "description_ur": "بہاولپور، ملتان اور وسطی پنجاب کے اضافی قلعے، مقبرے اور تاریخی مقامات۔",
+      "province": "Punjab",
+      "version": 1,
+      "place_ids": [
+        "derawar-fort",
+        "tomb-of-shah-rukn-e-alam",
+        "noor-mahal"
+      ],
+      "size_bytes": 35110,
+      "sha256": "080fdfc912fea7a1f50b7cdbf276563cc34898579359471b31bdaac49d10ef41"
+    },
+    {
+      "id": "sindh-heritage",
+      "title_en": "Sindh Heritage Expansion",
+      "title_ur": "سندھ ورثہ توسیعی پیک",
+      "description_en": "Historic mosques, forts, and palaces across Thatta, Jamshoro, and Khairpur.",
+      "description_ur": "ٹھٹھہ، جامشورو اور خیرپور کی تاریخی مساجد، قلعے اور محلات۔",
+      "province": "Sindh",
+      "version": 1,
+      "place_ids": [
+        "shah-jahan-mosque-thatta",
+        "ranikot-fort",
+        "kot-diji-fort"
+      ],
+      "size_bytes": 35483,
+      "sha256": "0f9c2771fd6fbdb347585c79e74359cc481e50cbb365e0b83cc91177eb3efe4d"
+    },
+    {
+      "id": "kp-gandhara",
+      "title_en": "Khyber Pakhtunkhwa & Gandhara",
+      "title_ur": "خیبر پختونخوا اور گندھارا پیک",
+      "description_en": "Iconic Peshawar monuments, Swat Buddhist sites, and frontier forts.",
+      "description_ur": "پشاور کی یادگاریں، سوات کے بدھ مت آثار اور سرحدی قلعے۔",
+      "province": "Khyber Pakhtunkhwa",
+      "version": 1,
+      "place_ids": [
+        "mahabat-khan-mosque",
+        "bala-hisar-fort",
+        "butkara-stupa"
+      ],
+      "size_bytes": 35882,
+      "sha256": "933a99b409ad0e08f9dba9c75fd61b95dbc6efd255bcadce975dfba5920842ce"
+    },
+    {
+      "id": "north-balochistan",
+      "title_en": "North & Balochistan Explorer",
+      "title_ur": "شمالی علاقہ جات اور بلوچستان پیک",
+      "description_en": "Neolithic Balochistan, Himalayan forts of Hunza & Baltistan, and northern heritage.",
+      "description_ur": "بلوچستان کے قدیم آثار، ہنزہ و بلتستان کے قلعے اور شمالی ورثہ۔",
+      "province": "Gilgit-Baltistan & Balochistan",
+      "version": 1,
+      "place_ids": [
+        "mehrgarh",
+        "altit-fort",
+        "shigar-fort"
+      ],
+      "size_bytes": 37003,
+      "sha256": "f329964f4c3c3b90c424afda6362651d83f9d5f33acfc845bf05c243896717d8"
+    }
+  ]
+}

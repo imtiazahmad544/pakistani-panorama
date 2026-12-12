@@ -1,0 +1,78 @@
+{
+  "id": "chaukhandi-tombs",
+  "slug": "chaukhandi-tombs",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Chaukhandi Tombs",
+  "name_ur": "چوکھنڈی قبرستان",
+  "aliases": [
+    "chaukhandi karachi",
+    "jokhio tombs"
+  ],
+  "city_en": "Karachi",
+  "city_ur": "کراچی",
+  "province": "Sindh",
+  "latitude": 24.8639,
+  "longitude": 67.2708,
+  "categories": [
+    "tomb",
+    "archaeology"
+  ],
+  "era_en": "15th–18th Century Sindhi-Baloch Era",
+  "era_ur": "پندرہویں تا اٹھارہویں صدی",
+  "built_period": "15th–18th centuries CE",
+  "builder_en": "Jokhio and Baloch tribal families",
+  "builder_ur": "جوکھیو اور بلوچ قبائل",
+  "architecture_style_en": "Stepped pyramidal sandstone cenotaphs with intricate geometric reliefs",
+  "architecture_style_ur": "اہرام نما سیڑھی دار زرد پتھر کے منقش مقبرے",
+  "material_en": "Carved buff sandstone joined without mortar",
+  "material_ur": "بغیر گارے کے جڑے ہوئے تراشیدہ زرد پتھر",
+  "famous_for_en": "Elaborate stone-carved stepped graves depicting jewellery motifs for women and horsemen/weapons for warriors.",
+  "famous_for_ur": "زرد پتھر پر باریک کندہ کاری جن میں مردوں کی قبروں پر ہتھیار اور خواتین کی قبروں پر زیورات کے نقش بنے ہیں۔",
+  "summary_en": "East of Karachi along the National Highway, Chaukhandi preserves hundreds of masterfully carved sandstone tombs.",
+  "summary_ur": "کراچی کے مشرق میں نیشنل ہائی وے پر واقع چوکھنڈی قبرستان سندھی سنگ تراشی کا نادر نمونہ ہے۔",
+  "description_en": "Raised as stacked rectangular stone slabs tapering upward, the Chaukhandi monuments carry astonishing geometric filigree, floral medallions, and symbolic reliefs held together largely by gravity and precision fitting.",
+  "description_ur": "اوپر کی جانب تنگ ہوتی پتھر کی تہوں پر مبنی ان قبروں پر گلکاری، جیومیٹری کے نقوش اور علامتی تصاویر نہایت صفائی سے تراشی گئی ہیں۔",
+  "facts_en": [
+    "Dating primarily to the 15th–18th centuries.",
+    "On Pakistan's UNESCO World Heritage Tentative List.",
+    "Women's tombs feature carved necklaces and bangles; men's feature horses and swords."
+  ],
+  "facts_ur": [
+    "پندرہویں تا اٹھارہویں صدی کے درمیان تعمیر ہوئے۔",
+    "پاکستان کی یونیسکو عارضی فہرست میں شامل ہیں۔",
+    "قبروں پر زیورات یا تلوار و گھوڑوں کے نقوش مدفون شخص کی شناخت ظاہر کرتے ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Chaukhandi Tombs in Karachi, Sindh. Built during 15th–18th centuries CE under Jokhio and Baloch tribal families, it represents Stepped pyramidal sandstone cenotaphs with intricate geometric reliefs. East of Karachi along the National Highway, Chaukhandi preserves hundreds of masterfully carved sandstone tombs. Elaborate stone-carved stepped graves depicting jewellery motifs for women and horsemen/weapons for warriors.",
+  "audio_script_ur": "کراچی، Sindh میں واقع چوکھنڈی قبرستان میں خوش آمدید۔ یہ 15th–18th centuries CE کے دوران جوکھیو اور بلوچ قبائل کے عہد میں تعمیر ہوا اور اہرام نما سیڑھی دار زرد پتھر کے منقش مقبرے کا شاہکار ہے۔ کراچی کے مشرق میں نیشنل ہائی وے پر واقع چوکھنڈی قبرستان سندھی سنگ تراشی کا نادر نمونہ ہے۔ زرد پتھر پر باریک کندہ کاری جن میں مردوں کی قبروں پر ہتھیار اور خواتین کی قبروں پر زیورات کے نقش بنے ہیں۔",
+  "timings_en": "Open daily during daylight hours.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے۔",
+  "ticket_en": "Free or nominal heritage fee; verify locally.",
+  "ticket_ur": "مفت یا معمولی فیس؛ موقع پر معلوم کریں۔",
+  "how_to_reach_en": "About 29 km east of central Karachi off N-5 National Highway near Landhi.",
+  "how_to_reach_ur": "لانڈھی کے قریب نیشنل ہائی وے این فائیو پر کراچی سے تقریباً 29 کلومیٹر مشرق میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daylight hours. | Ticket: Free or nominal heritage fee; verify locally. | How to reach: About 29 km east of central Karachi off N-5 National Highway near Landhi.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا رہتا ہے۔ | ٹکٹ: مفت یا معمولی فیس؛ موقع پر معلوم کریں۔ | رسائی: لانڈھی کے قریب نیشنل ہائی وے این فائیو پر کراچی سے تقریباً 29 کلومیٹر مشرق میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Chaukhandi Tombs",
+      "caption_ur": "چوکھنڈی قبرستان کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

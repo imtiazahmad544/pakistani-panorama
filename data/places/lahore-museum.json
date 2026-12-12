@@ -1,0 +1,78 @@
+{
+  "id": "lahore-museum",
+  "slug": "lahore-museum",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Lahore Museum (Ajaib Ghar)",
+  "name_ur": "لاہور میوزیم (عجائب گھر)",
+  "aliases": [
+    "ajaib ghar",
+    "lahore museum mall road"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.5681,
+  "longitude": 74.3072,
+  "categories": [
+    "museum",
+    "colonial"
+  ],
+  "era_en": "19th Century Indo-Saracenic Heritage",
+  "era_ur": "انیسویں صدی کا انڈو سارسینک ورثہ",
+  "built_period": "1890–1894",
+  "builder_en": "Designed by Bhai Ram Singh and John Lockwood Kipling",
+  "builder_ur": "بھائی رام سنگھ اور جان لاک ووڈ کپلنگ کا ڈیزائن کردہ",
+  "architecture_style_en": "Indo-Saracenic red-brick and marble civic museum",
+  "architecture_style_ur": "انڈو سارسینک سرخ اینٹوں اور سنگِ مرمر کی عمارت",
+  "material_en": "Red brickwork, carved wood, sandstone, and white marble domes",
+  "material_ur": "سرخ اینٹیں، منقش لکڑی اور سفید گنبد",
+  "famous_for_en": "Pakistan's premier museum holding the Fasting Siddhartha (Gandhara) and Indus Valley treasures.",
+  "famous_for_ur": "پاکستان کا عظیم ترین عجائب گھر جہاں فاقہ کش بدھ کا مشہور گندھارا مجسمہ اور وادیِ سندھ کے نوادرات محفوظ ہیں۔",
+  "summary_en": "Opened on Mall Road in 1894, Lahore Museum houses Pakistan's richest collection of Gandhara, Indus, Mughal, and Independence artifacts.",
+  "summary_ur": "1894 میں مال روڈ پر قائم ہونے والا لاہور میوزیم گندھارا، وادیِ سندھ، مغل اور تحریکِ آزادی کے نوادرات کا خزانہ ہے۔",
+  "description_en": "Originally curated by John Lockwood Kipling and designed in partnership with Bhai Ram Singh, the red-brick landmark welcomes visitors beneath Sadequain's ceiling mural into galleries spanning millennia.",
+  "description_ur": "بھائی رام سنگھ کے ڈیزائن کردہ اس عجائب گھر کی گیلریوں میں گندھارا مجسمہ سازی، قدیم سکے، مخطوطات اور صادقین کا فن پارہ شامل ہے۔",
+  "facts_en": [
+    "Founded in 1865 and moved to its present Mall Road building in 1894.",
+    "Houses the iconic Gandhara sculpture of the Fasting Buddha.",
+    "Directly opposite the historic Tollinton Market and NCA."
+  ],
+  "facts_ur": [
+    "1865 میں قائم ہوا اور 1894 میں موجودہ مال روڈ عمارت میں منتقل ہوا۔",
+    "فاقہ کش بدھ کا عالمی شہرت یافتہ گندھارا مجسمہ یہیں محفوظ ہے۔",
+    "ٹولنٹن مارکیٹ اور این سی اے کے عین سامنے واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Lahore Museum (Ajaib Ghar) in Lahore, Punjab. Built during 1890–1894 under Designed by Bhai Ram Singh and John Lockwood Kipling, it represents Indo-Saracenic red-brick and marble civic museum. Opened on Mall Road in 1894, Lahore Museum houses Pakistan's richest collection of Gandhara, Indus, Mughal, and Independence artifacts. Pakistan's premier museum holding the Fasting Siddhartha (Gandhara) and Indus Valley treasures.",
+  "audio_script_ur": "لاہور، Punjab میں واقع لاہور میوزیم (عجائب گھر) میں خوش آمدید۔ یہ 1890–1894 کے دوران بھائی رام سنگھ اور جان لاک ووڈ کپلنگ کا ڈیزائن کردہ کے عہد میں تعمیر ہوا اور انڈو سارسینک سرخ اینٹوں اور سنگِ مرمر کی عمارت کا شاہکار ہے۔ 1894 میں مال روڈ پر قائم ہونے والا لاہور میوزیم گندھارا، وادیِ سندھ، مغل اور تحریکِ آزادی کے نوادرات کا خزانہ ہے۔ پاکستان کا عظیم ترین عجائب گھر جہاں فاقہ کش بدھ کا مشہور گندھارا مجسمہ اور وادیِ سندھ کے نوادرات محفوظ ہیں۔",
+  "timings_en": "Open daily except public holidays/weekly off-day (verify locally).",
+  "timings_ur": "روزانہ کھلا رہتا ہے سوائے سرکاری یا ہفتہ وار تعطیل کے؛ اوقات مقامی طور پر معلوم کریں۔",
+  "ticket_en": "Ticketed museum (verify local/student/foreign rates at counter).",
+  "ticket_ur": "میوزیم ٹکٹ لاگو ہے؛ کاؤنٹر پر نرخ معلوم کریں۔",
+  "how_to_reach_en": "On Shahrah-e-Quaid-e-Azam (Mall Road), opposite Anarkali/NCA, Lahore.",
+  "how_to_reach_ur": "مال روڈ لاہور پر این سی اے اور انارکلی کے سامنے واقع۔",
+  "visiting_notes_en": "Timings: Open daily except public holidays/weekly off-day (verify locally). | Ticket: Ticketed museum (verify local/student/foreign rates at counter). | How to reach: On Shahrah-e-Quaid-e-Azam (Mall Road), opposite Anarkali/NCA, Lahore.",
+  "visiting_notes_ur": "اوقات: روزانہ کھلا رہتا ہے سوائے سرکاری یا ہفتہ وار تعطیل کے؛ اوقات مقامی طور پر معلوم کریں۔ | ٹکٹ: میوزیم ٹکٹ لاگو ہے؛ کاؤنٹر پر نرخ معلوم کریں۔ | رسائی: مال روڈ لاہور پر این سی اے اور انارکلی کے سامنے واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "monument",
+      "caption_en": "Architectural plate of Lahore Museum (Ajaib Ghar)",
+      "caption_ur": "لاہور میوزیم (عجائب گھر) کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

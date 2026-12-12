@@ -1,0 +1,78 @@
+{
+  "id": "jamrud-fort",
+  "slug": "jamrud-fort",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Jamrud Fort",
+  "name_ur": "قلعہ جمرود",
+  "aliases": [
+    "qila jamrud",
+    "fatehgarh fort"
+  ],
+  "city_en": "Jamrud (Khyber)",
+  "city_ur": "جمرود (خیبر)",
+  "province": "Khyber Pakhtunkhwa",
+  "latitude": 34.0003,
+  "longitude": 71.3758,
+  "categories": [
+    "fort",
+    "sikh"
+  ],
+  "era_en": "19th Century Frontier Fort",
+  "era_ur": "انیسویں صدی کا سرحدی قلعہ",
+  "built_period": "1836",
+  "builder_en": "Sikh General Hari Singh Nalwa",
+  "builder_ur": "سکھ جنرل ہری سنگھ نلوا",
+  "architecture_style_en": "Stepped mud-and-stone terraced fortress",
+  "architecture_style_ur": "مٹی اور پتھر کا چوکور فصیل دار قلعہ",
+  "material_en": "Thick mud-and-rubble masonry with corner bastions",
+  "material_ur": "مٹی اور پتھر کی موٹی فصیلیں",
+  "famous_for_en": "1836 fortress guarding the mouth of the Khyber Pass right next to Bab-e-Khyber.",
+  "famous_for_ur": "بابِ خیبر کے بالکل ساتھ واقع 1836 کا تاریخی قلعہ جو درہ خیبر کے دہانے کی حفاظت کرتا تھا۔",
+  "summary_en": "Built in 1836 at the mouth of the Khyber Pass, Jamrud Fort stands immediately beside Bab-e-Khyber.",
+  "summary_ur": "1836 میں درہ خیبر کے دہانے پر بنایا گیا قلعہ جمرود بابِ خیبر کے بالکل پہلو میں واقع ہے۔",
+  "description_en": "Designed in concentric stepped bastions resembling a moored ship from afar, Jamrud Fort witnessed fierce 1837 battles and later served as a frontier garrison post.",
+  "description_ur": "دور سے بحری جہاز کی مانند دکھائی دینے والا یہ قلعہ 1837 کی تاریخی جنگوں کا گواہ ہے اور سرحدی چوکی کے طور پر استعمال ہوتا رہا۔",
+  "facts_en": [
+    "Constructed rapidly in late 1836 at the entrance to the Khyber Pass.",
+    "Site of the Battle of Jamrud in April 1837.",
+    "Presently used by security forces; public interior entry is restricted."
+  ],
+  "facts_ur": [
+    "1836 کے آخر میں درہ خیبر کے دہانے پر تیزی سے تعمیر کیا گیا۔",
+    "اپریل 1837 کی جنگِ جمرود کا مرکز رہا۔",
+    "اس وقت سکیورٹی فورسز کے زیرِ استعمال ہے؛ اندرونی داخلہ محدود ہے۔"
+  ],
+  "audio_script_en": "Welcome to Jamrud Fort in Jamrud (Khyber), Khyber Pakhtunkhwa. Built during 1836 under Sikh General Hari Singh Nalwa, it represents Stepped mud-and-stone terraced fortress. Built in 1836 at the mouth of the Khyber Pass, Jamrud Fort stands immediately beside Bab-e-Khyber. 1836 fortress guarding the mouth of the Khyber Pass right next to Bab-e-Khyber.",
+  "audio_script_ur": "جمرود (خیبر)، Khyber Pakhtunkhwa میں واقع قلعہ جمرود میں خوش آمدید۔ یہ 1836 کے دوران سکھ جنرل ہری سنگھ نلوا کے عہد میں تعمیر ہوا اور مٹی اور پتھر کا چوکور فصیل دار قلعہ کا شاہکار ہے۔ 1836 میں درہ خیبر کے دہانے پر بنایا گیا قلعہ جمرود بابِ خیبر کے بالکل پہلو میں واقع ہے۔ بابِ خیبر کے بالکل ساتھ واقع 1836 کا تاریخی قلعہ جو درہ خیبر کے دہانے کی حفاظت کرتا تھا۔",
+  "timings_en": "Exterior visible from Khyber Road; interior entry restricted.",
+  "timings_ur": "سڑک سے بیرونی منظر دیکھا جا سکتا ہے؛ اندرونی داخلہ محدود ہے۔",
+  "ticket_en": "Not open for general public ticketing.",
+  "ticket_ur": "عوامی ٹکٹ دستیاب نہیں۔",
+  "how_to_reach_en": "Adjacent to Bab-e-Khyber in Jamrud, ~18 km west of Peshawar.",
+  "how_to_reach_ur": "جمرود میں بابِ خیبر کے بالکل ساتھ واقع۔",
+  "visiting_notes_en": "Timings: Exterior visible from Khyber Road; interior entry restricted. | Ticket: Not open for general public ticketing. | How to reach: Adjacent to Bab-e-Khyber in Jamrud, ~18 km west of Peshawar.",
+  "visiting_notes_ur": "اوقات: سڑک سے بیرونی منظر دیکھا جا سکتا ہے؛ اندرونی داخلہ محدود ہے۔ | ٹکٹ: عوامی ٹکٹ دستیاب نہیں۔ | رسائی: جمرود میں بابِ خیبر کے بالکل ساتھ واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Jamrud Fort",
+      "caption_ur": "قلعہ جمرود کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

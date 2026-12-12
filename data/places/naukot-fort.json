@@ -1,0 +1,79 @@
+{
+  "id": "naukot-fort",
+  "slug": "naukot-fort",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Naukot Fort",
+  "name_ur": "قلعہ نوکوٹ",
+  "aliases": [
+    "naokot fort",
+    "thar fort"
+  ],
+  "city_en": "Tharparkar",
+  "city_ur": "تھرپارکر",
+  "province": "Sindh",
+  "latitude": 24.8556,
+  "longitude": 69.4422,
+  "categories": [
+    "fort",
+    "talpur",
+    "desert"
+  ],
+  "era_en": "Talpur Era (19th Century)",
+  "era_ur": "تالپور دور (انیسویں صدی)",
+  "built_period": "1814",
+  "builder_en": "Mir Karam Ali Khan Talpur",
+  "builder_ur": "میر کرم علی خان تالپور",
+  "architecture_style_en": "Compact square baked-brick desert fortress",
+  "architecture_style_ur": "پختہ اینٹوں کا چوکور تھری قلعہ",
+  "material_en": "Burnt brick and lime mortar with nine semi-circular bastions",
+  "material_ur": "پکی اینٹیں اور نو نیم دائرہ برج",
+  "famous_for_en": "Gateway fortress to the Thar Desert built by the Talpur Mirs in 1814.",
+  "famous_for_ur": "1814 میں تالپور میروں کا تعمیر کردہ صحرائے تھر کا داخلی قلعہ۔",
+  "summary_en": "Built in 1814 at the edge of the Thar Desert, Naukot Fort guarded southern Sindh's desert frontier.",
+  "summary_ur": "1814 میں صحرائے تھر کے کنارے تعمیر ہونے والا قلعہ نوکوٹ جنوبی سندھ کا اہم دفاعی قلعہ تھا۔",
+  "description_en": "Featuring thick tapering brick walls, an arched entrance gate angled for defence, and commanding desert views from its battlements, Naukot Fort marks the road toward Mithi.",
+  "description_ur": "مضبوط ڈھلوان دیواروں اور دفاعی زاویے پر بنے داخلی دروازے والا یہ قلعہ مٹھی جانے والی شاہراہ پر نمایاں ہے۔",
+  "facts_en": [
+    "Constructed in 1814 under the Talpur Mirs of Hyderabad.",
+    "Equipped with nine semi-circular bastions and a bent defensive entrance.",
+    "Stands on the route connecting Mirpurkhas/Badin to Mithi in Tharparkar."
+  ],
+  "facts_ur": [
+    "1814 میں حیدرآباد کے تالپور حکمرانوں نے تعمیر کروایا۔",
+    "نو حفاظتی برج اور مڑا ہوا دفاعی دروازہ اس کی خصوصیت ہے۔",
+    "تھرپارکر (مٹھی) جانے والے راستے پر واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Naukot Fort in Tharparkar, Sindh. Built during 1814 under Mir Karam Ali Khan Talpur, it represents Compact square baked-brick desert fortress. Built in 1814 at the edge of the Thar Desert, Naukot Fort guarded southern Sindh's desert frontier. Gateway fortress to the Thar Desert built by the Talpur Mirs in 1814.",
+  "audio_script_ur": "تھرپارکر، Sindh میں واقع قلعہ نوکوٹ میں خوش آمدید۔ یہ 1814 کے دوران میر کرم علی خان تالپور کے عہد میں تعمیر ہوا اور پختہ اینٹوں کا چوکور تھری قلعہ کا شاہکار ہے۔ 1814 میں صحرائے تھر کے کنارے تعمیر ہونے والا قلعہ نوکوٹ جنوبی سندھ کا اہم دفاعی قلعہ تھا۔ 1814 میں تالپور میروں کا تعمیر کردہ صحرائے تھر کا داخلی قلعہ۔",
+  "timings_en": "Open heritage site during daytime.",
+  "timings_ur": "دن کے اوقات میں کھلا تاریخی مقام۔",
+  "ticket_en": "Free or nominal entry; verify locally.",
+  "ticket_ur": "مفت یا معمولی فیس؛ موقع پر معلوم کریں۔",
+  "how_to_reach_en": "Near Naukot town on the road toward Mithi, Tharparkar district.",
+  "how_to_reach_ur": "ضلع تھرپارکر میں مٹھی جانے والی سڑک پر نوکوٹ کے قریب واقع۔",
+  "visiting_notes_en": "Timings: Open heritage site during daytime. | Ticket: Free or nominal entry; verify locally. | How to reach: Near Naukot town on the road toward Mithi, Tharparkar district.",
+  "visiting_notes_ur": "اوقات: دن کے اوقات میں کھلا تاریخی مقام۔ | ٹکٹ: مفت یا معمولی فیس؛ موقع پر معلوم کریں۔ | رسائی: ضلع تھرپارکر میں مٹھی جانے والی سڑک پر نوکوٹ کے قریب واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Naukot Fort",
+      "caption_ur": "قلعہ نوکوٹ کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

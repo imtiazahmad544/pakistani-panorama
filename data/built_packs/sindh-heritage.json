@@ -1,0 +1,658 @@
+{
+  "pack": {
+    "id": "sindh-heritage",
+    "title_en": "Sindh Heritage Expansion",
+    "title_ur": "سندھ ورثہ توسیعی پیک",
+    "description_en": "Historic mosques, forts, and palaces across Thatta, Jamshoro, and Khairpur.",
+    "description_ur": "ٹھٹھہ، جامشورو اور خیرپور کی تاریخی مساجد، قلعے اور محلات۔",
+    "province": "Sindh",
+    "version": 1,
+    "place_ids": [
+      "shah-jahan-mosque-thatta",
+      "ranikot-fort",
+      "kot-diji-fort"
+    ],
+    "size_bytes": 35483,
+    "sha256": "0f9c2771fd6fbdb347585c79e74359cc481e50cbb365e0b83cc91177eb3efe4d"
+  },
+  "places": [
+    {
+      "id": "shah-jahan-mosque-thatta",
+      "slug": "shah-jahan-mosque-thatta",
+      "pack_id": "sindh-heritage",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Shah Jahan Mosque, Thatta",
+      "name_ur": "شاہ جہاں مسجد ٹھٹھہ",
+      "aliases": [
+        "badshahi mosque thatta",
+        "thatta mosque",
+        "93 domes mosque"
+      ],
+      "city_en": "Thatta",
+      "city_ur": "ٹھٹھہ",
+      "province": "Sindh",
+      "latitude": 24.7469,
+      "longitude": 67.9286,
+      "categories": [
+        "mosque",
+        "mughal"
+      ],
+      "era_en": "Mughal Era",
+      "era_ur": "مغل دور",
+      "built_period": "1644–1647 (courtyard completed 1659)",
+      "builder_en": "Emperor Shah Jahan",
+      "builder_ur": "شہنشاہ شاہ جہاں",
+      "architecture_style_en": "93-dome acoustic brick-and-kashi-tile Mughal mosque without minarets",
+      "architecture_style_ur": "بغیر میناروں اور 93 گنبدوں والی کاشی کاری مغل مسجد",
+      "material_en": "Red brick and intricate cobalt-blue and turquoise glazed tile mosaics",
+      "material_ur": "سرخ اینٹیں اور نیلی و فیروزی کاشی کاری کی ٹائلیں",
+      "famous_for_en": "93 acoustic domes that carry the imam's voice naturally across the entire hall, plus extraordinary blue geometric tilework.",
+      "famous_for_ur": "93 گنبدوں کا حیرت انگیز صوتی نظام (بغیر لاؤڈ اسپیکر آواز گونجنا) اور نیلی کاشی کاری کا شاہکار۔",
+      "summary_en": "Gifted to Thatta by Emperor Shah Jahan in 1647, this 93-domed mosque boasts the finest geometric tilework and natural acoustics in South Asia.",
+      "summary_ur": "1647 میں شہنشاہ شاہ جہاں کی جانب سے ٹھٹھہ کو تحفہ دی گئی یہ 93 گنبدوں والی مسجد صوتی انجینئرنگ اور کاشی کاری کا شاہکار ہے۔",
+      "description_en": "Unusual among major Mughal mosques for having no minarets, its 93 domes channel sound effortlessly from the mihrab to the back rows, while starry cobalt-blue ceramic mosaics gleam overhead.",
+      "description_ur": "بغیر کسی مینار کے تعمیر کی گئی اس مسجد کے 93 گنبد آواز کو محراب سے آخری صف تک بغیر کسی مائیک کے پہنچاتے ہیں۔",
+      "facts_en": [
+        "Built between 1644 and 1647 with brick-and-tile design inspired by Timurid Samarkand.",
+        "Contains 93 domes engineered for natural voice amplification.",
+        "On Pakistan's UNESCO World Heritage Tentative List."
+      ],
+      "facts_ur": [
+        "1644 سے 1647 میں تیموری و مغل طرز پر تعمیر ہوئی۔",
+        "قدرتی صوتی نظام کے لیے 93 گنبد بنائے گئے ہیں۔",
+        "پاکستان کی یونیسکو عارضی فہرست میں شامل ہے۔"
+      ],
+      "audio_script_en": "Welcome to Shah Jahan Mosque, Thatta in Thatta, Sindh. Built during 1644–1647 (courtyard completed 1659) under Emperor Shah Jahan, it represents 93-dome acoustic brick-and-kashi-tile Mughal mosque without minarets. Gifted to Thatta by Emperor Shah Jahan in 1647, this 93-domed mosque boasts the finest geometric tilework and natural acoustics in South Asia. 93 acoustic domes that carry the imam's voice naturally across the entire hall, plus extraordinary blue geometric tilework.",
+      "audio_script_ur": "ٹھٹھہ، Sindh میں واقع شاہ جہاں مسجد ٹھٹھہ میں خوش آمدید۔ یہ 1644–1647 (courtyard completed 1659) کے دوران شہنشاہ شاہ جہاں کے عہد میں تعمیر ہوا اور بغیر میناروں اور 93 گنبدوں والی کاشی کاری مغل مسجد کا شاہکار ہے۔ 1647 میں شہنشاہ شاہ جہاں کی جانب سے ٹھٹھہ کو تحفہ دی گئی یہ 93 گنبدوں والی مسجد صوتی انجینئرنگ اور کاشی کاری کا شاہکار ہے۔ 93 گنبدوں کا حیرت انگیز صوتی نظام (بغیر لاؤڈ اسپیکر آواز گونجنا) اور نیلی کاشی کاری کا شاہکار۔",
+      "timings_en": "Open daily; modest attire required.",
+      "timings_ur": "روزانہ کھلی رہتی ہے؛ باوقار لباس لازمی ہے۔",
+      "ticket_en": "Free entry (nominal shoe-keeping fee may apply).",
+      "ticket_ur": "داخلہ مفت (جوتوں کی حفاظت کی معمولی فیس ہو سکتی ہے)۔",
+      "how_to_reach_en": "In old Thatta town, ~5 minutes east of Makli Necropolis.",
+      "how_to_reach_ur": "مکلی قبرستان سے مشرق میں ٹھٹھہ شہر کے اندر پانچ منٹ کی مسافت پر۔",
+      "visiting_notes_en": "Timings: Open daily; modest attire required. | Ticket: Free entry (nominal shoe-keeping fee may apply). | How to reach: In old Thatta town, ~5 minutes east of Makli Necropolis.",
+      "visiting_notes_ur": "اوقات: روزانہ کھلی رہتی ہے؛ باوقار لباس لازمی ہے۔ | ٹکٹ: داخلہ مفت (جوتوں کی حفاظت کی معمولی فیس ہو سکتی ہے)۔ | رسائی: مکلی قبرستان سے مشرق میں ٹھٹھہ شہر کے اندر پانچ منٹ کی مسافت پر۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "mosque",
+          "caption_en": "Architectural plate of Shah Jahan Mosque, Thatta",
+          "caption_ur": "شاہ جہاں مسجد ٹھٹھہ کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "shah-jahan-mosque-thatta__history",
+          "place_id": "shah-jahan-mosque-thatta",
+          "intent": "history",
+          "question_en": "Tell me about the history of Shah Jahan Mosque, Thatta.",
+          "question_ur": "شاہ جہاں مسجد ٹھٹھہ کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Shah Jahan Mosque, Thatta",
+            "about Shah Jahan Mosque, Thatta",
+            "Shah Jahan Mosque, Thatta history",
+            "Shah Jahan Mosque, Thatta ki tareekh",
+            "Shah Jahan Mosque, Thatta kya hai",
+            "tell me about Shah Jahan Mosque, Thatta"
+          ],
+          "answer_en": "Gifted to Thatta by Emperor Shah Jahan in 1647, this 93-domed mosque boasts the finest geometric tilework and natural acoustics in South Asia. Unusual among major Mughal mosques for having no minarets, its 93 domes channel sound effortlessly from the mihrab to the back rows, while starry cobalt-blue ceramic mosaics gleam overhead.",
+          "answer_ur": "1647 میں شہنشاہ شاہ جہاں کی جانب سے ٹھٹھہ کو تحفہ دی گئی یہ 93 گنبدوں والی مسجد صوتی انجینئرنگ اور کاشی کاری کا شاہکار ہے۔ بغیر کسی مینار کے تعمیر کی گئی اس مسجد کے 93 گنبد آواز کو محراب سے آخری صف تک بغیر کسی مائیک کے پہنچاتے ہیں۔",
+          "origin": "generated"
+        },
+        {
+          "id": "shah-jahan-mosque-thatta__built_in",
+          "place_id": "shah-jahan-mosque-thatta",
+          "intent": "built_in",
+          "question_en": "When was Shah Jahan Mosque, Thatta built?",
+          "question_ur": "شاہ جہاں مسجد ٹھٹھہ کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Shah Jahan Mosque, Thatta built",
+            "Shah Jahan Mosque, Thatta built year",
+            "Shah Jahan Mosque, Thatta kab bana",
+            "Shah Jahan Mosque, Thatta kab tameer hua",
+            "era of Shah Jahan Mosque, Thatta"
+          ],
+          "answer_en": "Shah Jahan Mosque, Thatta dates to 1644–1647 (courtyard completed 1659) (Mughal Era).",
+          "answer_ur": "شاہ جہاں مسجد ٹھٹھہ کی تعمیر 1644–1647 (courtyard completed 1659) (مغل دور) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "shah-jahan-mosque-thatta__builder",
+          "place_id": "shah-jahan-mosque-thatta",
+          "intent": "builder",
+          "question_en": "Who built Shah Jahan Mosque, Thatta?",
+          "question_ur": "شاہ جہاں مسجد ٹھٹھہ کس نے بنوایا؟",
+          "aliases": [
+            "who built Shah Jahan Mosque, Thatta",
+            "builder of Shah Jahan Mosque, Thatta",
+            "Shah Jahan Mosque, Thatta kis ne banwaya",
+            "who constructed Shah Jahan Mosque, Thatta"
+          ],
+          "answer_en": "Shah Jahan Mosque, Thatta is associated with: Emperor Shah Jahan.",
+          "answer_ur": "شاہ جہاں مسجد ٹھٹھہ کی تعمیر شہنشاہ شاہ جہاں سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "shah-jahan-mosque-thatta__famous_for",
+          "place_id": "shah-jahan-mosque-thatta",
+          "intent": "famous_for",
+          "question_en": "What is Shah Jahan Mosque, Thatta famous for?",
+          "question_ur": "شاہ جہاں مسجد ٹھٹھہ کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Shah Jahan Mosque, Thatta famous for",
+            "famous for Shah Jahan Mosque, Thatta",
+            "Shah Jahan Mosque, Thatta kyun mashhoor hai",
+            "highlights of Shah Jahan Mosque, Thatta"
+          ],
+          "answer_en": "93 acoustic domes that carry the imam's voice naturally across the entire hall, plus extraordinary blue geometric tilework.",
+          "answer_ur": "93 گنبدوں کا حیرت انگیز صوتی نظام (بغیر لاؤڈ اسپیکر آواز گونجنا) اور نیلی کاشی کاری کا شاہکار۔",
+          "origin": "generated"
+        },
+        {
+          "id": "shah-jahan-mosque-thatta__architecture",
+          "place_id": "shah-jahan-mosque-thatta",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Shah Jahan Mosque, Thatta?",
+          "question_ur": "شاہ جہاں مسجد ٹھٹھہ کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Shah Jahan Mosque, Thatta architecture",
+            "Shah Jahan Mosque, Thatta style",
+            "Shah Jahan Mosque, Thatta material",
+            "Shah Jahan Mosque, Thatta kis cheez se bana hai"
+          ],
+          "answer_en": "Style: 93-dome acoustic brick-and-kashi-tile Mughal mosque without minarets. Materials: Red brick and intricate cobalt-blue and turquoise glazed tile mosaics.",
+          "answer_ur": "طرزِ تعمیر: بغیر میناروں اور 93 گنبدوں والی کاشی کاری مغل مسجد۔ تعمیراتی مواد: سرخ اینٹیں اور نیلی و فیروزی کاشی کاری کی ٹائلیں۔",
+          "origin": "generated"
+        },
+        {
+          "id": "shah-jahan-mosque-thatta__timings",
+          "place_id": "shah-jahan-mosque-thatta",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Shah Jahan Mosque, Thatta?",
+          "question_ur": "شاہ جہاں مسجد ٹھٹھہ کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Shah Jahan Mosque, Thatta timings",
+            "Shah Jahan Mosque, Thatta opening hours",
+            "Shah Jahan Mosque, Thatta kab khulta hai",
+            "when to visit Shah Jahan Mosque, Thatta"
+          ],
+          "answer_en": "Open daily; modest attire required. (Last verified: 2026-12-01)",
+          "answer_ur": "روزانہ کھلی رہتی ہے؛ باوقار لباس لازمی ہے۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "shah-jahan-mosque-thatta__ticket",
+          "place_id": "shah-jahan-mosque-thatta",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Shah Jahan Mosque, Thatta?",
+          "question_ur": "شاہ جہاں مسجد ٹھٹھہ کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Shah Jahan Mosque, Thatta ticket",
+            "Shah Jahan Mosque, Thatta ticket price",
+            "Shah Jahan Mosque, Thatta entry fee",
+            "Shah Jahan Mosque, Thatta ka ticket"
+          ],
+          "answer_en": "Free entry (nominal shoe-keeping fee may apply). (Last verified: 2026-12-01)",
+          "answer_ur": "داخلہ مفت (جوتوں کی حفاظت کی معمولی فیس ہو سکتی ہے)۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "shah-jahan-mosque-thatta__how_to_reach",
+          "place_id": "shah-jahan-mosque-thatta",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Shah Jahan Mosque, Thatta?",
+          "question_ur": "شاہ جہاں مسجد ٹھٹھہ کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Shah Jahan Mosque, Thatta",
+            "directions to Shah Jahan Mosque, Thatta",
+            "where is Shah Jahan Mosque, Thatta",
+            "Shah Jahan Mosque, Thatta kaise jayen",
+            "Shah Jahan Mosque, Thatta kahan hai"
+          ],
+          "answer_en": "Located in Thatta, Sindh. In old Thatta town, ~5 minutes east of Makli Necropolis.",
+          "answer_ur": "ٹھٹھہ، Sindh میں واقع ہے۔ مکلی قبرستان سے مشرق میں ٹھٹھہ شہر کے اندر پانچ منٹ کی مسافت پر۔",
+          "origin": "generated"
+        }
+      ]
+    },
+    {
+      "id": "ranikot-fort",
+      "slug": "ranikot-fort",
+      "pack_id": "sindh-heritage",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Ranikot Fort (Great Wall of Sindh)",
+      "name_ur": "قلعہ رنی کوٹ",
+      "aliases": [
+        "great wall of sindh",
+        "meeri kot",
+        "rani kot"
+      ],
+      "city_en": "Sann (Jamshoro)",
+      "city_ur": "سن (جامشورو)",
+      "province": "Sindh",
+      "latitude": 25.8964,
+      "longitude": 67.9022,
+      "categories": [
+        "fort",
+        "talpur"
+      ],
+      "era_en": "19th Century Talpur Rebuild / Earlier Origins",
+      "era_ur": "انیسویں صدی کا تالپور دور اور قدیم آثار",
+      "built_period": "Rebuilt early 19th century (c. 1812) by Talpurs; earlier walls debated",
+      "builder_en": "Talpur Mirs (Nawab Wali Muhammad Leghari supervised reconstruction)",
+      "builder_ur": "تالپور حکمران (نواب ولی محمد لغاری کی نگرانی میں تعمیرِ نو)",
+      "architecture_style_en": "Colossal mountain-ridge perimeter fortress spanning ~32 km",
+      "architecture_style_ur": "پہاڑی چوٹیوں پر پھیلی تقریباً 32 کلومیٹر طویل فصیل",
+      "material_en": "Dressed yellow sandstone and lime mortar",
+      "material_ur": "تراشیدہ زرد پتھر اور چونا گارا",
+      "famous_for_en": "Often called the Great Wall of Sindh—one of the largest forts by circumference anywhere in the world.",
+      "famous_for_ur": "سندھ کی دیوارِ چین کہلانے والا قلعہ جس کی فصیل دنیا کے طویل ترین قلعوں میں شمار ہوتی ہے۔",
+      "summary_en": "Snaking ~32 kilometres across the Kirthar foothills near Sann, Ranikot Fort encloses inner citadels Meeri Kot and Sher Garh.",
+      "summary_ur": "جامشورو کے قریب کھیرتھر کی پہاڑیوں پر 32 کلومیٹر تک پھیلا قلعہ رنی کوٹ اندرونی قلعوں میری کوٹ اور شیر گڑھ کو سموئے ہوئے ہے۔",
+      "description_en": "Known popularly as the Great Wall of Sindh, the massive stone wall rises and dips over desert gorges, protecting natural springs and the inner fortress of Meeri Kot.",
+      "description_ur": "پہاڑی دروں اور چوٹیوں کے اوپر بل کھاتی پتھر کی فصیل کے اندر میری کوٹ اور شیر گڑھ کے قلعے اور قدرتی چشمے واقع ہیں۔",
+      "facts_en": [
+        "Perimeter wall spans roughly 32 kilometres (20 miles).",
+        "Encloses inner forts Meeri Kot and Sher Garh.",
+        "On Pakistan's UNESCO World Heritage Tentative List."
+      ],
+      "facts_ur": [
+        "قلعے کی بیرونی فصیل تقریباً 32 کلومیٹر طویل ہے۔",
+        "اندر میری کوٹ اور شیر گڑھ کے دو مزید قلعے موجود ہیں۔",
+        "پاکستان کی یونیسکو عارضی فہرست میں شامل ہے۔"
+      ],
+      "audio_script_en": "Welcome to Ranikot Fort (Great Wall of Sindh) in Sann (Jamshoro), Sindh. Built during Rebuilt early 19th century (c. 1812) by Talpurs; earlier walls debated under Talpur Mirs (Nawab Wali Muhammad Leghari supervised reconstruction), it represents Colossal mountain-ridge perimeter fortress spanning ~32 km. Snaking ~32 kilometres across the Kirthar foothills near Sann, Ranikot Fort encloses inner citadels Meeri Kot and Sher Garh. Often called the Great Wall of Sindh—one of the largest forts by circumference anywhere in the world.",
+      "audio_script_ur": "سن (جامشورو)، Sindh میں واقع قلعہ رنی کوٹ میں خوش آمدید۔ یہ Rebuilt early 19th century (c. 1812) by Talpurs; earlier walls debated کے دوران تالپور حکمران (نواب ولی محمد لغاری کی نگرانی میں تعمیرِ نو) کے عہد میں تعمیر ہوا اور پہاڑی چوٹیوں پر پھیلی تقریباً 32 کلومیٹر طویل فصیل کا شاہکار ہے۔ جامشورو کے قریب کھیرتھر کی پہاڑیوں پر 32 کلومیٹر تک پھیلا قلعہ رنی کوٹ اندرونی قلعوں میری کوٹ اور شیر گڑھ کو سموئے ہوئے ہے۔ سندھ کی دیوارِ چین کہلانے والا قلعہ جس کی فصیل دنیا کے طویل ترین قلعوں میں شمار ہوتی ہے۔",
+      "timings_en": "Open daylight site; visit Nov–Feb with plenty of water.",
+      "timings_ur": "دن کی روشنی میں کھلا؛ نومبر تا فروری کا موسم اور پانی ساتھ رکھنا موزوں ہے۔",
+      "ticket_en": "Nominal entry/vehicle toll at gate; verify locally.",
+      "ticket_ur": "گیٹ پر معمولی فیس یا گاڑی ٹول لاگو ہو سکتا ہے؛ موقع پر معلوم کریں۔",
+      "how_to_reach_en": "About 30 km southwest of Sann off Indus Highway (N-55), Jamshoro district.",
+      "how_to_reach_ur": "ضلع جامشورو میں انڈس ہائی وے پر سن ٹاؤن سے تقریباً 30 کلومیٹر جنوب مغرب میں۔",
+      "visiting_notes_en": "Timings: Open daylight site; visit Nov–Feb with plenty of water. | Ticket: Nominal entry/vehicle toll at gate; verify locally. | How to reach: About 30 km southwest of Sann off Indus Highway (N-55), Jamshoro district.",
+      "visiting_notes_ur": "اوقات: دن کی روشنی میں کھلا؛ نومبر تا فروری کا موسم اور پانی ساتھ رکھنا موزوں ہے۔ | ٹکٹ: گیٹ پر معمولی فیس یا گاڑی ٹول لاگو ہو سکتا ہے؛ موقع پر معلوم کریں۔ | رسائی: ضلع جامشورو میں انڈس ہائی وے پر سن ٹاؤن سے تقریباً 30 کلومیٹر جنوب مغرب میں۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "fort",
+          "caption_en": "Architectural plate of Ranikot Fort (Great Wall of Sindh)",
+          "caption_ur": "قلعہ رنی کوٹ کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "ranikot-fort__history",
+          "place_id": "ranikot-fort",
+          "intent": "history",
+          "question_en": "Tell me about the history of Ranikot Fort (Great Wall of Sindh).",
+          "question_ur": "قلعہ رنی کوٹ کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Ranikot Fort",
+            "about Ranikot Fort",
+            "Ranikot Fort history",
+            "Ranikot Fort ki tareekh",
+            "Ranikot Fort kya hai",
+            "tell me about Ranikot Fort"
+          ],
+          "answer_en": "Snaking ~32 kilometres across the Kirthar foothills near Sann, Ranikot Fort encloses inner citadels Meeri Kot and Sher Garh. Known popularly as the Great Wall of Sindh, the massive stone wall rises and dips over desert gorges, protecting natural springs and the inner fortress of Meeri Kot.",
+          "answer_ur": "جامشورو کے قریب کھیرتھر کی پہاڑیوں پر 32 کلومیٹر تک پھیلا قلعہ رنی کوٹ اندرونی قلعوں میری کوٹ اور شیر گڑھ کو سموئے ہوئے ہے۔ پہاڑی دروں اور چوٹیوں کے اوپر بل کھاتی پتھر کی فصیل کے اندر میری کوٹ اور شیر گڑھ کے قلعے اور قدرتی چشمے واقع ہیں۔",
+          "origin": "generated"
+        },
+        {
+          "id": "ranikot-fort__built_in",
+          "place_id": "ranikot-fort",
+          "intent": "built_in",
+          "question_en": "When was Ranikot Fort (Great Wall of Sindh) built?",
+          "question_ur": "قلعہ رنی کوٹ کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Ranikot Fort built",
+            "Ranikot Fort built year",
+            "Ranikot Fort kab bana",
+            "Ranikot Fort kab tameer hua",
+            "era of Ranikot Fort"
+          ],
+          "answer_en": "Ranikot Fort (Great Wall of Sindh) dates to Rebuilt early 19th century (c. 1812) by Talpurs; earlier walls debated (19th Century Talpur Rebuild / Earlier Origins).",
+          "answer_ur": "قلعہ رنی کوٹ کی تعمیر Rebuilt early 19th century (c. 1812) by Talpurs; earlier walls debated (انیسویں صدی کا تالپور دور اور قدیم آثار) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "ranikot-fort__builder",
+          "place_id": "ranikot-fort",
+          "intent": "builder",
+          "question_en": "Who built Ranikot Fort (Great Wall of Sindh)?",
+          "question_ur": "قلعہ رنی کوٹ کس نے بنوایا؟",
+          "aliases": [
+            "who built Ranikot Fort",
+            "builder of Ranikot Fort",
+            "Ranikot Fort kis ne banwaya",
+            "who constructed Ranikot Fort"
+          ],
+          "answer_en": "Ranikot Fort (Great Wall of Sindh) is associated with: Talpur Mirs (Nawab Wali Muhammad Leghari supervised reconstruction).",
+          "answer_ur": "قلعہ رنی کوٹ کی تعمیر تالپور حکمران (نواب ولی محمد لغاری کی نگرانی میں تعمیرِ نو) سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "ranikot-fort__famous_for",
+          "place_id": "ranikot-fort",
+          "intent": "famous_for",
+          "question_en": "What is Ranikot Fort (Great Wall of Sindh) famous for?",
+          "question_ur": "قلعہ رنی کوٹ کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Ranikot Fort famous for",
+            "famous for Ranikot Fort",
+            "Ranikot Fort kyun mashhoor hai",
+            "highlights of Ranikot Fort"
+          ],
+          "answer_en": "Often called the Great Wall of Sindh—one of the largest forts by circumference anywhere in the world.",
+          "answer_ur": "سندھ کی دیوارِ چین کہلانے والا قلعہ جس کی فصیل دنیا کے طویل ترین قلعوں میں شمار ہوتی ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "ranikot-fort__architecture",
+          "place_id": "ranikot-fort",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Ranikot Fort (Great Wall of Sindh)?",
+          "question_ur": "قلعہ رنی کوٹ کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Ranikot Fort architecture",
+            "Ranikot Fort style",
+            "Ranikot Fort material",
+            "Ranikot Fort kis cheez se bana hai"
+          ],
+          "answer_en": "Style: Colossal mountain-ridge perimeter fortress spanning ~32 km. Materials: Dressed yellow sandstone and lime mortar.",
+          "answer_ur": "طرزِ تعمیر: پہاڑی چوٹیوں پر پھیلی تقریباً 32 کلومیٹر طویل فصیل۔ تعمیراتی مواد: تراشیدہ زرد پتھر اور چونا گارا۔",
+          "origin": "generated"
+        },
+        {
+          "id": "ranikot-fort__timings",
+          "place_id": "ranikot-fort",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Ranikot Fort (Great Wall of Sindh)?",
+          "question_ur": "قلعہ رنی کوٹ کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Ranikot Fort timings",
+            "Ranikot Fort opening hours",
+            "Ranikot Fort kab khulta hai",
+            "when to visit Ranikot Fort"
+          ],
+          "answer_en": "Open daylight site; visit Nov–Feb with plenty of water. (Last verified: 2026-12-01)",
+          "answer_ur": "دن کی روشنی میں کھلا؛ نومبر تا فروری کا موسم اور پانی ساتھ رکھنا موزوں ہے۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "ranikot-fort__ticket",
+          "place_id": "ranikot-fort",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Ranikot Fort (Great Wall of Sindh)?",
+          "question_ur": "قلعہ رنی کوٹ کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Ranikot Fort ticket",
+            "Ranikot Fort ticket price",
+            "Ranikot Fort entry fee",
+            "Ranikot Fort ka ticket"
+          ],
+          "answer_en": "Nominal entry/vehicle toll at gate; verify locally. (Last verified: 2026-12-01)",
+          "answer_ur": "گیٹ پر معمولی فیس یا گاڑی ٹول لاگو ہو سکتا ہے؛ موقع پر معلوم کریں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "ranikot-fort__how_to_reach",
+          "place_id": "ranikot-fort",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Ranikot Fort (Great Wall of Sindh)?",
+          "question_ur": "قلعہ رنی کوٹ کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Ranikot Fort",
+            "directions to Ranikot Fort",
+            "where is Ranikot Fort",
+            "Ranikot Fort kaise jayen",
+            "Ranikot Fort kahan hai"
+          ],
+          "answer_en": "Located in Sann (Jamshoro), Sindh. About 30 km southwest of Sann off Indus Highway (N-55), Jamshoro district.",
+          "answer_ur": "سن (جامشورو)، Sindh میں واقع ہے۔ ضلع جامشورو میں انڈس ہائی وے پر سن ٹاؤن سے تقریباً 30 کلومیٹر جنوب مغرب میں۔",
+          "origin": "generated"
+        }
+      ]
+    },
+    {
+      "id": "kot-diji-fort",
+      "slug": "kot-diji-fort",
+      "pack_id": "sindh-heritage",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Kot Diji Fort (Fort Ahmadabad)",
+      "name_ur": "قلعہ کوٹ ڈیجی",
+      "aliases": [
+        "fort ahmadabad",
+        "kot diji khairpur"
+      ],
+      "city_en": "Khairpur",
+      "city_ur": "خیرپور",
+      "province": "Sindh",
+      "latitude": 27.3414,
+      "longitude": 68.7086,
+      "categories": [
+        "fort",
+        "talpur"
+      ],
+      "era_en": "18th–19th Century Talpur Era",
+      "era_ur": "اٹھارہویں تا انیسویں صدی کا تالپور دور",
+      "built_period": "1785–1795",
+      "builder_en": "Mir Sohrab Khan Talpur",
+      "builder_ur": "میر سہراب خان تالپور",
+      "architecture_style_en": "Hilltop limestone-ridge fortress with three defensive gates",
+      "architecture_style_ur": "پہاڑی چوٹی پر واقع تین دروازوں والا مضبوط قلعہ",
+      "material_en": "Kiln-baked brick and limestone ridge masonry",
+      "material_ur": "پختہ اینٹیں اور چونے کے پتھر کی چٹان",
+      "famous_for_en": "Dramatic hill fortress standing above a pre-Harappan Kot Diji archaeological mound (c. 3300 BCE).",
+      "famous_for_ur": "پہاڑی چوٹی پر ایستادہ تالپور قلعہ جس کے دامن میں قبل از ہڑپہ دور (3300 ق م) کے قدیم آثار موجود ہیں۔",
+      "summary_en": "Crowning a narrow limestone ridge in Khairpur, the 1795 Talpur fortress of Kot Diji overlooks one of Sindh's oldest Bronze Age sites.",
+      "summary_ur": "خیرپور کی پہاڑی پر قائم 1795 کا قلعہ کوٹ ڈیجی اپنے دامن میں وادیِ سندھ سے بھی قدیم تہذیب کے آثار رکھتا ہے۔",
+      "description_en": "With three fortified gateways (Shahi, Sathi, and Fateh) climbing a sheer 110-foot rock spine, the fort remains remarkably intact beside the 3300 BCE Kot Diji mound.",
+      "description_ur": "تین مضبوط دروازوں اور چٹان کی پشت پر بنے برجوں والا یہ قلعہ 3300 قبل مسیح کی کوٹ ڈیجی تہذیب کے عین اوپر کھڑا ہے۔",
+      "facts_en": [
+        "Built between 1785 and 1795 by Mir Sohrab Khan Talpur, founder of Khairpur State.",
+        "Adjacent archaeological mound dates back to ~3300 BCE (Early Harappan Kot Diji phase).",
+        "Features three concentric gates and a historic cannon platform (Malik-e-Maidan)."
+      ],
+      "facts_ur": [
+        "1785 سے 1795 کے درمیان میر سہراب خان تالپور نے تعمیر کروایا۔",
+        "ملحقہ ٹیلے پر تقریباً 3300 قبل مسیح کی کوٹ ڈیجی تہذیب کے آثار ملے ہیں۔",
+        "تین دروازے اور تاریخی توپ کا چبوترہ آج بھی محفوظ ہیں۔"
+      ],
+      "audio_script_en": "Welcome to Kot Diji Fort (Fort Ahmadabad) in Khairpur, Sindh. Built during 1785–1795 under Mir Sohrab Khan Talpur, it represents Hilltop limestone-ridge fortress with three defensive gates. Crowning a narrow limestone ridge in Khairpur, the 1795 Talpur fortress of Kot Diji overlooks one of Sindh's oldest Bronze Age sites. Dramatic hill fortress standing above a pre-Harappan Kot Diji archaeological mound (c. 3300 BCE).",
+      "audio_script_ur": "خیرپور، Sindh میں واقع قلعہ کوٹ ڈیجی میں خوش آمدید۔ یہ 1785–1795 کے دوران میر سہراب خان تالپور کے عہد میں تعمیر ہوا اور پہاڑی چوٹی پر واقع تین دروازوں والا مضبوط قلعہ کا شاہکار ہے۔ خیرپور کی پہاڑی پر قائم 1795 کا قلعہ کوٹ ڈیجی اپنے دامن میں وادیِ سندھ سے بھی قدیم تہذیب کے آثار رکھتا ہے۔ پہاڑی چوٹی پر ایستادہ تالپور قلعہ جس کے دامن میں قبل از ہڑپہ دور (3300 ق م) کے قدیم آثار موجود ہیں۔",
+      "timings_en": "Open daily during daylight hours.",
+      "timings_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے۔",
+      "ticket_en": "Nominal gate ticket; verify locally.",
+      "ticket_ur": "معمولی داخلی ٹکٹ؛ موقع پر معلوم کریں۔",
+      "how_to_reach_en": "In Kot Diji town along N-5 National Highway, ~22 km south of Khairpur.",
+      "how_to_reach_ur": "نیشنل ہائی وے این فائیو پر خیرپور سے تقریباً 22 کلومیٹر جنوب میں کوٹ ڈیجی میں واقع۔",
+      "visiting_notes_en": "Timings: Open daily during daylight hours. | Ticket: Nominal gate ticket; verify locally. | How to reach: In Kot Diji town along N-5 National Highway, ~22 km south of Khairpur.",
+      "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا رہتا ہے۔ | ٹکٹ: معمولی داخلی ٹکٹ؛ موقع پر معلوم کریں۔ | رسائی: نیشنل ہائی وے این فائیو پر خیرپور سے تقریباً 22 کلومیٹر جنوب میں کوٹ ڈیجی میں واقع۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "fort",
+          "caption_en": "Architectural plate of Kot Diji Fort (Fort Ahmadabad)",
+          "caption_ur": "قلعہ کوٹ ڈیجی کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "kot-diji-fort__history",
+          "place_id": "kot-diji-fort",
+          "intent": "history",
+          "question_en": "Tell me about the history of Kot Diji Fort (Fort Ahmadabad).",
+          "question_ur": "قلعہ کوٹ ڈیجی کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Kot Diji Fort",
+            "about Kot Diji Fort",
+            "Kot Diji Fort history",
+            "Kot Diji Fort ki tareekh",
+            "Kot Diji Fort kya hai",
+            "tell me about Kot Diji Fort"
+          ],
+          "answer_en": "Crowning a narrow limestone ridge in Khairpur, the 1795 Talpur fortress of Kot Diji overlooks one of Sindh's oldest Bronze Age sites. With three fortified gateways (Shahi, Sathi, and Fateh) climbing a sheer 110-foot rock spine, the fort remains remarkably intact beside the 3300 BCE Kot Diji mound.",
+          "answer_ur": "خیرپور کی پہاڑی پر قائم 1795 کا قلعہ کوٹ ڈیجی اپنے دامن میں وادیِ سندھ سے بھی قدیم تہذیب کے آثار رکھتا ہے۔ تین مضبوط دروازوں اور چٹان کی پشت پر بنے برجوں والا یہ قلعہ 3300 قبل مسیح کی کوٹ ڈیجی تہذیب کے عین اوپر کھڑا ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "kot-diji-fort__built_in",
+          "place_id": "kot-diji-fort",
+          "intent": "built_in",
+          "question_en": "When was Kot Diji Fort (Fort Ahmadabad) built?",
+          "question_ur": "قلعہ کوٹ ڈیجی کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Kot Diji Fort built",
+            "Kot Diji Fort built year",
+            "Kot Diji Fort kab bana",
+            "Kot Diji Fort kab tameer hua",
+            "era of Kot Diji Fort"
+          ],
+          "answer_en": "Kot Diji Fort (Fort Ahmadabad) dates to 1785–1795 (18th–19th Century Talpur Era).",
+          "answer_ur": "قلعہ کوٹ ڈیجی کی تعمیر 1785–1795 (اٹھارہویں تا انیسویں صدی کا تالپور دور) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "kot-diji-fort__builder",
+          "place_id": "kot-diji-fort",
+          "intent": "builder",
+          "question_en": "Who built Kot Diji Fort (Fort Ahmadabad)?",
+          "question_ur": "قلعہ کوٹ ڈیجی کس نے بنوایا؟",
+          "aliases": [
+            "who built Kot Diji Fort",
+            "builder of Kot Diji Fort",
+            "Kot Diji Fort kis ne banwaya",
+            "who constructed Kot Diji Fort"
+          ],
+          "answer_en": "Kot Diji Fort (Fort Ahmadabad) is associated with: Mir Sohrab Khan Talpur.",
+          "answer_ur": "قلعہ کوٹ ڈیجی کی تعمیر میر سہراب خان تالپور سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "kot-diji-fort__famous_for",
+          "place_id": "kot-diji-fort",
+          "intent": "famous_for",
+          "question_en": "What is Kot Diji Fort (Fort Ahmadabad) famous for?",
+          "question_ur": "قلعہ کوٹ ڈیجی کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Kot Diji Fort famous for",
+            "famous for Kot Diji Fort",
+            "Kot Diji Fort kyun mashhoor hai",
+            "highlights of Kot Diji Fort"
+          ],
+          "answer_en": "Dramatic hill fortress standing above a pre-Harappan Kot Diji archaeological mound (c. 3300 BCE).",
+          "answer_ur": "پہاڑی چوٹی پر ایستادہ تالپور قلعہ جس کے دامن میں قبل از ہڑپہ دور (3300 ق م) کے قدیم آثار موجود ہیں۔",
+          "origin": "generated"
+        },
+        {
+          "id": "kot-diji-fort__architecture",
+          "place_id": "kot-diji-fort",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Kot Diji Fort (Fort Ahmadabad)?",
+          "question_ur": "قلعہ کوٹ ڈیجی کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Kot Diji Fort architecture",
+            "Kot Diji Fort style",
+            "Kot Diji Fort material",
+            "Kot Diji Fort kis cheez se bana hai"
+          ],
+          "answer_en": "Style: Hilltop limestone-ridge fortress with three defensive gates. Materials: Kiln-baked brick and limestone ridge masonry.",
+          "answer_ur": "طرزِ تعمیر: پہاڑی چوٹی پر واقع تین دروازوں والا مضبوط قلعہ۔ تعمیراتی مواد: پختہ اینٹیں اور چونے کے پتھر کی چٹان۔",
+          "origin": "generated"
+        },
+        {
+          "id": "kot-diji-fort__timings",
+          "place_id": "kot-diji-fort",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Kot Diji Fort (Fort Ahmadabad)?",
+          "question_ur": "قلعہ کوٹ ڈیجی کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Kot Diji Fort timings",
+            "Kot Diji Fort opening hours",
+            "Kot Diji Fort kab khulta hai",
+            "when to visit Kot Diji Fort"
+          ],
+          "answer_en": "Open daily during daylight hours. (Last verified: 2026-12-01)",
+          "answer_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "kot-diji-fort__ticket",
+          "place_id": "kot-diji-fort",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Kot Diji Fort (Fort Ahmadabad)?",
+          "question_ur": "قلعہ کوٹ ڈیجی کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Kot Diji Fort ticket",
+            "Kot Diji Fort ticket price",
+            "Kot Diji Fort entry fee",
+            "Kot Diji Fort ka ticket"
+          ],
+          "answer_en": "Nominal gate ticket; verify locally. (Last verified: 2026-12-01)",
+          "answer_ur": "معمولی داخلی ٹکٹ؛ موقع پر معلوم کریں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "kot-diji-fort__how_to_reach",
+          "place_id": "kot-diji-fort",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Kot Diji Fort (Fort Ahmadabad)?",
+          "question_ur": "قلعہ کوٹ ڈیجی کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Kot Diji Fort",
+            "directions to Kot Diji Fort",
+            "where is Kot Diji Fort",
+            "Kot Diji Fort kaise jayen",
+            "Kot Diji Fort kahan hai"
+          ],
+          "answer_en": "Located in Khairpur, Sindh. In Kot Diji town along N-5 National Highway, ~22 km south of Khairpur.",
+          "answer_ur": "خیرپور، Sindh میں واقع ہے۔ نیشنل ہائی وے این فائیو پر خیرپور سے تقریباً 22 کلومیٹر جنوب میں کوٹ ڈیجی میں واقع۔",
+          "origin": "generated"
+        }
+      ]
+    }
+  ]
+}

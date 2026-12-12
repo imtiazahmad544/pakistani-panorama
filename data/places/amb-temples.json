@@ -1,0 +1,78 @@
+{
+  "id": "amb-temples",
+  "slug": "amb-temples",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Amb Temples (Amb Sharif)",
+  "name_ur": "امب شریف مندر",
+  "aliases": [
+    "amb temples",
+    "amb sharif sakesar"
+  ],
+  "city_en": "Khushab",
+  "city_ur": "خوشاب",
+  "province": "Punjab",
+  "latitude": 32.5072,
+  "longitude": 71.9361,
+  "categories": [
+    "temple",
+    "archaeology"
+  ],
+  "era_en": "Hindu Shahi Era (c. 9th–10th centuries CE)",
+  "era_ur": "ہندو شاہی دور",
+  "built_period": "c. 9th–10th centuries CE",
+  "builder_en": "Hindu Shahi dynasty",
+  "builder_ur": "ہندو شاہی حکمران",
+  "architecture_style_en": "Three-storey terraced Salt Range shikhara temple",
+  "architecture_style_ur": "تین منزلہ اہرام نما کوہستانِ نمک کا مندر",
+  "material_en": "Brickwork and carved porous kanjur stone",
+  "material_ur": "اینٹیں اور تراشیدہ کنجور پتھر",
+  "famous_for_en": "Tallest surviving Hindu Shahi brick temple in Pakistan inside a hilltop fort at Amb Sharif.",
+  "famous_for_ur": "سکیسر کے دامن میں واقع پاکستان کا بلند ترین محفوظ ہندو شاہی اینٹوں کا مندر۔",
+  "summary_en": "Set high in the Salt Range at Amb Sharif, this dramatic 10th-century brick temple complex rises three storeys inside ancient fortifications.",
+  "summary_ur": "کوہستانِ نمک میں امب شریف کے مقام پر واقع دسویں صدی کا یہ تین منزلہ مندر قدیم فنِ تعمیر کا نادر نمونہ ہے۔",
+  "description_en": "Overlooking rugged ravines below Sakesar hill, the main temple features Kashmiri-influenced trefoil arches, finely moulded brick pilasters, and a smaller companion shrine.",
+  "description_ur": "سکیسر کی پہاڑیوں کے دامن میں واقع مرکزی مندر میں کشمیری طرز کی محرابیں اور اینٹوں پر باریک نقش و نگار نمایاں ہیں۔",
+  "facts_en": [
+    "Built between the 9th and 10th centuries CE.",
+    "Rises about 15–20 metres across three stepped levels.",
+    "Represented on Pakistan's Salt Range heritage preservation list."
+  ],
+  "facts_ur": [
+    "نویں تا دسویں صدی عیسوی کے درمیان تعمیر ہوا۔",
+    "تین منزلوں پر مشتمل تقریباً 15 سے 20 میٹر بلند عمارت ہے۔",
+    "کوہستانِ نمک کے اہم محفوظ آثارِ قدیمہ میں شامل ہے۔"
+  ],
+  "audio_script_en": "Welcome to Amb Temples (Amb Sharif) in Khushab, Punjab. Built during c. 9th–10th centuries CE under Hindu Shahi dynasty, it represents Three-storey terraced Salt Range shikhara temple. Set high in the Salt Range at Amb Sharif, this dramatic 10th-century brick temple complex rises three storeys inside ancient fortifications. Tallest surviving Hindu Shahi brick temple in Pakistan inside a hilltop fort at Amb Sharif.",
+  "audio_script_ur": "خوشاب، Punjab میں واقع امب شریف مندر میں خوش آمدید۔ یہ c. 9th–10th centuries CE کے دوران ہندو شاہی حکمران کے عہد میں تعمیر ہوا اور تین منزلہ اہرام نما کوہستانِ نمک کا مندر کا شاہکار ہے۔ کوہستانِ نمک میں امب شریف کے مقام پر واقع دسویں صدی کا یہ تین منزلہ مندر قدیم فنِ تعمیر کا نادر نمونہ ہے۔ سکیسر کے دامن میں واقع پاکستان کا بلند ترین محفوظ ہندو شاہی اینٹوں کا مندر۔",
+  "timings_en": "Open archaeological site during daylight hours.",
+  "timings_ur": "دن کی روشنی میں کھلا تاریخی مقام۔",
+  "ticket_en": "No formal ticket counter; hire local guide in Amb village for trail access.",
+  "ticket_ur": "باقاعدہ ٹکٹ کاؤنٹر نہیں؛ امب گاؤں سے مقامی رہنما کی مدد لینا بہتر ہے۔",
+  "how_to_reach_en": "Above Amb Sharif village near Quaidabad/Sakesar in Khushab district.",
+  "how_to_reach_ur": "ضلع خوشاب میں قائدآباد اور سکیسر کے قریب امب شریف گاؤں کے اوپر واقع۔",
+  "visiting_notes_en": "Timings: Open archaeological site during daylight hours. | Ticket: No formal ticket counter; hire local guide in Amb village for trail access. | How to reach: Above Amb Sharif village near Quaidabad/Sakesar in Khushab district.",
+  "visiting_notes_ur": "اوقات: دن کی روشنی میں کھلا تاریخی مقام۔ | ٹکٹ: باقاعدہ ٹکٹ کاؤنٹر نہیں؛ امب گاؤں سے مقامی رہنما کی مدد لینا بہتر ہے۔ | رسائی: ضلع خوشاب میں قائدآباد اور سکیسر کے قریب امب شریف گاؤں کے اوپر واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "temple",
+      "caption_en": "Architectural plate of Amb Temples (Amb Sharif)",
+      "caption_ur": "امب شریف مندر کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

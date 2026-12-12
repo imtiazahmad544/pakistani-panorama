@@ -1,0 +1,78 @@
+{
+  "id": "kot-diji-fort",
+  "slug": "kot-diji-fort",
+  "pack_id": "sindh-heritage",
+  "bundled": false,
+  "unesco": false,
+  "name_en": "Kot Diji Fort (Fort Ahmadabad)",
+  "name_ur": "قلعہ کوٹ ڈیجی",
+  "aliases": [
+    "fort ahmadabad",
+    "kot diji khairpur"
+  ],
+  "city_en": "Khairpur",
+  "city_ur": "خیرپور",
+  "province": "Sindh",
+  "latitude": 27.3414,
+  "longitude": 68.7086,
+  "categories": [
+    "fort",
+    "talpur"
+  ],
+  "era_en": "18th–19th Century Talpur Era",
+  "era_ur": "اٹھارہویں تا انیسویں صدی کا تالپور دور",
+  "built_period": "1785–1795",
+  "builder_en": "Mir Sohrab Khan Talpur",
+  "builder_ur": "میر سہراب خان تالپور",
+  "architecture_style_en": "Hilltop limestone-ridge fortress with three defensive gates",
+  "architecture_style_ur": "پہاڑی چوٹی پر واقع تین دروازوں والا مضبوط قلعہ",
+  "material_en": "Kiln-baked brick and limestone ridge masonry",
+  "material_ur": "پختہ اینٹیں اور چونے کے پتھر کی چٹان",
+  "famous_for_en": "Dramatic hill fortress standing above a pre-Harappan Kot Diji archaeological mound (c. 3300 BCE).",
+  "famous_for_ur": "پہاڑی چوٹی پر ایستادہ تالپور قلعہ جس کے دامن میں قبل از ہڑپہ دور (3300 ق م) کے قدیم آثار موجود ہیں۔",
+  "summary_en": "Crowning a narrow limestone ridge in Khairpur, the 1795 Talpur fortress of Kot Diji overlooks one of Sindh's oldest Bronze Age sites.",
+  "summary_ur": "خیرپور کی پہاڑی پر قائم 1795 کا قلعہ کوٹ ڈیجی اپنے دامن میں وادیِ سندھ سے بھی قدیم تہذیب کے آثار رکھتا ہے۔",
+  "description_en": "With three fortified gateways (Shahi, Sathi, and Fateh) climbing a sheer 110-foot rock spine, the fort remains remarkably intact beside the 3300 BCE Kot Diji mound.",
+  "description_ur": "تین مضبوط دروازوں اور چٹان کی پشت پر بنے برجوں والا یہ قلعہ 3300 قبل مسیح کی کوٹ ڈیجی تہذیب کے عین اوپر کھڑا ہے۔",
+  "facts_en": [
+    "Built between 1785 and 1795 by Mir Sohrab Khan Talpur, founder of Khairpur State.",
+    "Adjacent archaeological mound dates back to ~3300 BCE (Early Harappan Kot Diji phase).",
+    "Features three concentric gates and a historic cannon platform (Malik-e-Maidan)."
+  ],
+  "facts_ur": [
+    "1785 سے 1795 کے درمیان میر سہراب خان تالپور نے تعمیر کروایا۔",
+    "ملحقہ ٹیلے پر تقریباً 3300 قبل مسیح کی کوٹ ڈیجی تہذیب کے آثار ملے ہیں۔",
+    "تین دروازے اور تاریخی توپ کا چبوترہ آج بھی محفوظ ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Kot Diji Fort (Fort Ahmadabad) in Khairpur, Sindh. Built during 1785–1795 under Mir Sohrab Khan Talpur, it represents Hilltop limestone-ridge fortress with three defensive gates. Crowning a narrow limestone ridge in Khairpur, the 1795 Talpur fortress of Kot Diji overlooks one of Sindh's oldest Bronze Age sites. Dramatic hill fortress standing above a pre-Harappan Kot Diji archaeological mound (c. 3300 BCE).",
+  "audio_script_ur": "خیرپور، Sindh میں واقع قلعہ کوٹ ڈیجی میں خوش آمدید۔ یہ 1785–1795 کے دوران میر سہراب خان تالپور کے عہد میں تعمیر ہوا اور پہاڑی چوٹی پر واقع تین دروازوں والا مضبوط قلعہ کا شاہکار ہے۔ خیرپور کی پہاڑی پر قائم 1795 کا قلعہ کوٹ ڈیجی اپنے دامن میں وادیِ سندھ سے بھی قدیم تہذیب کے آثار رکھتا ہے۔ پہاڑی چوٹی پر ایستادہ تالپور قلعہ جس کے دامن میں قبل از ہڑپہ دور (3300 ق م) کے قدیم آثار موجود ہیں۔",
+  "timings_en": "Open daily during daylight hours.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے۔",
+  "ticket_en": "Nominal gate ticket; verify locally.",
+  "ticket_ur": "معمولی داخلی ٹکٹ؛ موقع پر معلوم کریں۔",
+  "how_to_reach_en": "In Kot Diji town along N-5 National Highway, ~22 km south of Khairpur.",
+  "how_to_reach_ur": "نیشنل ہائی وے این فائیو پر خیرپور سے تقریباً 22 کلومیٹر جنوب میں کوٹ ڈیجی میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daylight hours. | Ticket: Nominal gate ticket; verify locally. | How to reach: In Kot Diji town along N-5 National Highway, ~22 km south of Khairpur.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا رہتا ہے۔ | ٹکٹ: معمولی داخلی ٹکٹ؛ موقع پر معلوم کریں۔ | رسائی: نیشنل ہائی وے این فائیو پر خیرپور سے تقریباً 22 کلومیٹر جنوب میں کوٹ ڈیجی میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Kot Diji Fort (Fort Ahmadabad)",
+      "caption_ur": "قلعہ کوٹ ڈیجی کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

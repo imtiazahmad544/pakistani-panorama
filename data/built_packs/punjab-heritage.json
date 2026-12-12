@@ -1,0 +1,658 @@
+{
+  "pack": {
+    "id": "punjab-heritage",
+    "title_en": "Punjab Heritage Expansion",
+    "title_ur": "پنجاب ورثہ توسیعی پیک",
+    "description_en": "Additional forts, tombs, and historic sites across Bahawalpur, Multan, and central Punjab.",
+    "description_ur": "بہاولپور، ملتان اور وسطی پنجاب کے اضافی قلعے، مقبرے اور تاریخی مقامات۔",
+    "province": "Punjab",
+    "version": 1,
+    "place_ids": [
+      "derawar-fort",
+      "tomb-of-shah-rukn-e-alam",
+      "noor-mahal"
+    ],
+    "size_bytes": 35110,
+    "sha256": "080fdfc912fea7a1f50b7cdbf276563cc34898579359471b31bdaac49d10ef41"
+  },
+  "places": [
+    {
+      "id": "derawar-fort",
+      "slug": "derawar-fort",
+      "pack_id": "punjab-heritage",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Derawar Fort",
+      "name_ur": "قلعہ دراوڑ",
+      "aliases": [
+        "qila derawar",
+        "cholistan fort"
+      ],
+      "city_en": "Bahawalpur (Cholistan)",
+      "city_ur": "بہاولپور (چولستان)",
+      "province": "Punjab",
+      "latitude": 28.7681,
+      "longitude": 71.3342,
+      "categories": [
+        "fort",
+        "abbasi",
+        "desert"
+      ],
+      "era_en": "9th Century Bhatti / 18th Century Abbasi Era",
+      "era_ur": "نوہیں صدی بھٹی اور اٹھارہویں صدی عباسی دور",
+      "built_period": "Originally 9th century; rebuilt 1733 by Nawab Sadiq Muhammad Khan I",
+      "builder_en": "Rai Jajja Bhatti (origins); rebuilt by Nawab Sadiq Muhammad Khan I Abbasi",
+      "builder_ur": "رائے ججا بھٹی (بنیاد)؛ نواب صادق محمد خان اول عباسی (تعمیرِ نو)",
+      "architecture_style_en": "Colossal 40-bastion mud-and-baked-brick desert citadel",
+      "architecture_style_ur": "چالیس دیو ہیکل برجوں والا چولستانی صحرائی قلعہ",
+      "material_en": "Kiln-baked brick exterior over mud-brick core",
+      "material_ur": "کچی اینٹوں کے اندرونی ڈھانچے پر پختہ اینٹوں کی فصیل",
+      "famous_for_en": "Forty massive 30-metre semicircular bastions rising dramatically out of the Cholistan Desert.",
+      "famous_for_ur": "صحرائے چولستان میں ابھرتے ہوئے 40 عظیم الشان گول برجوں اور 30 میٹر بلند دیواروں کے لیے مشہور۔",
+      "summary_en": "Rising out of the Cholistan Desert sands, Derawar Fort's forty towering bastions form Pakistan's most dramatic desert fortress.",
+      "summary_ur": "صحرائے چولستان کے وسط میں کھڑا قلعہ دراوڑ اپنے چالیس فلک بوس برجوں کے باعث پاکستان کا شاندار ترین صحرائی قلعہ ہے۔",
+      "description_en": "With a 1.5-kilometre perimeter and 30-metre-tall rippled bastions visible for miles across the desert, Derawar served as the stronghold of the Abbasi Nawabs of Bahawalpur.",
+      "description_ur": "ڈیڑھ کلومیٹر محیط اور تیس میٹر بلند فصیلوں والا یہ قلعہ میلوں دور سے نظر آتا ہے اور نوابانِ بہاولپور کا مرکزی حصار تھا۔",
+      "facts_en": [
+        "Features 40 massive round bastions—ten along each side of its square perimeter.",
+        "On Pakistan's UNESCO World Heritage Tentative List.",
+        "Stands opposite the white marble Abbasi Mosque and royal tombs."
+      ],
+      "facts_ur": [
+        "چوکور نقشے کے ہر رخ پر دس، کل چالیس دیو ہیکل برج موجود ہیں۔",
+        "پاکستان کی یونیسکو عارضی فہرست میں شامل ہے۔",
+        "بالکل سامنے سفید سنگِ مرمر کی عباسی مسجد واقع ہے۔"
+      ],
+      "audio_script_en": "Welcome to Derawar Fort in Bahawalpur (Cholistan), Punjab. Built during Originally 9th century; rebuilt 1733 by Nawab Sadiq Muhammad Khan I under Rai Jajja Bhatti (origins); rebuilt by Nawab Sadiq Muhammad Khan I Abbasi, it represents Colossal 40-bastion mud-and-baked-brick desert citadel. Rising out of the Cholistan Desert sands, Derawar Fort's forty towering bastions form Pakistan's most dramatic desert fortress. Forty massive 30-metre semicircular bastions rising dramatically out of the Cholistan Desert.",
+      "audio_script_ur": "بہاولپور (چولستان)، Punjab میں واقع قلعہ دراوڑ میں خوش آمدید۔ یہ Originally 9th century; rebuilt 1733 by Nawab Sadiq Muhammad Khan I کے دوران رائے ججا بھٹی (بنیاد)؛ نواب صادق محمد خان اول عباسی (تعمیرِ نو) کے عہد میں تعمیر ہوا اور چالیس دیو ہیکل برجوں والا چولستانی صحرائی قلعہ کا شاہکار ہے۔ صحرائے چولستان کے وسط میں کھڑا قلعہ دراوڑ اپنے چالیس فلک بوس برجوں کے باعث پاکستان کا شاندار ترین صحرائی قلعہ ہے۔ صحرائے چولستان میں ابھرتے ہوئے 40 عظیم الشان گول برجوں اور 30 میٹر بلند دیواروں کے لیے مشہور۔",
+      "timings_en": "Open daytime; winter (Nov–Mar) strongly recommended due to desert heat.",
+      "timings_ur": "دن کے اوقات میں کھلا؛ صحرا کی گرمی کے باعث نومبر تا مارچ بہترین وقت ہے۔",
+      "ticket_en": "Nominal entry/guide rules; check locally (interior custody varies).",
+      "ticket_ur": "معمولی فیس یا مقامی رہنمائی کے قواعد؛ موقع پر معلوم کریں۔",
+      "how_to_reach_en": "About 100 km south of Bahawalpur via Yazman or Ahmedpur East.",
+      "how_to_reach_ur": "بہاولپور سے یزمان یا احمد پور شرقیہ کے راستے تقریباً 100 کلومیٹر جنوب میں واقع۔",
+      "visiting_notes_en": "Timings: Open daytime; winter (Nov–Mar) strongly recommended due to desert heat. | Ticket: Nominal entry/guide rules; check locally (interior custody varies). | How to reach: About 100 km south of Bahawalpur via Yazman or Ahmedpur East.",
+      "visiting_notes_ur": "اوقات: دن کے اوقات میں کھلا؛ صحرا کی گرمی کے باعث نومبر تا مارچ بہترین وقت ہے۔ | ٹکٹ: معمولی فیس یا مقامی رہنمائی کے قواعد؛ موقع پر معلوم کریں۔ | رسائی: بہاولپور سے یزمان یا احمد پور شرقیہ کے راستے تقریباً 100 کلومیٹر جنوب میں واقع۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "fort",
+          "caption_en": "Architectural plate of Derawar Fort",
+          "caption_ur": "قلعہ دراوڑ کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "derawar-fort__history",
+          "place_id": "derawar-fort",
+          "intent": "history",
+          "question_en": "Tell me about the history of Derawar Fort.",
+          "question_ur": "قلعہ دراوڑ کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Derawar Fort",
+            "about Derawar Fort",
+            "Derawar Fort history",
+            "Derawar Fort ki tareekh",
+            "Derawar Fort kya hai",
+            "tell me about Derawar Fort"
+          ],
+          "answer_en": "Rising out of the Cholistan Desert sands, Derawar Fort's forty towering bastions form Pakistan's most dramatic desert fortress. With a 1.5-kilometre perimeter and 30-metre-tall rippled bastions visible for miles across the desert, Derawar served as the stronghold of the Abbasi Nawabs of Bahawalpur.",
+          "answer_ur": "صحرائے چولستان کے وسط میں کھڑا قلعہ دراوڑ اپنے چالیس فلک بوس برجوں کے باعث پاکستان کا شاندار ترین صحرائی قلعہ ہے۔ ڈیڑھ کلومیٹر محیط اور تیس میٹر بلند فصیلوں والا یہ قلعہ میلوں دور سے نظر آتا ہے اور نوابانِ بہاولپور کا مرکزی حصار تھا۔",
+          "origin": "generated"
+        },
+        {
+          "id": "derawar-fort__built_in",
+          "place_id": "derawar-fort",
+          "intent": "built_in",
+          "question_en": "When was Derawar Fort built?",
+          "question_ur": "قلعہ دراوڑ کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Derawar Fort built",
+            "Derawar Fort built year",
+            "Derawar Fort kab bana",
+            "Derawar Fort kab tameer hua",
+            "era of Derawar Fort"
+          ],
+          "answer_en": "Derawar Fort dates to Originally 9th century; rebuilt 1733 by Nawab Sadiq Muhammad Khan I (9th Century Bhatti / 18th Century Abbasi Era).",
+          "answer_ur": "قلعہ دراوڑ کی تعمیر Originally 9th century; rebuilt 1733 by Nawab Sadiq Muhammad Khan I (نوہیں صدی بھٹی اور اٹھارہویں صدی عباسی دور) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "derawar-fort__builder",
+          "place_id": "derawar-fort",
+          "intent": "builder",
+          "question_en": "Who built Derawar Fort?",
+          "question_ur": "قلعہ دراوڑ کس نے بنوایا؟",
+          "aliases": [
+            "who built Derawar Fort",
+            "builder of Derawar Fort",
+            "Derawar Fort kis ne banwaya",
+            "who constructed Derawar Fort"
+          ],
+          "answer_en": "Derawar Fort is associated with: Rai Jajja Bhatti (origins); rebuilt by Nawab Sadiq Muhammad Khan I Abbasi.",
+          "answer_ur": "قلعہ دراوڑ کی تعمیر رائے ججا بھٹی (بنیاد)؛ نواب صادق محمد خان اول عباسی (تعمیرِ نو) سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "derawar-fort__famous_for",
+          "place_id": "derawar-fort",
+          "intent": "famous_for",
+          "question_en": "What is Derawar Fort famous for?",
+          "question_ur": "قلعہ دراوڑ کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Derawar Fort famous for",
+            "famous for Derawar Fort",
+            "Derawar Fort kyun mashhoor hai",
+            "highlights of Derawar Fort"
+          ],
+          "answer_en": "Forty massive 30-metre semicircular bastions rising dramatically out of the Cholistan Desert.",
+          "answer_ur": "صحرائے چولستان میں ابھرتے ہوئے 40 عظیم الشان گول برجوں اور 30 میٹر بلند دیواروں کے لیے مشہور۔",
+          "origin": "generated"
+        },
+        {
+          "id": "derawar-fort__architecture",
+          "place_id": "derawar-fort",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Derawar Fort?",
+          "question_ur": "قلعہ دراوڑ کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Derawar Fort architecture",
+            "Derawar Fort style",
+            "Derawar Fort material",
+            "Derawar Fort kis cheez se bana hai"
+          ],
+          "answer_en": "Style: Colossal 40-bastion mud-and-baked-brick desert citadel. Materials: Kiln-baked brick exterior over mud-brick core.",
+          "answer_ur": "طرزِ تعمیر: چالیس دیو ہیکل برجوں والا چولستانی صحرائی قلعہ۔ تعمیراتی مواد: کچی اینٹوں کے اندرونی ڈھانچے پر پختہ اینٹوں کی فصیل۔",
+          "origin": "generated"
+        },
+        {
+          "id": "derawar-fort__timings",
+          "place_id": "derawar-fort",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Derawar Fort?",
+          "question_ur": "قلعہ دراوڑ کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Derawar Fort timings",
+            "Derawar Fort opening hours",
+            "Derawar Fort kab khulta hai",
+            "when to visit Derawar Fort"
+          ],
+          "answer_en": "Open daytime; winter (Nov–Mar) strongly recommended due to desert heat. (Last verified: 2026-12-01)",
+          "answer_ur": "دن کے اوقات میں کھلا؛ صحرا کی گرمی کے باعث نومبر تا مارچ بہترین وقت ہے۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "derawar-fort__ticket",
+          "place_id": "derawar-fort",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Derawar Fort?",
+          "question_ur": "قلعہ دراوڑ کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Derawar Fort ticket",
+            "Derawar Fort ticket price",
+            "Derawar Fort entry fee",
+            "Derawar Fort ka ticket"
+          ],
+          "answer_en": "Nominal entry/guide rules; check locally (interior custody varies). (Last verified: 2026-12-01)",
+          "answer_ur": "معمولی فیس یا مقامی رہنمائی کے قواعد؛ موقع پر معلوم کریں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "derawar-fort__how_to_reach",
+          "place_id": "derawar-fort",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Derawar Fort?",
+          "question_ur": "قلعہ دراوڑ کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Derawar Fort",
+            "directions to Derawar Fort",
+            "where is Derawar Fort",
+            "Derawar Fort kaise jayen",
+            "Derawar Fort kahan hai"
+          ],
+          "answer_en": "Located in Bahawalpur (Cholistan), Punjab. About 100 km south of Bahawalpur via Yazman or Ahmedpur East.",
+          "answer_ur": "بہاولپور (چولستان)، Punjab میں واقع ہے۔ بہاولپور سے یزمان یا احمد پور شرقیہ کے راستے تقریباً 100 کلومیٹر جنوب میں واقع۔",
+          "origin": "generated"
+        }
+      ]
+    },
+    {
+      "id": "tomb-of-shah-rukn-e-alam",
+      "slug": "tomb-of-shah-rukn-e-alam",
+      "pack_id": "punjab-heritage",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Tomb of Hazrat Shah Rukn-e-Alam",
+      "name_ur": "مزار حضرت شاہ رکنِ عالم",
+      "aliases": [
+        "shah rukn e alam",
+        "multan dome"
+      ],
+      "city_en": "Multan",
+      "city_ur": "ملتان",
+      "province": "Punjab",
+      "latitude": 30.1992,
+      "longitude": 71.4718,
+      "categories": [
+        "tomb",
+        "sufi",
+        "sultanate"
+      ],
+      "era_en": "Tughluq / Multani Era (14th Century)",
+      "era_ur": "تغلق اور ملتانی دور (چودہویں صدی)",
+      "built_period": "1320–1324",
+      "builder_en": "Ghiyasuddin Tughluq",
+      "builder_ur": "سلطان غیاث الدین تغلق",
+      "architecture_style_en": "Monumental octagonal brick mausoleum with tapering buttresses and kashi tiles",
+      "architecture_style_ur": "ہشت پہلو میناروں اور نیلی کاشی کاری والا عظیم مقبرہ",
+      "material_en": "Baked brick, carved shisham timber framing, and blue/white glazed kashi tiles",
+      "material_ur": "پختہ اینٹیں، منقش شیشم لکڑی اور نیلی و سفید کاشی ٹائلیں",
+      "famous_for_en": "Masterpiece of pre-Mughal Tughluq-Multani architecture and recipient of the Aga Khan Award for restoration.",
+      "famous_for_ur": "تغلق و ملتانی فنِ تعمیر کا شاہکار اور بحالی پر آغا خان ایوارڈ یافتہ عظیم مقبرہ۔",
+      "summary_en": "Built between 1320 and 1324 on Multan Fort mound, the Tomb of Shah Rukn-e-Alam is an acknowledged pinnacle of pre-Mughal Islamic architecture.",
+      "summary_ur": "1320 سے 1324 کے درمیان تعمیر ہونے والا مزار شاہ رکنِ عالم برصغیر میں قبل از مغل اسلامی فنِ تعمیر کی معراج ہے۔",
+      "description_en": "Rising in three distinct stages—a sloping octagonal base reinforced by corner turrets, a narrower second octagonal tier, and a vast hemispherical dome—it houses carved wooden mihrab art and radiant Multani tilework.",
+      "description_ur": "تین تدریجی منزلوں، کونوں پر ڈھلوان میناروں، منقش لکڑی کے محراب اور نیلی کاشی کاری کے باعث یہ مقبرہ پوری اسلامی دنیا میں منفرد مقام رکھتا ہے۔",
+      "facts_en": [
+        "Constructed 1320–1324 under Ghiyasuddin Tughluq.",
+        "Won the Aga Khan Award for Architecture in 1983 for its conservation.",
+        "On Pakistan's UNESCO World Heritage Tentative List."
+      ],
+      "facts_ur": [
+        "1320 تا 1324 میں غیاث الدین تغلق کے عہد میں تعمیر ہوا۔",
+        "1983 میں عمارت کے تحفظ پر آغا خان ایوارڈ حاصل کیا۔",
+        "پاکستان کی یونیسکو عارضی فہرست میں شامل ہے۔"
+      ],
+      "audio_script_en": "Welcome to Tomb of Hazrat Shah Rukn-e-Alam in Multan, Punjab. Built during 1320–1324 under Ghiyasuddin Tughluq, it represents Monumental octagonal brick mausoleum with tapering buttresses and kashi tiles. Built between 1320 and 1324 on Multan Fort mound, the Tomb of Shah Rukn-e-Alam is an acknowledged pinnacle of pre-Mughal Islamic architecture. Masterpiece of pre-Mughal Tughluq-Multani architecture and recipient of the Aga Khan Award for restoration.",
+      "audio_script_ur": "ملتان، Punjab میں واقع مزار حضرت شاہ رکنِ عالم میں خوش آمدید۔ یہ 1320–1324 کے دوران سلطان غیاث الدین تغلق کے عہد میں تعمیر ہوا اور ہشت پہلو میناروں اور نیلی کاشی کاری والا عظیم مقبرہ کا شاہکار ہے۔ 1320 سے 1324 کے درمیان تعمیر ہونے والا مزار شاہ رکنِ عالم برصغیر میں قبل از مغل اسلامی فنِ تعمیر کی معراج ہے۔ تغلق و ملتانی فنِ تعمیر کا شاہکار اور بحالی پر آغا خان ایوارڈ یافتہ عظیم مقبرہ۔",
+      "timings_en": "Open daily; modest attire required.",
+      "timings_ur": "روزانہ کھلا رہتا ہے؛ باوقار لباس لازمی ہے۔",
+      "ticket_en": "Free entry.",
+      "ticket_ur": "داخلہ مفت ہے۔",
+      "how_to_reach_en": "Atop Qila Kohna Qasim Bagh in central Multan.",
+      "how_to_reach_ur": "وسطی ملتان میں قلعہ کہنہ قاسم باغ کی بلندی پر واقع۔",
+      "visiting_notes_en": "Timings: Open daily; modest attire required. | Ticket: Free entry. | How to reach: Atop Qila Kohna Qasim Bagh in central Multan.",
+      "visiting_notes_ur": "اوقات: روزانہ کھلا رہتا ہے؛ باوقار لباس لازمی ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: وسطی ملتان میں قلعہ کہنہ قاسم باغ کی بلندی پر واقع۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "tomb",
+          "caption_en": "Architectural plate of Tomb of Hazrat Shah Rukn-e-Alam",
+          "caption_ur": "مزار حضرت شاہ رکنِ عالم کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "tomb-of-shah-rukn-e-alam__history",
+          "place_id": "tomb-of-shah-rukn-e-alam",
+          "intent": "history",
+          "question_en": "Tell me about the history of Tomb of Hazrat Shah Rukn-e-Alam.",
+          "question_ur": "مزار حضرت شاہ رکنِ عالم کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Tomb of Hazrat Shah Rukn-e-Alam",
+            "about Tomb of Hazrat Shah Rukn-e-Alam",
+            "Tomb of Hazrat Shah Rukn-e-Alam history",
+            "Tomb of Hazrat Shah Rukn-e-Alam ki tareekh",
+            "Tomb of Hazrat Shah Rukn-e-Alam kya hai",
+            "tell me about Tomb of Hazrat Shah Rukn-e-Alam"
+          ],
+          "answer_en": "Built between 1320 and 1324 on Multan Fort mound, the Tomb of Shah Rukn-e-Alam is an acknowledged pinnacle of pre-Mughal Islamic architecture. Rising in three distinct stages—a sloping octagonal base reinforced by corner turrets, a narrower second octagonal tier, and a vast hemispherical dome—it houses carved wooden mihrab art and radiant Multani tilework.",
+          "answer_ur": "1320 سے 1324 کے درمیان تعمیر ہونے والا مزار شاہ رکنِ عالم برصغیر میں قبل از مغل اسلامی فنِ تعمیر کی معراج ہے۔ تین تدریجی منزلوں، کونوں پر ڈھلوان میناروں، منقش لکڑی کے محراب اور نیلی کاشی کاری کے باعث یہ مقبرہ پوری اسلامی دنیا میں منفرد مقام رکھتا ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "tomb-of-shah-rukn-e-alam__built_in",
+          "place_id": "tomb-of-shah-rukn-e-alam",
+          "intent": "built_in",
+          "question_en": "When was Tomb of Hazrat Shah Rukn-e-Alam built?",
+          "question_ur": "مزار حضرت شاہ رکنِ عالم کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Tomb of Hazrat Shah Rukn-e-Alam built",
+            "Tomb of Hazrat Shah Rukn-e-Alam built year",
+            "Tomb of Hazrat Shah Rukn-e-Alam kab bana",
+            "Tomb of Hazrat Shah Rukn-e-Alam kab tameer hua",
+            "era of Tomb of Hazrat Shah Rukn-e-Alam"
+          ],
+          "answer_en": "Tomb of Hazrat Shah Rukn-e-Alam dates to 1320–1324 (Tughluq / Multani Era (14th Century)).",
+          "answer_ur": "مزار حضرت شاہ رکنِ عالم کی تعمیر 1320–1324 (تغلق اور ملتانی دور (چودہویں صدی)) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "tomb-of-shah-rukn-e-alam__builder",
+          "place_id": "tomb-of-shah-rukn-e-alam",
+          "intent": "builder",
+          "question_en": "Who built Tomb of Hazrat Shah Rukn-e-Alam?",
+          "question_ur": "مزار حضرت شاہ رکنِ عالم کس نے بنوایا؟",
+          "aliases": [
+            "who built Tomb of Hazrat Shah Rukn-e-Alam",
+            "builder of Tomb of Hazrat Shah Rukn-e-Alam",
+            "Tomb of Hazrat Shah Rukn-e-Alam kis ne banwaya",
+            "who constructed Tomb of Hazrat Shah Rukn-e-Alam"
+          ],
+          "answer_en": "Tomb of Hazrat Shah Rukn-e-Alam is associated with: Ghiyasuddin Tughluq.",
+          "answer_ur": "مزار حضرت شاہ رکنِ عالم کی تعمیر سلطان غیاث الدین تغلق سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "tomb-of-shah-rukn-e-alam__famous_for",
+          "place_id": "tomb-of-shah-rukn-e-alam",
+          "intent": "famous_for",
+          "question_en": "What is Tomb of Hazrat Shah Rukn-e-Alam famous for?",
+          "question_ur": "مزار حضرت شاہ رکنِ عالم کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Tomb of Hazrat Shah Rukn-e-Alam famous for",
+            "famous for Tomb of Hazrat Shah Rukn-e-Alam",
+            "Tomb of Hazrat Shah Rukn-e-Alam kyun mashhoor hai",
+            "highlights of Tomb of Hazrat Shah Rukn-e-Alam"
+          ],
+          "answer_en": "Masterpiece of pre-Mughal Tughluq-Multani architecture and recipient of the Aga Khan Award for restoration.",
+          "answer_ur": "تغلق و ملتانی فنِ تعمیر کا شاہکار اور بحالی پر آغا خان ایوارڈ یافتہ عظیم مقبرہ۔",
+          "origin": "generated"
+        },
+        {
+          "id": "tomb-of-shah-rukn-e-alam__architecture",
+          "place_id": "tomb-of-shah-rukn-e-alam",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Tomb of Hazrat Shah Rukn-e-Alam?",
+          "question_ur": "مزار حضرت شاہ رکنِ عالم کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Tomb of Hazrat Shah Rukn-e-Alam architecture",
+            "Tomb of Hazrat Shah Rukn-e-Alam style",
+            "Tomb of Hazrat Shah Rukn-e-Alam material",
+            "Tomb of Hazrat Shah Rukn-e-Alam kis cheez se bana hai"
+          ],
+          "answer_en": "Style: Monumental octagonal brick mausoleum with tapering buttresses and kashi tiles. Materials: Baked brick, carved shisham timber framing, and blue/white glazed kashi tiles.",
+          "answer_ur": "طرزِ تعمیر: ہشت پہلو میناروں اور نیلی کاشی کاری والا عظیم مقبرہ۔ تعمیراتی مواد: پختہ اینٹیں، منقش شیشم لکڑی اور نیلی و سفید کاشی ٹائلیں۔",
+          "origin": "generated"
+        },
+        {
+          "id": "tomb-of-shah-rukn-e-alam__timings",
+          "place_id": "tomb-of-shah-rukn-e-alam",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Tomb of Hazrat Shah Rukn-e-Alam?",
+          "question_ur": "مزار حضرت شاہ رکنِ عالم کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Tomb of Hazrat Shah Rukn-e-Alam timings",
+            "Tomb of Hazrat Shah Rukn-e-Alam opening hours",
+            "Tomb of Hazrat Shah Rukn-e-Alam kab khulta hai",
+            "when to visit Tomb of Hazrat Shah Rukn-e-Alam"
+          ],
+          "answer_en": "Open daily; modest attire required. (Last verified: 2026-12-01)",
+          "answer_ur": "روزانہ کھلا رہتا ہے؛ باوقار لباس لازمی ہے۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "tomb-of-shah-rukn-e-alam__ticket",
+          "place_id": "tomb-of-shah-rukn-e-alam",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Tomb of Hazrat Shah Rukn-e-Alam?",
+          "question_ur": "مزار حضرت شاہ رکنِ عالم کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Tomb of Hazrat Shah Rukn-e-Alam ticket",
+            "Tomb of Hazrat Shah Rukn-e-Alam ticket price",
+            "Tomb of Hazrat Shah Rukn-e-Alam entry fee",
+            "Tomb of Hazrat Shah Rukn-e-Alam ka ticket"
+          ],
+          "answer_en": "Free entry. (Last verified: 2026-12-01)",
+          "answer_ur": "داخلہ مفت ہے۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "tomb-of-shah-rukn-e-alam__how_to_reach",
+          "place_id": "tomb-of-shah-rukn-e-alam",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Tomb of Hazrat Shah Rukn-e-Alam?",
+          "question_ur": "مزار حضرت شاہ رکنِ عالم کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Tomb of Hazrat Shah Rukn-e-Alam",
+            "directions to Tomb of Hazrat Shah Rukn-e-Alam",
+            "where is Tomb of Hazrat Shah Rukn-e-Alam",
+            "Tomb of Hazrat Shah Rukn-e-Alam kaise jayen",
+            "Tomb of Hazrat Shah Rukn-e-Alam kahan hai"
+          ],
+          "answer_en": "Located in Multan, Punjab. Atop Qila Kohna Qasim Bagh in central Multan.",
+          "answer_ur": "ملتان، Punjab میں واقع ہے۔ وسطی ملتان میں قلعہ کہنہ قاسم باغ کی بلندی پر واقع۔",
+          "origin": "generated"
+        }
+      ]
+    },
+    {
+      "id": "noor-mahal",
+      "slug": "noor-mahal",
+      "pack_id": "punjab-heritage",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Noor Mahal",
+      "name_ur": "نور محل",
+      "aliases": [
+        "noor mahal bahawalpur",
+        "nur mahal"
+      ],
+      "city_en": "Bahawalpur",
+      "city_ur": "بہاولپور",
+      "province": "Punjab",
+      "latitude": 29.3788,
+      "longitude": 71.6708,
+      "categories": [
+        "palace",
+        "abbasi"
+      ],
+      "era_en": "19th Century Princely State Era",
+      "era_ur": "انیسویں صدی کا ریاستِ بہاولپور دور",
+      "built_period": "1872–1875",
+      "builder_en": "Nawab Sadiq Muhammad Khan IV (designed by Mr. Heenan)",
+      "builder_ur": "نواب صادق محمد خان چہارم",
+      "architecture_style_en": "Italianate-Corinthian chateau blended with Islamic domes",
+      "architecture_style_ur": "اطالوی و اسلامی گنبدوں کے امتزاج والا محل",
+      "material_en": "Brickwork, lime stucco, marble flooring, and stained glass",
+      "material_ur": "اینٹیں، چونا پلاسٹر، سنگِ مرمر اور رنگین شیشے",
+      "famous_for_en": "Elegant 1875 white-and-cream palace in Bahawalpur open to visitors with historic royal artifacts.",
+      "famous_for_ur": "بہاولپور کا خوبصورت 1875 کا محل جو اب نوابانِ بہاولپور کے نوادرات کے ساتھ سیاحوں کے لیے کھلا ہے۔",
+      "summary_en": "Completed in 1875 in Bahawalpur, Noor Mahal merges European neoclassical columns with Islamic domes and lush evening illuminations.",
+      "summary_ur": "1875 میں مکمل ہونے والا نور محل بہاولپور یورپی ستونوں اور اسلامی گنبدوں کا حسین امتزاج پیش کرتا ہے۔",
+      "description_en": "Designed by British engineer Heenan for Nawab Sadiq Muhammad Khan IV, the two-storey palace displays historic state carriages, swords, pianos, and royal portraits.",
+      "description_ur": "نواب صادق محمد خان چہارم کے تعمیر کردہ اس دو منزلہ محل میں شاہی بگھیاں، تلواریں، فرنیچر اور نوابوں کی تصاویر محفوظ ہیں۔",
+      "facts_en": [
+        "Built between 1872 and 1875 in Bahawalpur Cantonment.",
+        "Features Corinthian columns, a grand ballroom/durbar hall, and five domes.",
+        "Illuminated in the evenings; also features a small mosque and underground water tank."
+      ],
+      "facts_ur": [
+        "1872 سے 1875 کے درمیان بہاولپور میں تعمیر ہوا۔",
+        "کورنتھیئن طرز کے ستون، دربار ہال اور پانچ گنبد اس کی شناخت ہیں۔",
+        "شام کے وقت خوبصورت روشنیوں سے سجایا جاتا ہے۔"
+      ],
+      "audio_script_en": "Welcome to Noor Mahal in Bahawalpur, Punjab. Built during 1872–1875 under Nawab Sadiq Muhammad Khan IV (designed by Mr. Heenan), it represents Italianate-Corinthian chateau blended with Islamic domes. Completed in 1875 in Bahawalpur, Noor Mahal merges European neoclassical columns with Islamic domes and lush evening illuminations. Elegant 1875 white-and-cream palace in Bahawalpur open to visitors with historic royal artifacts.",
+      "audio_script_ur": "بہاولپور، Punjab میں واقع نور محل میں خوش آمدید۔ یہ 1872–1875 کے دوران نواب صادق محمد خان چہارم کے عہد میں تعمیر ہوا اور اطالوی و اسلامی گنبدوں کے امتزاج والا محل کا شاہکار ہے۔ 1875 میں مکمل ہونے والا نور محل بہاولپور یورپی ستونوں اور اسلامی گنبدوں کا حسین امتزاج پیش کرتا ہے۔ بہاولپور کا خوبصورت 1875 کا محل جو اب نوابانِ بہاولپور کے نوادرات کے ساتھ سیاحوں کے لیے کھلا ہے۔",
+      "timings_en": "Open daily daytime until evening; verify evening light-show timings locally.",
+      "timings_ur": "روزانہ دن سے شام تک کھلا؛ شام کی روشنیوں کے اوقات مقامی طور پر معلوم کریں۔",
+      "ticket_en": "Ticketed monument (verify rates at gate).",
+      "ticket_ur": "داخلہ ٹکٹ لاگو ہے؛ گیٹ پر نرخ معلوم کریں۔",
+      "how_to_reach_en": "On Circular/Club Road in Bahawalpur Cantonment.",
+      "how_to_reach_ur": "بہاولپور کینٹ میں سرکلر روڈ / کلب روڈ کے قریب واقع۔",
+      "visiting_notes_en": "Timings: Open daily daytime until evening; verify evening light-show timings locally. | Ticket: Ticketed monument (verify rates at gate). | How to reach: On Circular/Club Road in Bahawalpur Cantonment.",
+      "visiting_notes_ur": "اوقات: روزانہ دن سے شام تک کھلا؛ شام کی روشنیوں کے اوقات مقامی طور پر معلوم کریں۔ | ٹکٹ: داخلہ ٹکٹ لاگو ہے؛ گیٹ پر نرخ معلوم کریں۔ | رسائی: بہاولپور کینٹ میں سرکلر روڈ / کلب روڈ کے قریب واقع۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "palace",
+          "caption_en": "Architectural plate of Noor Mahal",
+          "caption_ur": "نور محل کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "noor-mahal__history",
+          "place_id": "noor-mahal",
+          "intent": "history",
+          "question_en": "Tell me about the history of Noor Mahal.",
+          "question_ur": "نور محل کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Noor Mahal",
+            "about Noor Mahal",
+            "Noor Mahal history",
+            "Noor Mahal ki tareekh",
+            "Noor Mahal kya hai",
+            "tell me about Noor Mahal"
+          ],
+          "answer_en": "Completed in 1875 in Bahawalpur, Noor Mahal merges European neoclassical columns with Islamic domes and lush evening illuminations. Designed by British engineer Heenan for Nawab Sadiq Muhammad Khan IV, the two-storey palace displays historic state carriages, swords, pianos, and royal portraits.",
+          "answer_ur": "1875 میں مکمل ہونے والا نور محل بہاولپور یورپی ستونوں اور اسلامی گنبدوں کا حسین امتزاج پیش کرتا ہے۔ نواب صادق محمد خان چہارم کے تعمیر کردہ اس دو منزلہ محل میں شاہی بگھیاں، تلواریں، فرنیچر اور نوابوں کی تصاویر محفوظ ہیں۔",
+          "origin": "generated"
+        },
+        {
+          "id": "noor-mahal__built_in",
+          "place_id": "noor-mahal",
+          "intent": "built_in",
+          "question_en": "When was Noor Mahal built?",
+          "question_ur": "نور محل کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Noor Mahal built",
+            "Noor Mahal built year",
+            "Noor Mahal kab bana",
+            "Noor Mahal kab tameer hua",
+            "era of Noor Mahal"
+          ],
+          "answer_en": "Noor Mahal dates to 1872–1875 (19th Century Princely State Era).",
+          "answer_ur": "نور محل کی تعمیر 1872–1875 (انیسویں صدی کا ریاستِ بہاولپور دور) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "noor-mahal__builder",
+          "place_id": "noor-mahal",
+          "intent": "builder",
+          "question_en": "Who built Noor Mahal?",
+          "question_ur": "نور محل کس نے بنوایا؟",
+          "aliases": [
+            "who built Noor Mahal",
+            "builder of Noor Mahal",
+            "Noor Mahal kis ne banwaya",
+            "who constructed Noor Mahal"
+          ],
+          "answer_en": "Noor Mahal is associated with: Nawab Sadiq Muhammad Khan IV (designed by Mr. Heenan).",
+          "answer_ur": "نور محل کی تعمیر نواب صادق محمد خان چہارم سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "noor-mahal__famous_for",
+          "place_id": "noor-mahal",
+          "intent": "famous_for",
+          "question_en": "What is Noor Mahal famous for?",
+          "question_ur": "نور محل کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Noor Mahal famous for",
+            "famous for Noor Mahal",
+            "Noor Mahal kyun mashhoor hai",
+            "highlights of Noor Mahal"
+          ],
+          "answer_en": "Elegant 1875 white-and-cream palace in Bahawalpur open to visitors with historic royal artifacts.",
+          "answer_ur": "بہاولپور کا خوبصورت 1875 کا محل جو اب نوابانِ بہاولپور کے نوادرات کے ساتھ سیاحوں کے لیے کھلا ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "noor-mahal__architecture",
+          "place_id": "noor-mahal",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Noor Mahal?",
+          "question_ur": "نور محل کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Noor Mahal architecture",
+            "Noor Mahal style",
+            "Noor Mahal material",
+            "Noor Mahal kis cheez se bana hai"
+          ],
+          "answer_en": "Style: Italianate-Corinthian chateau blended with Islamic domes. Materials: Brickwork, lime stucco, marble flooring, and stained glass.",
+          "answer_ur": "طرزِ تعمیر: اطالوی و اسلامی گنبدوں کے امتزاج والا محل۔ تعمیراتی مواد: اینٹیں، چونا پلاسٹر، سنگِ مرمر اور رنگین شیشے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "noor-mahal__timings",
+          "place_id": "noor-mahal",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Noor Mahal?",
+          "question_ur": "نور محل کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Noor Mahal timings",
+            "Noor Mahal opening hours",
+            "Noor Mahal kab khulta hai",
+            "when to visit Noor Mahal"
+          ],
+          "answer_en": "Open daily daytime until evening; verify evening light-show timings locally. (Last verified: 2026-12-01)",
+          "answer_ur": "روزانہ دن سے شام تک کھلا؛ شام کی روشنیوں کے اوقات مقامی طور پر معلوم کریں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "noor-mahal__ticket",
+          "place_id": "noor-mahal",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Noor Mahal?",
+          "question_ur": "نور محل کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Noor Mahal ticket",
+            "Noor Mahal ticket price",
+            "Noor Mahal entry fee",
+            "Noor Mahal ka ticket"
+          ],
+          "answer_en": "Ticketed monument (verify rates at gate). (Last verified: 2026-12-01)",
+          "answer_ur": "داخلہ ٹکٹ لاگو ہے؛ گیٹ پر نرخ معلوم کریں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "noor-mahal__how_to_reach",
+          "place_id": "noor-mahal",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Noor Mahal?",
+          "question_ur": "نور محل کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Noor Mahal",
+            "directions to Noor Mahal",
+            "where is Noor Mahal",
+            "Noor Mahal kaise jayen",
+            "Noor Mahal kahan hai"
+          ],
+          "answer_en": "Located in Bahawalpur, Punjab. On Circular/Club Road in Bahawalpur Cantonment.",
+          "answer_ur": "بہاولپور، Punjab میں واقع ہے۔ بہاولپور کینٹ میں سرکلر روڈ / کلب روڈ کے قریب واقع۔",
+          "origin": "generated"
+        }
+      ]
+    }
+  ]
+}

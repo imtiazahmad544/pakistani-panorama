@@ -1,0 +1,80 @@
+{
+  "id": "makli-necropolis",
+  "slug": "makli-necropolis",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": true,
+  "name_en": "Makli Necropolis",
+  "name_ur": "مکلی کا قبرستان",
+  "aliases": [
+    "makli hill",
+    "makli thatta",
+    "jam nizamuddin tomb"
+  ],
+  "city_en": "Thatta",
+  "city_ur": "ٹھٹھہ",
+  "province": "Sindh",
+  "latitude": 24.7547,
+  "longitude": 67.8989,
+  "categories": [
+    "tomb",
+    "archaeology",
+    "unesco"
+  ],
+  "era_en": "Samma, Arghun, Tarkhan & Mughal Eras (14th–18th centuries)",
+  "era_ur": "سمہ، ارغون، ترخان اور مغل ادوار",
+  "built_period": "14th–18th centuries CE",
+  "builder_en": "Samma, Arghun, Tarkhan, and Mughal rulers of Sindh",
+  "builder_ur": "سندھ کے سمہ، ارغون، ترخان اور مغل حکمران",
+  "architecture_style_en": "Carved sandstone canopies, brick domes, and glazed tile mausoleums",
+  "architecture_style_ur": "تراشیدہ پتھر کی چھتریاں، اینٹوں کے گنبد اور کاشی کاری مقبرے",
+  "material_en": "Carved yellow Jungshahi sandstone, baked brick, and blue glazed tiles",
+  "material_ur": "جنگ شاہی زرد پتھر، پختہ اینٹیں اور نیلی ٹائلیں",
+  "famous_for_en": "One of the largest funerary sites in the world, featuring the exquisite stone tomb of Jam Nizamuddin II.",
+  "famous_for_ur": "دنیا کے سب سے بڑے تاریخی قبرستانوں میں شامل، جہاں جام نظام الدین کا نقش و نگار سے بھرپور مقبرہ واقع ہے۔",
+  "summary_en": "Stretching across a limestone plateau near Thatta, Makli Necropolis preserves four centuries of Sindh's royal stone and tile architecture.",
+  "summary_ur": "ٹھٹھہ کے قریب مکلی کی پہاڑی پر پھیلا یہ عالمی ورثہ سندھ کی چار صدیوں کی شاہی سنگ تراشی اور کاشی کاری کا خزانہ ہے۔",
+  "description_en": "Covering nearly 10 square kilometres, Makli blends Islamic calligraphy with Gujarati-inspired stone carving and Central Asian brick domes across tombs of kings, scholars, and saints.",
+  "description_ur": "تقریباً 10 مربع کلومیٹر پر پھیلے اس قبرستان میں سمہ بادشاہوں، علماء اور صوفیاء کے سینکڑوں منقش مقبرے موجود ہیں۔",
+  "facts_en": [
+    "Inscribed as a UNESCO World Heritage Site in 1981.",
+    "Highlights include the Tomb of Jam Nizamuddin II, Isa Khan Tarkhan II, and Diwan Shurfa Khan.",
+    "Features both intricately carved sandstone pavilions and brick-and-tile domes."
+  ],
+  "facts_ur": [
+    "1981 میں یونیسکو عالمی ورثہ قرار دیا گیا۔",
+    "جام نظام الدین دوم، عیسیٰ خان ترخان اور دیوان شرفا خان کے مقبرے نمایاں ہیں۔",
+    "پتھر کی باریک کندہ کاری اور کاشی کاری دونوں انداز یکجا نظر آتے ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Makli Necropolis in Thatta, Sindh. Built during 14th–18th centuries CE under Samma, Arghun, Tarkhan, and Mughal rulers of Sindh, it represents Carved sandstone canopies, brick domes, and glazed tile mausoleums. Stretching across a limestone plateau near Thatta, Makli Necropolis preserves four centuries of Sindh's royal stone and tile architecture. One of the largest funerary sites in the world, featuring the exquisite stone tomb of Jam Nizamuddin II.",
+  "audio_script_ur": "ٹھٹھہ، Sindh میں واقع مکلی کا قبرستان میں خوش آمدید۔ یہ 14th–18th centuries CE کے دوران سندھ کے سمہ، ارغون، ترخان اور مغل حکمران کے عہد میں تعمیر ہوا اور تراشیدہ پتھر کی چھتریاں، اینٹوں کے گنبد اور کاشی کاری مقبرے کا شاہکار ہے۔ ٹھٹھہ کے قریب مکلی کی پہاڑی پر پھیلا یہ عالمی ورثہ سندھ کی چار صدیوں کی شاہی سنگ تراشی اور کاشی کاری کا خزانہ ہے۔ دنیا کے سب سے بڑے تاریخی قبرستانوں میں شامل، جہاں جام نظام الدین کا نقش و نگار سے بھرپور مقبرہ واقع ہے۔",
+  "timings_en": "Open daily during daylight hours.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے۔",
+  "ticket_en": "Ticketed heritage site; verify rates at entrance.",
+  "ticket_ur": "داخلہ ٹکٹ لاگو ہے؛ گیٹ پر نرخ معلوم کریں۔",
+  "how_to_reach_en": "On Makli Hill just west of Thatta along the National Highway (N-5), ~98 km east of Karachi.",
+  "how_to_reach_ur": "کراچی سے تقریباً 98 کلومیٹر مشرق میں نیشنل ہائی وے این فائیو پر مکلی، ٹھٹھہ میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daylight hours. | Ticket: Ticketed heritage site; verify rates at entrance. | How to reach: On Makli Hill just west of Thatta along the National Highway (N-5), ~98 km east of Karachi.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا رہتا ہے۔ | ٹکٹ: داخلہ ٹکٹ لاگو ہے؛ گیٹ پر نرخ معلوم کریں۔ | رسائی: کراچی سے تقریباً 98 کلومیٹر مشرق میں نیشنل ہائی وے این فائیو پر مکلی، ٹھٹھہ میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Makli Necropolis",
+      "caption_ur": "مکلی کا قبرستان کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/list/143/",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

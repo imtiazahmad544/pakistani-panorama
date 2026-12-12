@@ -1,0 +1,79 @@
+{
+  "id": "ranikot-fort",
+  "slug": "ranikot-fort",
+  "pack_id": "sindh-heritage",
+  "bundled": false,
+  "unesco": false,
+  "name_en": "Ranikot Fort (Great Wall of Sindh)",
+  "name_ur": "قلعہ رنی کوٹ",
+  "aliases": [
+    "great wall of sindh",
+    "meeri kot",
+    "rani kot"
+  ],
+  "city_en": "Sann (Jamshoro)",
+  "city_ur": "سن (جامشورو)",
+  "province": "Sindh",
+  "latitude": 25.8964,
+  "longitude": 67.9022,
+  "categories": [
+    "fort",
+    "talpur"
+  ],
+  "era_en": "19th Century Talpur Rebuild / Earlier Origins",
+  "era_ur": "انیسویں صدی کا تالپور دور اور قدیم آثار",
+  "built_period": "Rebuilt early 19th century (c. 1812) by Talpurs; earlier walls debated",
+  "builder_en": "Talpur Mirs (Nawab Wali Muhammad Leghari supervised reconstruction)",
+  "builder_ur": "تالپور حکمران (نواب ولی محمد لغاری کی نگرانی میں تعمیرِ نو)",
+  "architecture_style_en": "Colossal mountain-ridge perimeter fortress spanning ~32 km",
+  "architecture_style_ur": "پہاڑی چوٹیوں پر پھیلی تقریباً 32 کلومیٹر طویل فصیل",
+  "material_en": "Dressed yellow sandstone and lime mortar",
+  "material_ur": "تراشیدہ زرد پتھر اور چونا گارا",
+  "famous_for_en": "Often called the Great Wall of Sindh—one of the largest forts by circumference anywhere in the world.",
+  "famous_for_ur": "سندھ کی دیوارِ چین کہلانے والا قلعہ جس کی فصیل دنیا کے طویل ترین قلعوں میں شمار ہوتی ہے۔",
+  "summary_en": "Snaking ~32 kilometres across the Kirthar foothills near Sann, Ranikot Fort encloses inner citadels Meeri Kot and Sher Garh.",
+  "summary_ur": "جامشورو کے قریب کھیرتھر کی پہاڑیوں پر 32 کلومیٹر تک پھیلا قلعہ رنی کوٹ اندرونی قلعوں میری کوٹ اور شیر گڑھ کو سموئے ہوئے ہے۔",
+  "description_en": "Known popularly as the Great Wall of Sindh, the massive stone wall rises and dips over desert gorges, protecting natural springs and the inner fortress of Meeri Kot.",
+  "description_ur": "پہاڑی دروں اور چوٹیوں کے اوپر بل کھاتی پتھر کی فصیل کے اندر میری کوٹ اور شیر گڑھ کے قلعے اور قدرتی چشمے واقع ہیں۔",
+  "facts_en": [
+    "Perimeter wall spans roughly 32 kilometres (20 miles).",
+    "Encloses inner forts Meeri Kot and Sher Garh.",
+    "On Pakistan's UNESCO World Heritage Tentative List."
+  ],
+  "facts_ur": [
+    "قلعے کی بیرونی فصیل تقریباً 32 کلومیٹر طویل ہے۔",
+    "اندر میری کوٹ اور شیر گڑھ کے دو مزید قلعے موجود ہیں۔",
+    "پاکستان کی یونیسکو عارضی فہرست میں شامل ہے۔"
+  ],
+  "audio_script_en": "Welcome to Ranikot Fort (Great Wall of Sindh) in Sann (Jamshoro), Sindh. Built during Rebuilt early 19th century (c. 1812) by Talpurs; earlier walls debated under Talpur Mirs (Nawab Wali Muhammad Leghari supervised reconstruction), it represents Colossal mountain-ridge perimeter fortress spanning ~32 km. Snaking ~32 kilometres across the Kirthar foothills near Sann, Ranikot Fort encloses inner citadels Meeri Kot and Sher Garh. Often called the Great Wall of Sindh—one of the largest forts by circumference anywhere in the world.",
+  "audio_script_ur": "سن (جامشورو)، Sindh میں واقع قلعہ رنی کوٹ میں خوش آمدید۔ یہ Rebuilt early 19th century (c. 1812) by Talpurs; earlier walls debated کے دوران تالپور حکمران (نواب ولی محمد لغاری کی نگرانی میں تعمیرِ نو) کے عہد میں تعمیر ہوا اور پہاڑی چوٹیوں پر پھیلی تقریباً 32 کلومیٹر طویل فصیل کا شاہکار ہے۔ جامشورو کے قریب کھیرتھر کی پہاڑیوں پر 32 کلومیٹر تک پھیلا قلعہ رنی کوٹ اندرونی قلعوں میری کوٹ اور شیر گڑھ کو سموئے ہوئے ہے۔ سندھ کی دیوارِ چین کہلانے والا قلعہ جس کی فصیل دنیا کے طویل ترین قلعوں میں شمار ہوتی ہے۔",
+  "timings_en": "Open daylight site; visit Nov–Feb with plenty of water.",
+  "timings_ur": "دن کی روشنی میں کھلا؛ نومبر تا فروری کا موسم اور پانی ساتھ رکھنا موزوں ہے۔",
+  "ticket_en": "Nominal entry/vehicle toll at gate; verify locally.",
+  "ticket_ur": "گیٹ پر معمولی فیس یا گاڑی ٹول لاگو ہو سکتا ہے؛ موقع پر معلوم کریں۔",
+  "how_to_reach_en": "About 30 km southwest of Sann off Indus Highway (N-55), Jamshoro district.",
+  "how_to_reach_ur": "ضلع جامشورو میں انڈس ہائی وے پر سن ٹاؤن سے تقریباً 30 کلومیٹر جنوب مغرب میں۔",
+  "visiting_notes_en": "Timings: Open daylight site; visit Nov–Feb with plenty of water. | Ticket: Nominal entry/vehicle toll at gate; verify locally. | How to reach: About 30 km southwest of Sann off Indus Highway (N-55), Jamshoro district.",
+  "visiting_notes_ur": "اوقات: دن کی روشنی میں کھلا؛ نومبر تا فروری کا موسم اور پانی ساتھ رکھنا موزوں ہے۔ | ٹکٹ: گیٹ پر معمولی فیس یا گاڑی ٹول لاگو ہو سکتا ہے؛ موقع پر معلوم کریں۔ | رسائی: ضلع جامشورو میں انڈس ہائی وے پر سن ٹاؤن سے تقریباً 30 کلومیٹر جنوب مغرب میں۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Ranikot Fort (Great Wall of Sindh)",
+      "caption_ur": "قلعہ رنی کوٹ کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

@@ -1,0 +1,79 @@
+{
+  "id": "khewra-salt-mine",
+  "slug": "khewra-salt-mine",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Khewra Salt Mine",
+  "name_ur": "کھیوڑہ نمک کی کان",
+  "aliases": [
+    "khewra mine",
+    "mayo salt mine",
+    "namak ki kaan"
+  ],
+  "city_en": "Khewra (Jhelum)",
+  "city_ur": "کھیوڑہ (جہلم)",
+  "province": "Punjab",
+  "latitude": 32.6481,
+  "longitude": 73.0086,
+  "categories": [
+    "heritage-site",
+    "colonial"
+  ],
+  "era_en": "Ancient Discovery & 19th-Century Mining",
+  "era_ur": "قدیم دریافت اور انیسویں صدی کی کان کنی",
+  "built_period": "1872 (modern Mayo Mine main tunnel); ancient origins",
+  "builder_en": "Dr. H. Warth (1872 scientific room-and-pillar layout)",
+  "builder_ur": "ڈاکٹر ایچ وارتھ (1872 کا سائنسی کان کنی نقشہ)",
+  "architecture_style_en": "Subterranean multi-level rock-salt chambers and illuminated galleries",
+  "architecture_style_ur": "زیرِ زمین کثیر المنزلہ نمک کی سرنگیں اور چیمبر",
+  "material_en": "Natural pink Himalayan halite rock salt",
+  "material_ur": "قدرتی گلابی ہمالیائی چٹانی نمک",
+  "famous_for_en": "One of the world's oldest and largest rock-salt mines, featuring an illuminated salt mosque and miniature monuments.",
+  "famous_for_ur": "دنیا کی قدیم اور بڑی نمک کی کانوں میں شامل، جہاں نمک سے بنی روشن مسجد بھی موجود ہے۔",
+  "summary_en": "Carved deep into the Salt Range at Khewra, this historic mine has supplied pink rock salt for centuries.",
+  "summary_ur": "کوہستانِ نمک میں کھیوڑہ کی تاریخی کان صدیوں سے گلابی نمک فراہم کر رہی ہے۔",
+  "description_en": "Tradition links its discovery to Alexander the Great's horses in 326 BCE, while its structured multi-storey tunnels were engineered in 1872. Inside sit crystalline brine pools, an illuminated Badshahi Mosque replica in salt bricks, and a visitor tram.",
+  "description_ur": "روایت ہے کہ 326 قبل مسیح میں سکندرِ اعظم کے گھوڑوں نے یہاں نمک چاٹا، جبکہ 1872 میں باقاعدہ سرنگیں کھودی گئیں۔ اندر نمک کی مسجد اور زیرِ زمین تالاب دیکھنے لائق ہیں۔",
+  "facts_en": [
+    "Second-largest salt mine in the world and oldest in South Asia.",
+    "Contains over 17 working levels and illuminated salt sculptures inside.",
+    "Houses a small mosque built entirely from translucent pink salt bricks."
+  ],
+  "facts_ur": [
+    "جنوبی ایشیا کی قدیم ترین اور دنیا کی بڑی نمک کی کانوں میں سے ایک۔",
+    "اس میں 17 سے زائد منزلیں اور نمک سے بنے روشن ماڈل موجود ہیں۔",
+    "کان کے اندر گلابی نمک کی اینٹوں سے بنی ایک خوبصورت مسجد ہے۔"
+  ],
+  "audio_script_en": "Welcome to Khewra Salt Mine in Khewra (Jhelum), Punjab. Built during 1872 (modern Mayo Mine main tunnel); ancient origins under Dr. H. Warth (1872 scientific room-and-pillar layout), it represents Subterranean multi-level rock-salt chambers and illuminated galleries. Carved deep into the Salt Range at Khewra, this historic mine has supplied pink rock salt for centuries. One of the world's oldest and largest rock-salt mines, featuring an illuminated salt mosque and miniature monuments.",
+  "audio_script_ur": "کھیوڑہ (جہلم)، Punjab میں واقع کھیوڑہ نمک کی کان میں خوش آمدید۔ یہ 1872 (modern Mayo Mine main tunnel); ancient origins کے دوران ڈاکٹر ایچ وارتھ (1872 کا سائنسی کان کنی نقشہ) کے عہد میں تعمیر ہوا اور زیرِ زمین کثیر المنزلہ نمک کی سرنگیں اور چیمبر کا شاہکار ہے۔ کوہستانِ نمک میں کھیوڑہ کی تاریخی کان صدیوں سے گلابی نمک فراہم کر رہی ہے۔ دنیا کی قدیم اور بڑی نمک کی کانوں میں شامل، جہاں نمک سے بنی روشن مسجد بھی موجود ہے۔",
+  "timings_en": "Open daily during daytime; verify last underground tour time locally.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلی رہتی ہے؛ آخری ٹور کا وقت موقع پر معلوم کریں۔",
+  "ticket_en": "Ticketed entry (electric train optional extra; verify at PMDC counter).",
+  "ticket_ur": "داخلہ ٹکٹ لاگو ہے (الیکٹرک ٹرین کا الگ ٹکٹ؛ کاؤنٹر پر تصدیق کریں)۔",
+  "how_to_reach_en": "Near Pind Dadan Khan, accessible from M-2 Motorway Lilla or Kallar Kahar interchanges.",
+  "how_to_reach_ur": "پنڈ دادن خان کے قریب؛ ایم ٹو موٹروے للہ یا کلر کہار انٹرچینج سے رسائی۔",
+  "visiting_notes_en": "Timings: Open daily during daytime; verify last underground tour time locally. | Ticket: Ticketed entry (electric train optional extra; verify at PMDC counter). | How to reach: Near Pind Dadan Khan, accessible from M-2 Motorway Lilla or Kallar Kahar interchanges.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلی رہتی ہے؛ آخری ٹور کا وقت موقع پر معلوم کریں۔ | ٹکٹ: داخلہ ٹکٹ لاگو ہے (الیکٹرک ٹرین کا الگ ٹکٹ؛ کاؤنٹر پر تصدیق کریں)۔ | رسائی: پنڈ دادن خان کے قریب؛ ایم ٹو موٹروے للہ یا کلر کہار انٹرچینج سے رسائی۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "monument",
+      "caption_en": "Architectural plate of Khewra Salt Mine",
+      "caption_ur": "کھیوڑہ نمک کی کان کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

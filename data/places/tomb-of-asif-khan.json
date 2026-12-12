@@ -1,0 +1,78 @@
+{
+  "id": "tomb-of-asif-khan",
+  "slug": "tomb-of-asif-khan",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Tomb of Asif Khan",
+  "name_ur": "مقبرہ آصف خان",
+  "aliases": [
+    "asif khan tomb",
+    "maqbara asif khan"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.6203,
+  "longitude": 74.2994,
+  "categories": [
+    "tomb",
+    "mughal"
+  ],
+  "era_en": "Mughal Era",
+  "era_ur": "مغل دور",
+  "built_period": "1641–1645",
+  "builder_en": "Emperor Shah Jahan",
+  "builder_ur": "شہنشاہ شاہ جہاں",
+  "architecture_style_en": "Octagonal bulbous-dome Mughal mausoleum",
+  "architecture_style_ur": "ہشت پہلو گنبد والا مغل مقبرہ",
+  "material_en": "Brickwork with remnant kashi tilework and marble cenotaph",
+  "material_ur": "اینٹیں، کاشی کاری کے آثار اور سنگِ مرمر کا تعویذ",
+  "famous_for_en": "Tall octagonal tomb of Shah Jahan's father-in-law and brother of Empress Nur Jahan.",
+  "famous_for_ur": "شاہ جہاں کے سسر اور نور جہاں کے بھائی آصف خان کا بلند ہشت پہلو مقبرہ۔",
+  "summary_en": "Standing immediately west of Jahangir's tomb, the octagonal Tomb of Asif Khan crowns the Shahdara heritage complex.",
+  "summary_ur": "مقبرہ جہانگیر کے فوراً مغرب میں واقع مقبرہ آصف خان شاہدرہ کے تاریخی کمپلیکس کا اہم حصہ ہے۔",
+  "description_en": "Built by Emperor Shah Jahan for his father-in-law Abdul Hasan Asif Khan, its tall double-dome silhouette and deeply recessed pishtaq arches showcase classic Shah Jahan proportions.",
+  "description_ur": "شہنشاہ شاہ جہاں نے اپنے سسر عبدالحسن آصف خان کی یاد میں یہ ہشت پہلو مقبرہ تعمیر کروایا جس کا بلند گنبد دور سے دکھائی دیتا ہے۔",
+  "facts_en": [
+    "Constructed between 1641 and 1645 adjacent to Akbari Sarai.",
+    "Features a high bulbous brick dome and octagonal plan.",
+    "Original marble cladding was stripped in the 19th century, leaving fine brickwork and tile fragments."
+  ],
+  "facts_ur": [
+    "1641 سے 1645 کے درمیان اکبری سرائے کے ساتھ تعمیر ہوا۔",
+    "ہشت پہلو نقشہ اور بلند گنبد اس کی نمایاں خصوصیت ہے۔",
+    "انیسویں صدی میں سنگِ مرمر اتر جانے کے باوجود اس کا ڈھانچہ شاندار ہے۔"
+  ],
+  "audio_script_en": "Welcome to Tomb of Asif Khan in Lahore, Punjab. Built during 1641–1645 under Emperor Shah Jahan, it represents Octagonal bulbous-dome Mughal mausoleum. Standing immediately west of Jahangir's tomb, the octagonal Tomb of Asif Khan crowns the Shahdara heritage complex. Tall octagonal tomb of Shah Jahan's father-in-law and brother of Empress Nur Jahan.",
+  "audio_script_ur": "لاہور، Punjab میں واقع مقبرہ آصف خان میں خوش آمدید۔ یہ 1641–1645 کے دوران شہنشاہ شاہ جہاں کے عہد میں تعمیر ہوا اور ہشت پہلو گنبد والا مغل مقبرہ کا شاہکار ہے۔ مقبرہ جہانگیر کے فوراً مغرب میں واقع مقبرہ آصف خان شاہدرہ کے تاریخی کمپلیکس کا اہم حصہ ہے۔ شاہ جہاں کے سسر اور نور جہاں کے بھائی آصف خان کا بلند ہشت پہلو مقبرہ۔",
+  "timings_en": "Open daytime alongside the Shahdara complex.",
+  "timings_ur": "دن کے اوقات میں شاہدرہ کمپلیکس کے ساتھ کھلا رہتا ہے۔",
+  "ticket_en": "Verify at Shahdara complex entrance.",
+  "ticket_ur": "شاہدرہ کمپلیکس کے داخلی دروازے پر معلوم کریں۔",
+  "how_to_reach_en": "Accessed through Akbari Sarai next to the Tomb of Jahangir in Shahdara, Lahore.",
+  "how_to_reach_ur": "شاہدرہ میں اکبری سرائے کے راستے مقبرہ جہانگیر کے ساتھ واقع۔",
+  "visiting_notes_en": "Timings: Open daytime alongside the Shahdara complex. | Ticket: Verify at Shahdara complex entrance. | How to reach: Accessed through Akbari Sarai next to the Tomb of Jahangir in Shahdara, Lahore.",
+  "visiting_notes_ur": "اوقات: دن کے اوقات میں شاہدرہ کمپلیکس کے ساتھ کھلا رہتا ہے۔ | ٹکٹ: شاہدرہ کمپلیکس کے داخلی دروازے پر معلوم کریں۔ | رسائی: شاہدرہ میں اکبری سرائے کے راستے مقبرہ جہانگیر کے ساتھ واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Tomb of Asif Khan",
+      "caption_ur": "مقبرہ آصف خان کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

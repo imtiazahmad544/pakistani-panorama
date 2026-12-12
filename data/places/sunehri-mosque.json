@@ -1,0 +1,78 @@
+{
+  "id": "sunehri-mosque",
+  "slug": "sunehri-mosque",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Sunehri Mosque (Golden Mosque)",
+  "name_ur": "سنہری مسجد",
+  "aliases": [
+    "golden mosque lahore",
+    "soneri masjid"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.5819,
+  "longitude": 74.3193,
+  "categories": [
+    "mosque",
+    "mughal"
+  ],
+  "era_en": "Late Mughal Era",
+  "era_ur": "عہدِ مغلیہ متاخر",
+  "built_period": "1753",
+  "builder_en": "Nawab Syed Bhikari Khan",
+  "builder_ur": "نواب سید بھکاری خان",
+  "architecture_style_en": "Elevated bazaar-roof late Mughal mosque",
+  "architecture_style_ur": "بلند چبوترے پر تعمیر شدہ متاخر مغل مسجد",
+  "material_en": "Brickwork, lime plaster, and three gilded copper domes",
+  "material_ur": "اینٹیں، چونا پلاسٹر اور سونے کا ملمع چڑھے تین گنبد",
+  "famous_for_en": "Its three gleaming golden domes rising above Kashmiri Bazaar in the Walled City.",
+  "famous_for_ur": "اندرون لاہور کے کشمیری بازار کے اوپر چمکتے ہوئے تین سنہری گنبدوں کے لیے مشہور۔",
+  "summary_en": "Built in 1753 above a bustling market plinth, Sunehri Mosque is famed for its three golden domes.",
+  "summary_ur": "1753 میں بازار کے بلند چبوترے پر بنائی گئی سنہری مسجد اپنے تین سنہری گنبدوں کے لیے معروف ہے۔",
+  "description_en": "Constructed on a raised platform over shops whose rents funded its upkeep, the mosque exemplifies 18th-century Lahore urban planning and Sikh-to-Mughal continuity.",
+  "description_ur": "دکانوں کی آمدنی سے مسجد کے اخراجات چلانے کے لیے اسے بلند منزل پر تعمیر کیا گیا تھا، جو اٹھارہویں صدی کے لاہور کی عمدہ مثال ہے۔",
+  "facts_en": [
+    "Built in 1753 during the reign of Mughal Emperor Ahmad Shah Bahadur.",
+    "Crowned by three distinctive gilded domes visible across Kashmiri Bazaar.",
+    "Restored in recent decades alongside the Walled City heritage corridor."
+  ],
+  "facts_ur": [
+    "1753 میں مغل بادشاہ احمد شاہ بہادر کے عہد میں تعمیر ہوئی۔",
+    "اس کے تین سنہری گنبد کشمیری بازار کی پہچان ہیں۔",
+    "حالیہ برسوں میں اندرون شہر بحالی منصوبے کے تحت اس کی مرمت کی گئی۔"
+  ],
+  "audio_script_en": "Welcome to Sunehri Mosque (Golden Mosque) in Lahore, Punjab. Built during 1753 under Nawab Syed Bhikari Khan, it represents Elevated bazaar-roof late Mughal mosque. Built in 1753 above a bustling market plinth, Sunehri Mosque is famed for its three golden domes. Its three gleaming golden domes rising above Kashmiri Bazaar in the Walled City.",
+  "audio_script_ur": "لاہور، Punjab میں واقع سنہری مسجد میں خوش آمدید۔ یہ 1753 کے دوران نواب سید بھکاری خان کے عہد میں تعمیر ہوا اور بلند چبوترے پر تعمیر شدہ متاخر مغل مسجد کا شاہکار ہے۔ 1753 میں بازار کے بلند چبوترے پر بنائی گئی سنہری مسجد اپنے تین سنہری گنبدوں کے لیے معروف ہے۔ اندرون لاہور کے کشمیری بازار کے اوپر چمکتے ہوئے تین سنہری گنبدوں کے لیے مشہور۔",
+  "timings_en": "Open daily around prayer times; respect worshippers during visits.",
+  "timings_ur": "نماز کے اوقات میں روزانہ کھلی رہتی ہے؛ زیارت کے دوران آداب کا خیال رکھیں۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "At Kashmiri Bazaar junction in Walled City Lahore, a short walk from Delhi Gate or Chowk Rang Mahal.",
+  "how_to_reach_ur": "اندرون لاہور کشمیری بازار چوک میں واقع؛ دہلی دروازہ یا رنگ محل سے پیدل فاصلے پر۔",
+  "visiting_notes_en": "Timings: Open daily around prayer times; respect worshippers during visits. | Ticket: Free entry. | How to reach: At Kashmiri Bazaar junction in Walled City Lahore, a short walk from Delhi Gate or Chowk Rang Mahal.",
+  "visiting_notes_ur": "اوقات: نماز کے اوقات میں روزانہ کھلی رہتی ہے؛ زیارت کے دوران آداب کا خیال رکھیں۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: اندرون لاہور کشمیری بازار چوک میں واقع؛ دہلی دروازہ یا رنگ محل سے پیدل فاصلے پر۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "mosque",
+      "caption_en": "Architectural plate of Sunehri Mosque (Golden Mosque)",
+      "caption_ur": "سنہری مسجد کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

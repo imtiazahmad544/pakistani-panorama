@@ -1,0 +1,78 @@
+{
+  "id": "frere-hall",
+  "slug": "frere-hall",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Frere Hall",
+  "name_ur": "فریئر ہال",
+  "aliases": [
+    "frere hall karachi",
+    "sadequain gallery"
+  ],
+  "city_en": "Karachi",
+  "city_ur": "کراچی",
+  "province": "Sindh",
+  "latitude": 24.8473,
+  "longitude": 67.0329,
+  "categories": [
+    "monument",
+    "colonial"
+  ],
+  "era_en": "19th Century Colonial Heritage",
+  "era_ur": "انیسویں صدی کا نوآبادیاتی ورثہ",
+  "built_period": "1863–1865",
+  "builder_en": "Designed by Henry Saint Clair Wilkins",
+  "builder_ur": "ہنری سینٹ کلیئر ولکنز کا ڈیزائن کردہ",
+  "architecture_style_en": "Venetian-Gothic civic hall",
+  "architecture_style_ur": "وینیشین گوتھک طرزِ تعمیر",
+  "material_en": "Yellow Karachi limestone, red and grey Jungshahi sandstone, and Muntz metal spire",
+  "material_ur": "کراچی کا زرد چونا پتھر اور جنگ شاہی پتھر",
+  "famous_for_en": "1865 civic landmark housing Sadequain's monumental ceiling mural 'Arz-o-Samawat' and a historic library.",
+  "famous_for_ur": "1865 کی تاریخی عمارت جس کی چھت پر صادقین کی عظیم مصوری 'ارض و سماوات' اور لائبریری موجود ہے۔",
+  "summary_en": "Built in 1865 in honour of Sir Bartle Frere, Frere Hall is one of Karachi's finest surviving 19th-century stone buildings.",
+  "summary_ur": "1865 میں تعمیر ہونے والا فریئر ہال کراچی کی انیسویں صدی کی خوبصورت ترین تاریخی عمارات میں شامل ہے۔",
+  "description_en": "Surrounded by Bagh-e-Jinnah lawns, its pointed Gothic arches and tall octagonal spire frame the Liaquat Hall library and artist Sadequain's unfinished ceiling masterpiece.",
+  "description_ur": "باغِ جناح کے سبزہ زاروں میں گھری اس عمارت میں گوتھک محرابیں، لیاقت لائبریری اور مصور صادقین کی چھت پر بنائی گئی تصاویر موجود ہیں۔",
+  "facts_en": [
+    "Opened in 1865 as a town hall and public gathering space.",
+    "Houses Sadequain's famous ceiling mural painted in 1986.",
+    "Hosted Sunday book fairs and cultural exhibitions in Bagh-e-Jinnah."
+  ],
+  "facts_ur": [
+    "1865 میں ٹاؤن ہال کے طور پر کھولا گیا۔",
+    "اندر مصور صادقین کا 1986 میں بنایا گیا مشہور میورل موجود ہے۔",
+    "باغِ جناح کے احاطے میں اتوار کتب بازار کے لیے بھی معروف ہے۔"
+  ],
+  "audio_script_en": "Welcome to Frere Hall in Karachi, Sindh. Built during 1863–1865 under Designed by Henry Saint Clair Wilkins, it represents Venetian-Gothic civic hall. Built in 1865 in honour of Sir Bartle Frere, Frere Hall is one of Karachi's finest surviving 19th-century stone buildings. 1865 civic landmark housing Sadequain's monumental ceiling mural 'Arz-o-Samawat' and a historic library.",
+  "audio_script_ur": "کراچی، Sindh میں واقع فریئر ہال میں خوش آمدید۔ یہ 1863–1865 کے دوران ہنری سینٹ کلیئر ولکنز کا ڈیزائن کردہ کے عہد میں تعمیر ہوا اور وینیشین گوتھک طرزِ تعمیر کا شاہکار ہے۔ 1865 میں تعمیر ہونے والا فریئر ہال کراچی کی انیسویں صدی کی خوبصورت ترین تاریخی عمارات میں شامل ہے۔ 1865 کی تاریخی عمارت جس کی چھت پر صادقین کی عظیم مصوری 'ارض و سماوات' اور لائبریری موجود ہے۔",
+  "timings_en": "Park open daily; gallery/library hours vary (check locally).",
+  "timings_ur": "باغ روزانہ کھلا رہتا ہے؛ گیلری اور لائبریری کے اوقات مقامی طور پر معلوم کریں۔",
+  "ticket_en": "Free or nominal park/gallery fee; verify locally.",
+  "ticket_ur": "مفت یا معمولی فیس؛ موقع پر تصدیق کریں۔",
+  "how_to_reach_en": "Between Abdullah Haroon Road and Fatima Jinnah Road in Saddar/Civil Lines, Karachi.",
+  "how_to_reach_ur": "صدر/سول لائنز کراچی میں عبداللہ ہارون روڈ اور فاطمہ جناح روڈ کے درمیان۔",
+  "visiting_notes_en": "Timings: Park open daily; gallery/library hours vary (check locally). | Ticket: Free or nominal park/gallery fee; verify locally. | How to reach: Between Abdullah Haroon Road and Fatima Jinnah Road in Saddar/Civil Lines, Karachi.",
+  "visiting_notes_ur": "اوقات: باغ روزانہ کھلا رہتا ہے؛ گیلری اور لائبریری کے اوقات مقامی طور پر معلوم کریں۔ | ٹکٹ: مفت یا معمولی فیس؛ موقع پر تصدیق کریں۔ | رسائی: صدر/سول لائنز کراچی میں عبداللہ ہارون روڈ اور فاطمہ جناح روڈ کے درمیان۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "monument",
+      "caption_en": "Architectural plate of Frere Hall",
+      "caption_ur": "فریئر ہال کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "general-unesco-sites",
+    "place_id": "__general__",
+    "intent": "unesco",
+    "question_en": "Which UNESCO World Heritage cultural sites are in Pakistan?",
+    "question_ur": "پاکستان میں یونیسکو کے عالمی ثقافتی ورثے کے کون سے مقامات ہیں؟",
+    "aliases": [
+      "unesco sites in pakistan",
+      "world heritage sites pakistan",
+      "pakistan ke unesco maqamat"
+    ],
+    "answer_en": "Pakistan has six UNESCO World Heritage cultural sites: Archaeological Ruins at Mohenjo-daro, Buddhist Ruins of Takht-i-Bahi and Neighbouring City Remains at Sahr-i-Bahlol, Fort and Shalamar Gardens in Lahore, Historical Monuments at Makli (Thatta), Rohtas Fort, and Taxila.",
+    "answer_ur": "پاکستان میں یونیسکو کے چھ عالمی ثقافتی ورثے کے مقامات ہیں: موہنجوداڑو کے آثار، تختِ بھائی اور سہرِ بہلول کے بدھ مت آثار، شاہی قلعہ اور شالامار باغ لاہور، مکلی کے تاریخی مقبرے ٹھٹھہ، قلعہ روہتاس اور ٹیکسلا۔",
+    "origin": "curated"
+  },
+  {
+    "id": "general-best-season",
+    "place_id": "__general__",
+    "intent": "best_season",
+    "question_en": "When is the best time to visit historical places in Pakistan?",
+    "question_ur": "پاکستان کے تاریخی مقامات کی سیر کے لیے بہترین وقت کون سا ہے؟",
+    "aliases": [
+      "best time to visit pakistan",
+      "weather for heritage tour",
+      "kab jana chahiye"
+    ],
+    "answer_en": "For plains and southern sites (Lahore, Multan, Thatta, Mohenjo-daro), October to March offers pleasant weather. For northern mountain forts in Hunza, Skardu, and Chitral, May to October is ideal when passes and roads are open.",
+    "answer_ur": "میدانی اور جنوبی علاقوں (لاہور، ملتان، ٹھٹھہ، موہنجوداڑو) کے لیے اکتوبر سے مارچ بہترین موسم ہے۔ ہنزہ، سکردو اور چترال کے پہاڑی قلعوں کے لیے مئی سے اکتوبر موزوں وقت ہے۔",
+    "origin": "curated"
+  },
+  {
+    "id": "general-etiquette",
+    "place_id": "__general__",
+    "intent": "etiquette",
+    "question_en": "What etiquette should visitors follow at historic mosques and shrines?",
+    "question_ur": "تاریخی مساجد اور مزارات پر کن آداب کا خیال رکھنا چاہیے؟",
+    "aliases": [
+      "mosque rules",
+      "dress code",
+      "etiquette",
+      "adaab"
+    ],
+    "answer_en": "Dress modestly (covering shoulders and knees; women often carry a headscarf in mosques and shrines), remove shoes at designated shoe areas, keep voices low, and check photography rules before taking pictures inside prayer halls.",
+    "answer_ur": "مہذب لباس پہنیں، مساجد اور مزارات میں داخل ہونے سے پہلے مقررہ جگہ پر جوتے اتاریں، آواز دھیمی رکھیں اور اندرونی حصوں میں تصویر کشی سے پہلے اجازت یا قواعد دیکھ لیں۔",
+    "origin": "curated"
+  }
+]

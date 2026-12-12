@@ -1,0 +1,78 @@
+{
+  "id": "noor-mahal",
+  "slug": "noor-mahal",
+  "pack_id": "punjab-heritage",
+  "bundled": false,
+  "unesco": false,
+  "name_en": "Noor Mahal",
+  "name_ur": "نور محل",
+  "aliases": [
+    "noor mahal bahawalpur",
+    "nur mahal"
+  ],
+  "city_en": "Bahawalpur",
+  "city_ur": "بہاولپور",
+  "province": "Punjab",
+  "latitude": 29.3788,
+  "longitude": 71.6708,
+  "categories": [
+    "palace",
+    "abbasi"
+  ],
+  "era_en": "19th Century Princely State Era",
+  "era_ur": "انیسویں صدی کا ریاستِ بہاولپور دور",
+  "built_period": "1872–1875",
+  "builder_en": "Nawab Sadiq Muhammad Khan IV (designed by Mr. Heenan)",
+  "builder_ur": "نواب صادق محمد خان چہارم",
+  "architecture_style_en": "Italianate-Corinthian chateau blended with Islamic domes",
+  "architecture_style_ur": "اطالوی و اسلامی گنبدوں کے امتزاج والا محل",
+  "material_en": "Brickwork, lime stucco, marble flooring, and stained glass",
+  "material_ur": "اینٹیں، چونا پلاسٹر، سنگِ مرمر اور رنگین شیشے",
+  "famous_for_en": "Elegant 1875 white-and-cream palace in Bahawalpur open to visitors with historic royal artifacts.",
+  "famous_for_ur": "بہاولپور کا خوبصورت 1875 کا محل جو اب نوابانِ بہاولپور کے نوادرات کے ساتھ سیاحوں کے لیے کھلا ہے۔",
+  "summary_en": "Completed in 1875 in Bahawalpur, Noor Mahal merges European neoclassical columns with Islamic domes and lush evening illuminations.",
+  "summary_ur": "1875 میں مکمل ہونے والا نور محل بہاولپور یورپی ستونوں اور اسلامی گنبدوں کا حسین امتزاج پیش کرتا ہے۔",
+  "description_en": "Designed by British engineer Heenan for Nawab Sadiq Muhammad Khan IV, the two-storey palace displays historic state carriages, swords, pianos, and royal portraits.",
+  "description_ur": "نواب صادق محمد خان چہارم کے تعمیر کردہ اس دو منزلہ محل میں شاہی بگھیاں، تلواریں، فرنیچر اور نوابوں کی تصاویر محفوظ ہیں۔",
+  "facts_en": [
+    "Built between 1872 and 1875 in Bahawalpur Cantonment.",
+    "Features Corinthian columns, a grand ballroom/durbar hall, and five domes.",
+    "Illuminated in the evenings; also features a small mosque and underground water tank."
+  ],
+  "facts_ur": [
+    "1872 سے 1875 کے درمیان بہاولپور میں تعمیر ہوا۔",
+    "کورنتھیئن طرز کے ستون، دربار ہال اور پانچ گنبد اس کی شناخت ہیں۔",
+    "شام کے وقت خوبصورت روشنیوں سے سجایا جاتا ہے۔"
+  ],
+  "audio_script_en": "Welcome to Noor Mahal in Bahawalpur, Punjab. Built during 1872–1875 under Nawab Sadiq Muhammad Khan IV (designed by Mr. Heenan), it represents Italianate-Corinthian chateau blended with Islamic domes. Completed in 1875 in Bahawalpur, Noor Mahal merges European neoclassical columns with Islamic domes and lush evening illuminations. Elegant 1875 white-and-cream palace in Bahawalpur open to visitors with historic royal artifacts.",
+  "audio_script_ur": "بہاولپور، Punjab میں واقع نور محل میں خوش آمدید۔ یہ 1872–1875 کے دوران نواب صادق محمد خان چہارم کے عہد میں تعمیر ہوا اور اطالوی و اسلامی گنبدوں کے امتزاج والا محل کا شاہکار ہے۔ 1875 میں مکمل ہونے والا نور محل بہاولپور یورپی ستونوں اور اسلامی گنبدوں کا حسین امتزاج پیش کرتا ہے۔ بہاولپور کا خوبصورت 1875 کا محل جو اب نوابانِ بہاولپور کے نوادرات کے ساتھ سیاحوں کے لیے کھلا ہے۔",
+  "timings_en": "Open daily daytime until evening; verify evening light-show timings locally.",
+  "timings_ur": "روزانہ دن سے شام تک کھلا؛ شام کی روشنیوں کے اوقات مقامی طور پر معلوم کریں۔",
+  "ticket_en": "Ticketed monument (verify rates at gate).",
+  "ticket_ur": "داخلہ ٹکٹ لاگو ہے؛ گیٹ پر نرخ معلوم کریں۔",
+  "how_to_reach_en": "On Circular/Club Road in Bahawalpur Cantonment.",
+  "how_to_reach_ur": "بہاولپور کینٹ میں سرکلر روڈ / کلب روڈ کے قریب واقع۔",
+  "visiting_notes_en": "Timings: Open daily daytime until evening; verify evening light-show timings locally. | Ticket: Ticketed monument (verify rates at gate). | How to reach: On Circular/Club Road in Bahawalpur Cantonment.",
+  "visiting_notes_ur": "اوقات: روزانہ دن سے شام تک کھلا؛ شام کی روشنیوں کے اوقات مقامی طور پر معلوم کریں۔ | ٹکٹ: داخلہ ٹکٹ لاگو ہے؛ گیٹ پر نرخ معلوم کریں۔ | رسائی: بہاولپور کینٹ میں سرکلر روڈ / کلب روڈ کے قریب واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "palace",
+      "caption_en": "Architectural plate of Noor Mahal",
+      "caption_ur": "نور محل کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

@@ -1,0 +1,78 @@
+{
+  "id": "bab-e-khyber",
+  "slug": "bab-e-khyber",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Bab-e-Khyber",
+  "name_ur": "بابِ خیبر",
+  "aliases": [
+    "khyber gate",
+    "khyber pass gate"
+  ],
+  "city_en": "Jamrud (Khyber)",
+  "city_ur": "جمرود (خیبر)",
+  "province": "Khyber Pakhtunkhwa",
+  "latitude": 34.0025,
+  "longitude": 71.3789,
+  "categories": [
+    "monument",
+    "pass"
+  ],
+  "era_en": "20th Century Monument at Historic Pass",
+  "era_ur": "تاریخی درہ خیبر کی یادگار",
+  "built_period": "1963",
+  "builder_en": "Government of Pakistan (inaugurated by President Ayub Khan)",
+  "builder_ur": "حکومتِ پاکستان (1963 میں افتتاح)",
+  "architecture_style_en": "Fortified battlemented stone arch gateway",
+  "architecture_style_ur": "قلعہ نما محرابی دروازہ",
+  "material_en": "Dressed local stone and concrete masonry",
+  "material_ur": "مقامی پتھر اور پختہ چنائی",
+  "famous_for_en": "Symbolic stone gateway marking the eastern entrance to the legendary Khyber Pass.",
+  "famous_for_ur": "تاریخی درہ خیبر کے مشرقی دہانے پر واقع مشہور علامتی دروازہ۔",
+  "summary_en": "Standing beside Jamrud Fort west of Peshawar, Bab-e-Khyber marks the historic gateway into the fabled Khyber Pass.",
+  "summary_ur": "پشاور کے مغرب میں قلعہ جمرود کے ساتھ واقع بابِ خیبر تاریخی درہ خیبر کا مشہور داخلی دروازہ ہے۔",
+  "description_en": "Erected in 1963 where trade caravans, empires, and travellers crossed for millennia between South and Central Asia, the battlemented arch frames views toward the rugged Khyber mountains.",
+  "description_ur": "1963 میں تعمیر ہونے والا یہ دروازہ اُس قدیم گزرگاہ کی نشاندہی کرتا ہے جہاں سے صدیوں تک قافلے اور لشکر گزرتے رہے۔",
+  "facts_en": [
+    "Inaugurated in June 1963 right beside the 1836 Jamrud Fort.",
+    "Marks the gateway to the 53-km Khyber Pass linking Peshawar to Torkham.",
+    "One of the most recognizable landmarks of Khyber Pakhtunkhwa."
+  ],
+  "facts_ur": [
+    "جون 1963 میں قلعہ جمرود کے بالکل ساتھ افتتاح ہوا۔",
+    "پشاور کو طورخم سے ملانے والے درہ خیبر کا آغاز یہیں سے ہوتا ہے۔",
+    "خیبر پختونخوا کی سب سے معروف شناختی یادگاروں میں شامل ہے۔"
+  ],
+  "audio_script_en": "Welcome to Bab-e-Khyber in Jamrud (Khyber), Khyber Pakhtunkhwa. Built during 1963 under Government of Pakistan (inaugurated by President Ayub Khan), it represents Fortified battlemented stone arch gateway. Standing beside Jamrud Fort west of Peshawar, Bab-e-Khyber marks the historic gateway into the fabled Khyber Pass. Symbolic stone gateway marking the eastern entrance to the legendary Khyber Pass.",
+  "audio_script_ur": "جمرود (خیبر)، Khyber Pakhtunkhwa میں واقع بابِ خیبر میں خوش آمدید۔ یہ 1963 کے دوران حکومتِ پاکستان (1963 میں افتتاح) کے عہد میں تعمیر ہوا اور قلعہ نما محرابی دروازہ کا شاہکار ہے۔ پشاور کے مغرب میں قلعہ جمرود کے ساتھ واقع بابِ خیبر تاریخی درہ خیبر کا مشہور داخلی دروازہ ہے۔ تاریخی درہ خیبر کے مشرقی دہانے پر واقع مشہور علامتی دروازہ۔",
+  "timings_en": "Exterior monument visible anytime; check current travel/permit advisories before entering the pass.",
+  "timings_ur": "دروازہ ہر وقت دیکھا جا سکتا ہے؛ درے میں آگے سفر سے قبل مقامی سفری ہدایات چیک کریں۔",
+  "ticket_en": "No ticket required at the gate.",
+  "ticket_ur": "دروازے پر کوئی ٹکٹ نہیں۔",
+  "how_to_reach_en": "On Khyber Road at Jamrud, ~18 km west of Peshawar.",
+  "how_to_reach_ur": "پشاور سے تقریباً 18 کلومیٹر مغرب میں جمرود کے مقام پر خیبر روڈ پر واقع۔",
+  "visiting_notes_en": "Timings: Exterior monument visible anytime; check current travel/permit advisories before entering the pass. | Ticket: No ticket required at the gate. | How to reach: On Khyber Road at Jamrud, ~18 km west of Peshawar.",
+  "visiting_notes_ur": "اوقات: دروازہ ہر وقت دیکھا جا سکتا ہے؛ درے میں آگے سفر سے قبل مقامی سفری ہدایات چیک کریں۔ | ٹکٹ: دروازے پر کوئی ٹکٹ نہیں۔ | رسائی: پشاور سے تقریباً 18 کلومیٹر مغرب میں جمرود کے مقام پر خیبر روڈ پر واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Bab-e-Khyber",
+      "caption_ur": "بابِ خیبر کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

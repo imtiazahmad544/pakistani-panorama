@@ -1,0 +1,79 @@
+{
+  "id": "shrine-of-mian-mir",
+  "slug": "shrine-of-mian-mir",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Shrine of Hazrat Mian Mir",
+  "name_ur": "مزار حضرت میاں میر",
+  "aliases": [
+    "mian mir lahore",
+    "dara shikoh pir"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.5469,
+  "longitude": 74.3742,
+  "categories": [
+    "tomb",
+    "sufi",
+    "mughal"
+  ],
+  "era_en": "Mughal Era (Shah Jahan period)",
+  "era_ur": "مغل دور",
+  "built_period": "1635–1640",
+  "builder_en": "Prince Dara Shikoh and Emperor Shah Jahan",
+  "builder_ur": "شہزادہ دارا شکوہ اور شہنشاہ شاہ جہاں",
+  "architecture_style_en": "Square Mughal white-marble-and-sandstone Sufi mausoleum",
+  "architecture_style_ur": "مغل طرز کا سفید سنگِ مرمر اور سرخ پتھر کا مزار",
+  "material_en": "White marble dome, carved sandstone, and arched brick courtyard",
+  "material_ur": "سفید سنگِ مرمر کا گنبد اور سرخ پتھر",
+  "famous_for_en": "Resting place of Qadiri Sufi master Hazrat Mian Mir, revered by Mughal princes and Sikh Gurus alike.",
+  "famous_for_ur": "سلسلہ قادریہ کے عظیم بزرگ حضرت میاں میر کا مزار جن سے مغل شہزادے اور سکھ گرو عقیدت رکھتے تھے۔",
+  "summary_en": "Built by Dara Shikoh and Shah Jahan in Lahore Cantonment, the Shrine of Hazrat Mian Mir is a serene monument to spiritual harmony.",
+  "summary_ur": "لاہور کینٹ میں دارا شکوہ اور شاہ جہاں کا تعمیر کردہ مزار حضرت میاں میر روحانی رواداری کی عظیم علامت ہے۔",
+  "description_en": "Sain Mian Mir (1550–1635) was invited by Guru Arjan Dev to lay the foundation stone of Harmandir Sahib (Golden Temple) and deeply mentored Prince Dara Shikoh.",
+  "description_ur": "حضرت میاں میر (1550–1635) شہزادہ دارا شکوہ کے مرشد تھے اور امرتسر کے ہرمندر صاحب کا سنگِ بنیاد رکھنے کے لیے بھی مدعو کیے گئے۔",
+  "facts_en": [
+    "Prince Dara Shikoh commissioned the mausoleum, later completed by Shah Jahan.",
+    "Situated near the tomb of Dara Shikoh's sister Nadira Begum.",
+    "Features a distinctive square marble pavilion inside a quiet courtyard."
+  ],
+  "facts_ur": [
+    "تعمیر کا آغاز دارا شکوہ نے کیا اور شاہ جہاں نے تکمیل کروائی۔",
+    "قریب ہی نادرہ بیگم کا مقبرہ بھی واقع ہے۔",
+    "پرسکون صحن میں سنگِ مرمر کا خوبصورت گنبد نما مزار واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Shrine of Hazrat Mian Mir in Lahore, Punjab. Built during 1635–1640 under Prince Dara Shikoh and Emperor Shah Jahan, it represents Square Mughal white-marble-and-sandstone Sufi mausoleum. Built by Dara Shikoh and Shah Jahan in Lahore Cantonment, the Shrine of Hazrat Mian Mir is a serene monument to spiritual harmony. Resting place of Qadiri Sufi master Hazrat Mian Mir, revered by Mughal princes and Sikh Gurus alike.",
+  "audio_script_ur": "لاہور، Punjab میں واقع مزار حضرت میاں میر میں خوش آمدید۔ یہ 1635–1640 کے دوران شہزادہ دارا شکوہ اور شہنشاہ شاہ جہاں کے عہد میں تعمیر ہوا اور مغل طرز کا سفید سنگِ مرمر اور سرخ پتھر کا مزار کا شاہکار ہے۔ لاہور کینٹ میں دارا شکوہ اور شاہ جہاں کا تعمیر کردہ مزار حضرت میاں میر روحانی رواداری کی عظیم علامت ہے۔ سلسلہ قادریہ کے عظیم بزرگ حضرت میاں میر کا مزار جن سے مغل شہزادے اور سکھ گرو عقیدت رکھتے تھے۔",
+  "timings_en": "Open daily.",
+  "timings_ur": "روزانہ کھلا رہتا ہے۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "Near Dharampura / Ghazi Road in Mian Mir locality, Lahore Cantonment.",
+  "how_to_reach_ur": "لاہور کینٹ میں دھرم پورہ کے قریب میاں میر کالونی میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily. | Ticket: Free entry. | How to reach: Near Dharampura / Ghazi Road in Mian Mir locality, Lahore Cantonment.",
+  "visiting_notes_ur": "اوقات: روزانہ کھلا رہتا ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: لاہور کینٹ میں دھرم پورہ کے قریب میاں میر کالونی میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Shrine of Hazrat Mian Mir",
+      "caption_ur": "مزار حضرت میاں میر کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

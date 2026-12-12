@@ -1,0 +1,79 @@
+{
+  "id": "quaid-e-azam-residency",
+  "slug": "quaid-e-azam-residency",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Quaid-e-Azam Residency (Ziarat Residency)",
+  "name_ur": "قائداعظم ریزیڈنسی زیارت",
+  "aliases": [
+    "ziarat residency",
+    "jinnah residency ziarat"
+  ],
+  "city_en": "Ziarat",
+  "city_ur": "زیارت",
+  "province": "Balochistan",
+  "latitude": 30.3808,
+  "longitude": 67.7278,
+  "categories": [
+    "monument",
+    "colonial",
+    "modern-heritage"
+  ],
+  "era_en": "19th Century & Independence Heritage",
+  "era_ur": "انیسویں صدی اور تحریکِ پاکستان کا ورثہ",
+  "built_period": "1892 (restored 2013–2014)",
+  "builder_en": "British colonial engineers (later restored by Pakistan)",
+  "builder_ur": "1892 میں تعمیر؛ 2014 میں اصل طرز پر بحال",
+  "architecture_style_en": "Alpine timber-framed hillside summer bungalow",
+  "architecture_style_ur": "پہاڑی لکڑی اور پتھر کا بنگلہ",
+  "material_en": "Stone masonry, deodar/juniper timber verandas, and gabled roof",
+  "material_ur": "پتھر، دیودار/صنوبر کی لکڑی کے برآمدے اور ڈھلوان چھت",
+  "famous_for_en": "Where Quaid-e-Azam Muhammad Ali Jinnah spent the last two months of his life in 1948.",
+  "famous_for_ur": "وہ تاریخی مقام جہاں قائداعظم محمد علی جناح نے 1948 میں اپنی زندگی کے آخری دو ماہ گزارے۔",
+  "summary_en": "Surrounded by ancient juniper forests in Ziarat, this 1892 wooden residence is revered as the final summer retreat of Quaid-e-Azam.",
+  "summary_ur": "زیارت کے قدیم صنوبر کے جنگلات میں واقع 1892 کی یہ عمارت قائداعظم کے آخری ایام کی یادگار ہے۔",
+  "description_en": "Originally built in 1892 as a sanatorium/summer residency, it became deeply tied to Pakistan's history during Jinnah's stay in mid-1948. Faithfully reconstructed after 2013 damage, it displays period furniture and photographs.",
+  "description_ur": "1892 میں تعمیر ہونے والی اس عمارت میں قائداعظم نے 1948 میں قیام کیا؛ 2013 کے نقصان کے بعد اسے مکمل اصل طرز پر بحال کیا گیا۔",
+  "facts_en": [
+    "Built in 1892 amidst Ziarat's high-altitude juniper valley.",
+    "Quaid-e-Azam stayed here from July to September 1948.",
+    "Reconstructed and reopened in August 2014 preserving original architecture."
+  ],
+  "facts_ur": [
+    "1892 میں زیارت کی سرسبز صنوبر وادی میں تعمیر ہوئی۔",
+    "قائداعظم نے جولائی تا ستمبر 1948 یہاں قیام فرمایا۔",
+    "اگست 2014 میں اصل نقشے کے مطابق دوبارہ بحال کر کے کھولی گئی۔"
+  ],
+  "audio_script_en": "Welcome to Quaid-e-Azam Residency (Ziarat Residency) in Ziarat, Balochistan. Built during 1892 (restored 2013–2014) under British colonial engineers (later restored by Pakistan), it represents Alpine timber-framed hillside summer bungalow. Surrounded by ancient juniper forests in Ziarat, this 1892 wooden residence is revered as the final summer retreat of Quaid-e-Azam. Where Quaid-e-Azam Muhammad Ali Jinnah spent the last two months of his life in 1948.",
+  "audio_script_ur": "زیارت، Balochistan میں واقع قائداعظم ریزیڈنسی زیارت میں خوش آمدید۔ یہ 1892 (restored 2013–2014) کے دوران 1892 میں تعمیر؛ 2014 میں اصل طرز پر بحال کے عہد میں تعمیر ہوا اور پہاڑی لکڑی اور پتھر کا بنگلہ کا شاہکار ہے۔ زیارت کے قدیم صنوبر کے جنگلات میں واقع 1892 کی یہ عمارت قائداعظم کے آخری ایام کی یادگار ہے۔ وہ تاریخی مقام جہاں قائداعظم محمد علی جناح نے 1948 میں اپنی زندگی کے آخری دو ماہ گزارے۔",
+  "timings_en": "Open daily during daytime; verify winter snow accessibility locally.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلی؛ سردیوں میں برفباری کے باعث راستے معلوم کریں۔",
+  "ticket_en": "Nominal entry fee or free depending on provincial notification; verify at gate.",
+  "ticket_ur": "معمولی فیس یا مفت؛ گیٹ پر تصدیق کریں۔",
+  "how_to_reach_en": "In Ziarat town, ~125 km east of Quetta via Kuchlak–Ziarat road.",
+  "how_to_reach_ur": "کوئٹہ سے کچلاک کے راستے تقریباً 125 کلومیٹر مشرق میں زیارت شہر میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daytime; verify winter snow accessibility locally. | Ticket: Nominal entry fee or free depending on provincial notification; verify at gate. | How to reach: In Ziarat town, ~125 km east of Quetta via Kuchlak–Ziarat road.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلی؛ سردیوں میں برفباری کے باعث راستے معلوم کریں۔ | ٹکٹ: معمولی فیس یا مفت؛ گیٹ پر تصدیق کریں۔ | رسائی: کوئٹہ سے کچلاک کے راستے تقریباً 125 کلومیٹر مشرق میں زیارت شہر میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "palace",
+      "caption_en": "Architectural plate of Quaid-e-Azam Residency (Ziarat Residency)",
+      "caption_ur": "قائداعظم ریزیڈنسی زیارت کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

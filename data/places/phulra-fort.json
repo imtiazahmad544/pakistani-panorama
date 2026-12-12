@@ -1,0 +1,78 @@
+{
+  "id": "phulra-fort",
+  "slug": "phulra-fort",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Phulra Fort",
+  "name_ur": "قلعہ پھلڑہ",
+  "aliases": [
+    "qila phulra",
+    "cholistan forts"
+  ],
+  "city_en": "Fort Abbas (Bahawalnagar)",
+  "city_ur": "فورٹ عباس (بہاولنگر)",
+  "province": "Punjab",
+  "latitude": 29.1886,
+  "longitude": 72.7717,
+  "categories": [
+    "fort",
+    "desert"
+  ],
+  "era_en": "18th Century Cholistan / Abbasi Era",
+  "era_ur": "اٹھارہویں صدی کا چولستانی دور",
+  "built_period": "1753 (built/rebuilt by Karam Khan)",
+  "builder_en": "Karam Khan / Nawabs of Bahawalpur",
+  "builder_ur": "کرم خان اور نوابانِ بہاولپور",
+  "architecture_style_en": "Square baked-brick Cholistan desert fort",
+  "architecture_style_ur": "چولستان کا چوکور پختہ اینٹوں والا صحرائی قلعہ",
+  "material_en": "Kiln-baked bricks and mud mortar with round corner bastions",
+  "material_ur": "پکی اینٹیں اور گول حفاظتی برج",
+  "famous_for_en": "One of the historic chain of Cholistan desert forts built along the ancient Hakra river bed.",
+  "famous_for_ur": "قدیم دریائے ہاکڑہ کے کنارے چولستان کے تاریخی قلعوں کے سلسلے کا اہم قلعہ۔",
+  "summary_en": "Located near Fort Abbas in the Cholistan borderlands, Phulra Fort belongs to the chain of desert forts guarding old caravan trails.",
+  "summary_ur": "فورٹ عباس کے قریب واقع قلعہ پھلڑہ چولستان کے قدیم تجارتی راستوں کی حفاظت کرنے والے قلعوں میں شامل ہے۔",
+  "description_en": "Originally established earlier and rebuilt in 1753, the fort retains massive arched brick walls, corner towers, and remnants of residential quarters inside the arid desert landscape.",
+  "description_ur": "1753 میں ازسرِ نو تعمیر ہونے والے اس قلعے کی پکی اینٹوں کی دیواریں، برج اور محرابی دروازے آج بھی صحرا میں کھڑے ہیں۔",
+  "facts_en": [
+    "Stands near the dry bed of the ancient Hakra (Ghaggar) river.",
+    "Part of the Cholistan chain including Derawar, Mojgarh, Marot, and Mirgarh forts.",
+    "Rebuilt in burnt brick during the mid-18th century."
+  ],
+  "facts_ur": [
+    "قدیم دریائے ہاکڑہ کی خشک گزرگاہ کے قریب واقع ہے۔",
+    "دراوڑ، موج گڑھ اور مروٹ سمیت چولستان کے قلعوں کے سلسلے کا حصہ ہے۔",
+    "اٹھارہویں صدی کے وسط میں پکی اینٹوں سے تعمیر ہوا۔"
+  ],
+  "audio_script_en": "Welcome to Phulra Fort in Fort Abbas (Bahawalnagar), Punjab. Built during 1753 (built/rebuilt by Karam Khan) under Karam Khan / Nawabs of Bahawalpur, it represents Square baked-brick Cholistan desert fort. Located near Fort Abbas in the Cholistan borderlands, Phulra Fort belongs to the chain of desert forts guarding old caravan trails. One of the historic chain of Cholistan desert forts built along the ancient Hakra river bed.",
+  "audio_script_ur": "فورٹ عباس (بہاولنگر)، Punjab میں واقع قلعہ پھلڑہ میں خوش آمدید۔ یہ 1753 (built/rebuilt by Karam Khan) کے دوران کرم خان اور نوابانِ بہاولپور کے عہد میں تعمیر ہوا اور چولستان کا چوکور پختہ اینٹوں والا صحرائی قلعہ کا شاہکار ہے۔ فورٹ عباس کے قریب واقع قلعہ پھلڑہ چولستان کے قدیم تجارتی راستوں کی حفاظت کرنے والے قلعوں میں شامل ہے۔ قدیم دریائے ہاکڑہ کے کنارے چولستان کے تاریخی قلعوں کے سلسلے کا اہم قلعہ۔",
+  "timings_en": "Open ruin; visit during daytime in cooler months (Nov–Mar).",
+  "timings_ur": "کھلا تاریخی مقام؛ سردیوں کے دنوں میں سیر بہتر ہے۔",
+  "ticket_en": "Free access; verify local road/border advisories before travelling.",
+  "ticket_ur": "داخلہ مفت؛ سفر سے قبل مقامی راستوں کی معلومات حاصل کریں۔",
+  "how_to_reach_en": "Near Fort Abbas in Bahawalnagar district, eastern Cholistan.",
+  "how_to_reach_ur": "ضلع بہاولنگر میں فورٹ عباس کے قریب واقع۔",
+  "visiting_notes_en": "Timings: Open ruin; visit during daytime in cooler months (Nov–Mar). | Ticket: Free access; verify local road/border advisories before travelling. | How to reach: Near Fort Abbas in Bahawalnagar district, eastern Cholistan.",
+  "visiting_notes_ur": "اوقات: کھلا تاریخی مقام؛ سردیوں کے دنوں میں سیر بہتر ہے۔ | ٹکٹ: داخلہ مفت؛ سفر سے قبل مقامی راستوں کی معلومات حاصل کریں۔ | رسائی: ضلع بہاولنگر میں فورٹ عباس کے قریب واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Phulra Fort",
+      "caption_ur": "قلعہ پھلڑہ کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

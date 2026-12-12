@@ -1,0 +1,79 @@
+{
+  "id": "baltit-fort",
+  "slug": "baltit-fort",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Baltit Fort",
+  "name_ur": "بلتت قلعہ",
+  "aliases": [
+    "baltit fort hunza",
+    "karimabad fort"
+  ],
+  "city_en": "Karimabad (Hunza)",
+  "city_ur": "کریم آباد (ہنزہ)",
+  "province": "Gilgit-Baltistan",
+  "latitude": 36.3256,
+  "longitude": 74.6697,
+  "categories": [
+    "fort",
+    "palace",
+    "mountain-heritage"
+  ],
+  "era_en": "c. 13th–19th Century Mir Era",
+  "era_ur": "تیرہویں تا انیسویں صدی ہنزہ دور",
+  "built_period": "Over 700 years old (expanded in 16th & 19th centuries)",
+  "builder_en": "Mirs of Hunza (with Balti master craftsmen)",
+  "builder_ur": "میر آف ہنزہ اور بلتی معمار",
+  "architecture_style_en": "Tibetan/Balti-influenced Himalayan timber-cribbage fort-palace",
+  "architecture_style_ur": "تبتی و بلتی طرز کا پہاڑی لکڑی و پتھر کا قلعہ",
+  "material_en": "Dry-laid stone, mud plaster, and interlocking cedar/poplar timber beams",
+  "material_ur": "پتھر، مٹی کا پلستر اور دیودار لکڑی کے جڑے ہوئے شہتیر",
+  "famous_for_en": "Dramatic whitewashed fortress overlooking Karimabad and Ultar peaks; UNESCO-awarded restoration.",
+  "famous_for_ur": "وادیِ ہنزہ اور الٹر چوٹیوں کے سامنے ایستادہ سفید قلعہ جو عالمی بحالی ایوارڈ یافتہ عجائب گھر ہے۔",
+  "summary_en": "Crowning Karimabad in the Hunza Valley, Baltit Fort is a 700-year-old Himalayan fortress turned heritage museum.",
+  "summary_ur": "وادیِ ہنزہ کے مرکز کریم آباد میں واقع بلتت قلعہ 700 سال قدیم ہمالیائی قلعہ اور اب شاندار عجائب گھر ہے۔",
+  "description_en": "Originally serving as the seat of the Mirs of Hunza, Baltit Fort showcases earthquake-resilient timber-cribbage walls, carved royal balconies, and sweeping views across the Hunza River valley.",
+  "description_ur": "ہنزہ کے حکمران میروں کی قدیم رہائش گاہ یہ قلعہ زلزلہ مزاحم لکڑی و پتھر کی چنائی اور لکڑی کے منقش جھروکوں کا شاہکار ہے۔",
+  "facts_en": [
+    "Restored by the Aga Khan Historic Cities Programme and reopened as a museum in 1996.",
+    "On Pakistan's UNESCO World Heritage Tentative List.",
+    "Its three storeys display royal garments, weapons, musical instruments, and domestic rooms."
+  ],
+  "facts_ur": [
+    "آغا خان کلچرل سروس نے بحال کر کے 1996 میں میوزیم کے طور پر کھولا۔",
+    "پاکستان کی یونیسکو عارضی فہرست میں شامل ہے۔",
+    "تین منزلوں میں شاہی ملبوسات، ہتھیار اور قدیم ساز محفوظ ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Baltit Fort in Karimabad (Hunza), Gilgit-Baltistan. Built during Over 700 years old (expanded in 16th & 19th centuries) under Mirs of Hunza (with Balti master craftsmen), it represents Tibetan/Balti-influenced Himalayan timber-cribbage fort-palace. Crowning Karimabad in the Hunza Valley, Baltit Fort is a 700-year-old Himalayan fortress turned heritage museum. Dramatic whitewashed fortress overlooking Karimabad and Ultar peaks; UNESCO-awarded restoration.",
+  "audio_script_ur": "کریم آباد (ہنزہ)، Gilgit-Baltistan میں واقع بلتت قلعہ میں خوش آمدید۔ یہ Over 700 years old (expanded in 16th & 19th centuries) کے دوران میر آف ہنزہ اور بلتی معمار کے عہد میں تعمیر ہوا اور تبتی و بلتی طرز کا پہاڑی لکڑی و پتھر کا قلعہ کا شاہکار ہے۔ وادیِ ہنزہ کے مرکز کریم آباد میں واقع بلتت قلعہ 700 سال قدیم ہمالیائی قلعہ اور اب شاندار عجائب گھر ہے۔ وادیِ ہنزہ اور الٹر چوٹیوں کے سامنے ایستادہ سفید قلعہ جو عالمی بحالی ایوارڈ یافتہ عجائب گھر ہے۔",
+  "timings_en": "Open daily during tourist season (spring–autumn); winter hours may be shorter.",
+  "timings_ur": "سیاحتی موسم (بہار تا خزاں) میں روزانہ کھلا؛ سردیوں میں اوقات محدود ہو سکتے ہیں۔",
+  "ticket_en": "Ticketed museum including guided tour (local/foreign rates differ; verify at gate).",
+  "ticket_ur": "گائیڈڈ ٹور سمیت داخلہ ٹکٹ لاگو ہے؛ گیٹ پر نرخ معلوم کریں۔",
+  "how_to_reach_en": "Above Karimabad bazaar in Hunza, ~100 km north of Gilgit via the Karakoram Highway (N-35).",
+  "how_to_reach_ur": "گلگت سے شاہراہِ قراقرم کے ذریعے تقریباً 100 کلومیٹر شمال میں کریم آباد، ہنزہ میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily during tourist season (spring–autumn); winter hours may be shorter. | Ticket: Ticketed museum including guided tour (local/foreign rates differ; verify at gate). | How to reach: Above Karimabad bazaar in Hunza, ~100 km north of Gilgit via the Karakoram Highway (N-35).",
+  "visiting_notes_ur": "اوقات: سیاحتی موسم (بہار تا خزاں) میں روزانہ کھلا؛ سردیوں میں اوقات محدود ہو سکتے ہیں۔ | ٹکٹ: گائیڈڈ ٹور سمیت داخلہ ٹکٹ لاگو ہے؛ گیٹ پر نرخ معلوم کریں۔ | رسائی: گلگت سے شاہراہِ قراقرم کے ذریعے تقریباً 100 کلومیٹر شمال میں کریم آباد، ہنزہ میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Baltit Fort",
+      "caption_ur": "بلتت قلعہ کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

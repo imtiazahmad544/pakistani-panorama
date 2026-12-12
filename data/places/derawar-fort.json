@@ -1,0 +1,79 @@
+{
+  "id": "derawar-fort",
+  "slug": "derawar-fort",
+  "pack_id": "punjab-heritage",
+  "bundled": false,
+  "unesco": false,
+  "name_en": "Derawar Fort",
+  "name_ur": "قلعہ دراوڑ",
+  "aliases": [
+    "qila derawar",
+    "cholistan fort"
+  ],
+  "city_en": "Bahawalpur (Cholistan)",
+  "city_ur": "بہاولپور (چولستان)",
+  "province": "Punjab",
+  "latitude": 28.7681,
+  "longitude": 71.3342,
+  "categories": [
+    "fort",
+    "abbasi",
+    "desert"
+  ],
+  "era_en": "9th Century Bhatti / 18th Century Abbasi Era",
+  "era_ur": "نوہیں صدی بھٹی اور اٹھارہویں صدی عباسی دور",
+  "built_period": "Originally 9th century; rebuilt 1733 by Nawab Sadiq Muhammad Khan I",
+  "builder_en": "Rai Jajja Bhatti (origins); rebuilt by Nawab Sadiq Muhammad Khan I Abbasi",
+  "builder_ur": "رائے ججا بھٹی (بنیاد)؛ نواب صادق محمد خان اول عباسی (تعمیرِ نو)",
+  "architecture_style_en": "Colossal 40-bastion mud-and-baked-brick desert citadel",
+  "architecture_style_ur": "چالیس دیو ہیکل برجوں والا چولستانی صحرائی قلعہ",
+  "material_en": "Kiln-baked brick exterior over mud-brick core",
+  "material_ur": "کچی اینٹوں کے اندرونی ڈھانچے پر پختہ اینٹوں کی فصیل",
+  "famous_for_en": "Forty massive 30-metre semicircular bastions rising dramatically out of the Cholistan Desert.",
+  "famous_for_ur": "صحرائے چولستان میں ابھرتے ہوئے 40 عظیم الشان گول برجوں اور 30 میٹر بلند دیواروں کے لیے مشہور۔",
+  "summary_en": "Rising out of the Cholistan Desert sands, Derawar Fort's forty towering bastions form Pakistan's most dramatic desert fortress.",
+  "summary_ur": "صحرائے چولستان کے وسط میں کھڑا قلعہ دراوڑ اپنے چالیس فلک بوس برجوں کے باعث پاکستان کا شاندار ترین صحرائی قلعہ ہے۔",
+  "description_en": "With a 1.5-kilometre perimeter and 30-metre-tall rippled bastions visible for miles across the desert, Derawar served as the stronghold of the Abbasi Nawabs of Bahawalpur.",
+  "description_ur": "ڈیڑھ کلومیٹر محیط اور تیس میٹر بلند فصیلوں والا یہ قلعہ میلوں دور سے نظر آتا ہے اور نوابانِ بہاولپور کا مرکزی حصار تھا۔",
+  "facts_en": [
+    "Features 40 massive round bastions—ten along each side of its square perimeter.",
+    "On Pakistan's UNESCO World Heritage Tentative List.",
+    "Stands opposite the white marble Abbasi Mosque and royal tombs."
+  ],
+  "facts_ur": [
+    "چوکور نقشے کے ہر رخ پر دس، کل چالیس دیو ہیکل برج موجود ہیں۔",
+    "پاکستان کی یونیسکو عارضی فہرست میں شامل ہے۔",
+    "بالکل سامنے سفید سنگِ مرمر کی عباسی مسجد واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Derawar Fort in Bahawalpur (Cholistan), Punjab. Built during Originally 9th century; rebuilt 1733 by Nawab Sadiq Muhammad Khan I under Rai Jajja Bhatti (origins); rebuilt by Nawab Sadiq Muhammad Khan I Abbasi, it represents Colossal 40-bastion mud-and-baked-brick desert citadel. Rising out of the Cholistan Desert sands, Derawar Fort's forty towering bastions form Pakistan's most dramatic desert fortress. Forty massive 30-metre semicircular bastions rising dramatically out of the Cholistan Desert.",
+  "audio_script_ur": "بہاولپور (چولستان)، Punjab میں واقع قلعہ دراوڑ میں خوش آمدید۔ یہ Originally 9th century; rebuilt 1733 by Nawab Sadiq Muhammad Khan I کے دوران رائے ججا بھٹی (بنیاد)؛ نواب صادق محمد خان اول عباسی (تعمیرِ نو) کے عہد میں تعمیر ہوا اور چالیس دیو ہیکل برجوں والا چولستانی صحرائی قلعہ کا شاہکار ہے۔ صحرائے چولستان کے وسط میں کھڑا قلعہ دراوڑ اپنے چالیس فلک بوس برجوں کے باعث پاکستان کا شاندار ترین صحرائی قلعہ ہے۔ صحرائے چولستان میں ابھرتے ہوئے 40 عظیم الشان گول برجوں اور 30 میٹر بلند دیواروں کے لیے مشہور۔",
+  "timings_en": "Open daytime; winter (Nov–Mar) strongly recommended due to desert heat.",
+  "timings_ur": "دن کے اوقات میں کھلا؛ صحرا کی گرمی کے باعث نومبر تا مارچ بہترین وقت ہے۔",
+  "ticket_en": "Nominal entry/guide rules; check locally (interior custody varies).",
+  "ticket_ur": "معمولی فیس یا مقامی رہنمائی کے قواعد؛ موقع پر معلوم کریں۔",
+  "how_to_reach_en": "About 100 km south of Bahawalpur via Yazman or Ahmedpur East.",
+  "how_to_reach_ur": "بہاولپور سے یزمان یا احمد پور شرقیہ کے راستے تقریباً 100 کلومیٹر جنوب میں واقع۔",
+  "visiting_notes_en": "Timings: Open daytime; winter (Nov–Mar) strongly recommended due to desert heat. | Ticket: Nominal entry/guide rules; check locally (interior custody varies). | How to reach: About 100 km south of Bahawalpur via Yazman or Ahmedpur East.",
+  "visiting_notes_ur": "اوقات: دن کے اوقات میں کھلا؛ صحرا کی گرمی کے باعث نومبر تا مارچ بہترین وقت ہے۔ | ٹکٹ: معمولی فیس یا مقامی رہنمائی کے قواعد؛ موقع پر معلوم کریں۔ | رسائی: بہاولپور سے یزمان یا احمد پور شرقیہ کے راستے تقریباً 100 کلومیٹر جنوب میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Derawar Fort",
+      "caption_ur": "قلعہ دراوڑ کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

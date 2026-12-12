@@ -1,0 +1,78 @@
+{
+  "id": "chitral-fort",
+  "slug": "chitral-fort",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Chitral Fort (Shahi Qila Chitral)",
+  "name_ur": "شاہی قلعہ چترال",
+  "aliases": [
+    "shahi qila chitral",
+    "mehtar fort"
+  ],
+  "city_en": "Chitral",
+  "city_ur": "چترال",
+  "province": "Khyber Pakhtunkhwa",
+  "latitude": 35.8542,
+  "longitude": 71.7878,
+  "categories": [
+    "fort",
+    "palace"
+  ],
+  "era_en": "18th–19th Century Mehtar Era",
+  "era_ur": "مہترِ چترال دور",
+  "built_period": "1774 (restored/expanded 1911)",
+  "builder_en": "Mehtar Mohtaram Shah Katur II",
+  "builder_ur": "مہترِ چترال محترم شاہ کٹور دوم",
+  "architecture_style_en": "Hindu Kush timber-and-stone fortified royal palace",
+  "architecture_style_ur": "ہندوکش کا لکڑی اور پتھر سے بنا شاہی قلعہ",
+  "material_en": "River stone, mud mortar, and deodar timber cribwork",
+  "material_ur": "دریائی پتھر، گارا اور دیودار لکڑی کی کڑیاں",
+  "famous_for_en": "Riverside seat of the Mehtars of Chitral beside Shahi Masjid Chitral, site of the historic 1895 Siege of Chitral.",
+  "famous_for_ur": "دریائے چترال کے کنارے مہتروں کا تاریخی قلعہ اور 1895 کے محاصرے کا مرکز۔",
+  "summary_en": "Standing on the banks of the Chitral River, Shahi Qila was the royal residence and fortress of the Mehtar rulers of Chitral.",
+  "summary_ur": "دریائے چترال کے کنارے واقع شاہی قلعہ چترال کے حکمران مہتروں کی رہائش گاہ اور مضبوط قلعہ تھا۔",
+  "description_en": "Featuring earthquake-resistant timber-laced stone walls, watchtowers, and courtyards adjacent to the white-domed Shahi Masjid, the fort overlooks Tirich Mir on clear days.",
+  "description_ur": "شاہی مسجد چترال کے ساتھ واقع اس قلعے کی دیواروں میں زلزلے سے بچاؤ کے لیے لکڑی اور پتھر کی روایتی چنائی استعمال کی گئی ہے۔",
+  "facts_en": [
+    "Built in 1774 and famously besieged for 48 days in 1895.",
+    "Adjacent to the ornate Shahi Masjid Chitral built in 1924.",
+    "Remains property of the former royal family; exterior and mosque are easily viewed, fort entry by permission."
+  ],
+  "facts_ur": [
+    "1774 میں تعمیر ہوا اور 1895 میں 48 روزہ تاریخی محاصرے کا گواہ بنا۔",
+    "1924 میں تعمیر ہونے والی خوبصورت شاہی مسجد اس کے ساتھ واقع ہے۔",
+    "قلعہ سابق شاہی خاندان کی ملکیت ہے؛ اندرونی دورے کے لیے اجازت درکار ہوتی ہے۔"
+  ],
+  "audio_script_en": "Welcome to Chitral Fort (Shahi Qila Chitral) in Chitral, Khyber Pakhtunkhwa. Built during 1774 (restored/expanded 1911) under Mehtar Mohtaram Shah Katur II, it represents Hindu Kush timber-and-stone fortified royal palace. Standing on the banks of the Chitral River, Shahi Qila was the royal residence and fortress of the Mehtar rulers of Chitral. Riverside seat of the Mehtars of Chitral beside Shahi Masjid Chitral, site of the historic 1895 Siege of Chitral.",
+  "audio_script_ur": "چترال، Khyber Pakhtunkhwa میں واقع شاہی قلعہ چترال میں خوش آمدید۔ یہ 1774 (restored/expanded 1911) کے دوران مہترِ چترال محترم شاہ کٹور دوم کے عہد میں تعمیر ہوا اور ہندوکش کا لکڑی اور پتھر سے بنا شاہی قلعہ کا شاہکار ہے۔ دریائے چترال کے کنارے واقع شاہی قلعہ چترال کے حکمران مہتروں کی رہائش گاہ اور مضبوط قلعہ تھا۔ دریائے چترال کے کنارے مہتروں کا تاریخی قلعہ اور 1895 کے محاصرے کا مرکز۔",
+  "timings_en": "Shahi Masjid open daily; fort interior requires local permission.",
+  "timings_ur": "شاہی مسجد روزانہ کھلی رہتی ہے؛ قلعے کے اندرونی حصے کے لیے اجازت درکار ہے۔",
+  "ticket_en": "Not a public ticketed attraction; coordinate locally.",
+  "ticket_ur": "عوامی ٹکٹ کا نظام نہیں؛ مقامی طور پر رابطہ کریں۔",
+  "how_to_reach_en": "In Chitral town on the western bank of the Chitral River, reached via Lowari Tunnel.",
+  "how_to_reach_ur": "لواری ٹنل کے راستے چترال شہر پہنچ کر دریائے چترال کے کنارے واقع۔",
+  "visiting_notes_en": "Timings: Shahi Masjid open daily; fort interior requires local permission. | Ticket: Not a public ticketed attraction; coordinate locally. | How to reach: In Chitral town on the western bank of the Chitral River, reached via Lowari Tunnel.",
+  "visiting_notes_ur": "اوقات: شاہی مسجد روزانہ کھلی رہتی ہے؛ قلعے کے اندرونی حصے کے لیے اجازت درکار ہے۔ | ٹکٹ: عوامی ٹکٹ کا نظام نہیں؛ مقامی طور پر رابطہ کریں۔ | رسائی: لواری ٹنل کے راستے چترال شہر پہنچ کر دریائے چترال کے کنارے واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Chitral Fort (Shahi Qila Chitral)",
+      "caption_ur": "شاہی قلعہ چترال کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

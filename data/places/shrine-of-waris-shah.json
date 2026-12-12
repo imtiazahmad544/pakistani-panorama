@@ -1,0 +1,78 @@
+{
+  "id": "shrine-of-waris-shah",
+  "slug": "shrine-of-waris-shah",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Shrine of Syed Waris Shah",
+  "name_ur": "مزار سید وارث شاہ",
+  "aliases": [
+    "waris shah",
+    "heer waris shah"
+  ],
+  "city_en": "Jandiala Sher Khan (Sheikhupura)",
+  "city_ur": "جنڈیالہ شیر خان (شیخوپورہ)",
+  "province": "Punjab",
+  "latitude": 31.8208,
+  "longitude": 73.9203,
+  "categories": [
+    "tomb",
+    "sufi"
+  ],
+  "era_en": "18th–20th Century Punjabi Literary Heritage",
+  "era_ur": "اٹھارہویں صدی کا پنجابی ادبی ورثہ",
+  "built_period": "1798 (modern marble mausoleum completed later)",
+  "builder_en": "Devotees and Punjab Heritage institutions",
+  "builder_ur": "عقیدت مند اور محکمہ ثقافت پنجاب",
+  "architecture_style_en": "Octagonal-domed marble literary shrine and cultural hall",
+  "architecture_style_ur": "سفید سنگِ مرمر کا ادبی مزار اور ثقافتی کمپلیکس",
+  "material_en": "White marble, red sandstone trim, and ceramic tiles",
+  "material_ur": "سفید سنگِ مرمر، سرخ پتھر اور کاشی ٹائلیں",
+  "famous_for_en": "Resting place of Syed Waris Shah (1722–1798), celebrated author of the epic 'Heer Ranjha'.",
+  "famous_for_ur": "شہرہ آفاق پنجابی مثنوی 'ہیر رانجھا' کے خالق سید وارث شاہ کا مزار۔",
+  "summary_en": "In Jandiala Sher Khan near Sheikhupura rests Syed Waris Shah, immortal author of the classical Punjabi epic Heer.",
+  "summary_ur": "شیخوپورہ کے قریب جنڈیالہ شیر خان میں پنجابی ادب کی عظیم داستان 'ہیر وارث شاہ' کے خالق مدفون ہیں۔",
+  "description_en": "Drawing poets, folk singers, and scholars of Punjabi literature, the marble complex celebrates Waris Shah's 1766 masterpiece Heer Ranjha, recited across villages to this day.",
+  "description_ur": "1766 میں لکھی جانے والی ہیر وارث شاہ آج بھی پنجابی ثقافت کی روح سمجھی جاتی ہے اور مزار پر ادبی محافل سجتی ہیں۔",
+  "facts_en": [
+    "Waris Shah (1722–1798) completed Heer Waris Shah in 1766.",
+    "Hosts an annual Urs and Heer-recitation gatherings.",
+    "Located ~14 km north of Hiran Minar / Sheikhupura."
+  ],
+  "facts_ur": [
+    "وارث شاہ (1722–1798) نے 1766 میں ہیر مکمل کی۔",
+    "سالانہ عرس پر ہیر خوانی کی روایتی محافل ہوتی ہیں۔",
+    "شیخوپورہ اور ہیرن مینار سے تقریباً 14 کلومیٹر شمال میں واقع۔"
+  ],
+  "audio_script_en": "Welcome to Shrine of Syed Waris Shah in Jandiala Sher Khan (Sheikhupura), Punjab. Built during 1798 (modern marble mausoleum completed later) under Devotees and Punjab Heritage institutions, it represents Octagonal-domed marble literary shrine and cultural hall. In Jandiala Sher Khan near Sheikhupura rests Syed Waris Shah, immortal author of the classical Punjabi epic Heer. Resting place of Syed Waris Shah (1722–1798), celebrated author of the epic 'Heer Ranjha'.",
+  "audio_script_ur": "جنڈیالہ شیر خان (شیخوپورہ)، Punjab میں واقع مزار سید وارث شاہ میں خوش آمدید۔ یہ 1798 (modern marble mausoleum completed later) کے دوران عقیدت مند اور محکمہ ثقافت پنجاب کے عہد میں تعمیر ہوا اور سفید سنگِ مرمر کا ادبی مزار اور ثقافتی کمپلیکس کا شاہکار ہے۔ شیخوپورہ کے قریب جنڈیالہ شیر خان میں پنجابی ادب کی عظیم داستان 'ہیر وارث شاہ' کے خالق مدفون ہیں۔ شہرہ آفاق پنجابی مثنوی 'ہیر رانجھا' کے خالق سید وارث شاہ کا مزار۔",
+  "timings_en": "Open daily.",
+  "timings_ur": "روزانہ کھلا رہتا ہے۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "In Jandiala Sher Khan, Sheikhupura district off Sheikhupura–Hafizabad road.",
+  "how_to_reach_ur": "ضلع شیخوپورہ میں حافظ آباد روڈ کے قریب جنڈیالہ شیر خان میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily. | Ticket: Free entry. | How to reach: In Jandiala Sher Khan, Sheikhupura district off Sheikhupura–Hafizabad road.",
+  "visiting_notes_ur": "اوقات: روزانہ کھلا رہتا ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: ضلع شیخوپورہ میں حافظ آباد روڈ کے قریب جنڈیالہ شیر خان میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Shrine of Syed Waris Shah",
+      "caption_ur": "مزار سید وارث شاہ کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

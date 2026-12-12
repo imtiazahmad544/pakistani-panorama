@@ -1,0 +1,14 @@
+[
+  {"id": "lahore", "name_en": "Lahore", "name_ur": "لاہور", "province": "Punjab", "latitude": 31.5497, "longitude": 74.3436},
+  {"id": "islamabad", "name_en": "Islamabad", "name_ur": "اسلام آباد", "province": "Islamabad Capital Territory", "latitude": 33.6844, "longitude": 73.0479},
+  {"id": "rawalpindi", "name_en": "Rawalpindi", "name_ur": "راولپنڈی", "province": "Punjab", "latitude": 33.5651, "longitude": 73.0169},
+  {"id": "karachi", "name_en": "Karachi", "name_ur": "کراچی", "province": "Sindh", "latitude": 24.8607, "longitude": 67.0011},
+  {"id": "peshawar", "name_en": "Peshawar", "name_ur": "پشاور", "province": "Khyber Pakhtunkhwa", "latitude": 34.0151, "longitude": 71.5249},
+  {"id": "multan", "name_en": "Multan", "name_ur": "ملتان", "province": "Punjab", "latitude": 30.1575, "longitude": 71.5249},
+  {"id": "bahawalpur", "name_en": "Bahawalpur", "name_ur": "بہاولپور", "province": "Punjab", "latitude": 29.3956, "longitude": 71.6836},
+  {"id": "thatta", "name_en": "Thatta", "name_ur": "ٹھٹھہ", "province": "Sindh", "latitude": 24.7461, "longitude": 67.9243},
+  {"id": "larkana", "name_en": "Larkana", "name_ur": "لاڑکانہ", "province": "Sindh", "latitude": 27.5590, "longitude": 68.2120},
+  {"id": "quetta", "name_en": "Quetta", "name_ur": "کوئٹہ", "province": "Balochistan", "latitude": 30.1798, "longitude": 66.9750},
+  {"id": "gilgit", "name_en": "Gilgit", "name_ur": "گلگت", "province": "Gilgit-Baltistan", "latitude": 35.9208, "longitude": 74.3089},
+  {"id": "skardu", "name_en": "Skardu", "name_ur": "سکردو", "province": "Gilgit-Baltistan", "latitude": 35.2971, "longitude": 75.6333}
+]

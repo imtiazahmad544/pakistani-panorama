@@ -1,0 +1,78 @@
+{
+  "id": "rawat-fort",
+  "slug": "rawat-fort",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Rawat Fort",
+  "name_ur": "قلعہ روات",
+  "aliases": [
+    "qila rawat",
+    "sultan sarang khan tomb"
+  ],
+  "city_en": "Islamabad / Rawalpindi",
+  "city_ur": "اسلام آباد / راولپنڈی",
+  "province": "Islamabad Capital Territory",
+  "latitude": 33.4958,
+  "longitude": 73.1972,
+  "categories": [
+    "fort",
+    "sultanate"
+  ],
+  "era_en": "16th-Century Gakhar Era",
+  "era_ur": "سولہویں صدی کا گکھڑ دور",
+  "built_period": "Early 16th century",
+  "builder_en": "Gakhar Chief Sultan Sarang Khan",
+  "builder_ur": "گکھڑ سردار سلطان سارنگ خان",
+  "architecture_style_en": "Potohar fortified caravanserai and tomb enclosure",
+  "architecture_style_ur": "پوٹھوہار کا قلعہ بند کارواں سرائے اور مقبرہ",
+  "material_en": "Dressed sandstone and brick masonry",
+  "material_ur": "تراشیدہ پتھر اور پختہ اینٹیں",
+  "famous_for_en": "Houses the tomb of Gakhar leader Sultan Sarang Khan who fought Sher Shah Suri.",
+  "famous_for_ur": "گکھڑ سردار سلطان سارنگ خان کے مقبرے اور پوٹھوہار کی تاریخ کے لیے معروف۔",
+  "summary_en": "Standing beside GT Road southeast of Islamabad, Rawat Fort is a compact 16th-century Potohar fortress and mausoleum enclosure.",
+  "summary_ur": "اسلام آباد کے جنوب مشرق میں جی ٹی روڈ کے کنارے واقع قلعہ روات سولہویں صدی کا ایک اہم تاریخی قلعہ ہے۔",
+  "description_en": "Originally serving as a fortified caravan post along the imperial highway, the square walled fort holds a mosque, perimeter arched cells, and the domed octagonal tomb of Sultan Sarang Khan (d. 1546).",
+  "description_ur": "شاہراہِ اعظم کے کنارے اس قلعے میں مسجد، مہمان خانے کے حجرے اور 1546 میں شہید ہونے والے سلطان سارنگ خان کا گنبد والا مقبرہ موجود ہے۔",
+  "facts_en": [
+    "Built in the early 16th century by the Gakhars of Potohar.",
+    "Sultan Sarang Khan and sixteen of his sons died defending the region against Suri forces in 1546.",
+    "Retains two monumental gateways and an intact mosque inside its walls."
+  ],
+  "facts_ur": [
+    "سولہویں صدی کے اوائل میں پوٹھوہار کے گکھڑ حکمرانوں نے تعمیر کیا۔",
+    "سلطان سارنگ خان 1546 میں سوری افواج سے لڑتے ہوئے شہید ہوئے۔",
+    "فصیل کے اندر مسجد اور دو بڑے دروازے آج بھی موجود ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Rawat Fort in Islamabad / Rawalpindi, Islamabad Capital Territory. Built during Early 16th century under Gakhar Chief Sultan Sarang Khan, it represents Potohar fortified caravanserai and tomb enclosure. Standing beside GT Road southeast of Islamabad, Rawat Fort is a compact 16th-century Potohar fortress and mausoleum enclosure. Houses the tomb of Gakhar leader Sultan Sarang Khan who fought Sher Shah Suri.",
+  "audio_script_ur": "اسلام آباد / راولپنڈی، Islamabad Capital Territory میں واقع قلعہ روات میں خوش آمدید۔ یہ Early 16th century کے دوران گکھڑ سردار سلطان سارنگ خان کے عہد میں تعمیر ہوا اور پوٹھوہار کا قلعہ بند کارواں سرائے اور مقبرہ کا شاہکار ہے۔ اسلام آباد کے جنوب مشرق میں جی ٹی روڈ کے کنارے واقع قلعہ روات سولہویں صدی کا ایک اہم تاریخی قلعہ ہے۔ گکھڑ سردار سلطان سارنگ خان کے مقبرے اور پوٹھوہار کی تاریخ کے لیے معروف۔",
+  "timings_en": "Open daily during daylight hours.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے۔",
+  "ticket_en": "Nominal or free entry; verify locally.",
+  "ticket_ur": "معمولی فیس یا مفت داخلہ؛ مقامی طور پر معلوم کریں۔",
+  "how_to_reach_en": "Right on N-5 GT Road at Rawat, ~17 km southeast of Rawalpindi.",
+  "how_to_reach_ur": "راولپنڈی سے تقریباً 17 کلومیٹر جنوب مشرق میں این فائیو جی ٹی روڈ پر روات کے مقام پر۔",
+  "visiting_notes_en": "Timings: Open daily during daylight hours. | Ticket: Nominal or free entry; verify locally. | How to reach: Right on N-5 GT Road at Rawat, ~17 km southeast of Rawalpindi.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا رہتا ہے۔ | ٹکٹ: معمولی فیس یا مفت داخلہ؛ مقامی طور پر معلوم کریں۔ | رسائی: راولپنڈی سے تقریباً 17 کلومیٹر جنوب مشرق میں این فائیو جی ٹی روڈ پر روات کے مقام پر۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Rawat Fort",
+      "caption_ur": "قلعہ روات کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

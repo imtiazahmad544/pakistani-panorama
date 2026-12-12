@@ -1,0 +1,81 @@
+{
+  "id": "taxila-archaeological-site",
+  "slug": "taxila-archaeological-site",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": true,
+  "name_en": "Taxila Archaeological Complex",
+  "name_ur": "ٹیکسلا کے قدیم آثار",
+  "aliases": [
+    "taxila museum",
+    "sirkap",
+    "jaulian",
+    "takshashila"
+  ],
+  "city_en": "Taxila",
+  "city_ur": "ٹیکسلا",
+  "province": "Punjab",
+  "latitude": 33.746,
+  "longitude": 72.787,
+  "categories": [
+    "archaeology",
+    "gandhara",
+    "unesco"
+  ],
+  "era_en": "Gandhara & Ancient Eras (c. 6th century BCE – 5th century CE)",
+  "era_ur": "گندھارا اور قدیم دور",
+  "built_period": "c. 6th century BCE – 5th century CE",
+  "builder_en": "Achaemenid, Mauryan, Indo-Greek, Scythian, Parthian, and Kushan rulers",
+  "builder_ur": "موریہ، انڈو گریک، سیتھین، پارتھین اور کشان حکمران",
+  "architecture_style_en": "Ancient urban planning, Buddhist stupas, and Gandhara monasteries",
+  "architecture_style_ur": "قدیم شہری منصوبہ بندی، اسٹوپا اور گندھارا خانقاہیں",
+  "material_en": "Diaper masonry limestone, kanjur stone, stucco, and terracotta",
+  "material_ur": "چونا پتھر، کنجور پتھر، اسٹوکو اور مٹی کے مجسمے",
+  "famous_for_en": "One of Asia's great ancient seats of learning, including Bhir Mound, Sirkap, Julian, and Taxila Museum.",
+  "famous_for_ur": "قدیم دنیا کا عظیم علمی مرکز جس میں سرکپ، بھیر ماؤنڈ، جولیاں اور ٹیکسلا میوزیم شامل ہیں۔",
+  "summary_en": "Taxila is a sprawling UNESCO World Heritage archaeological valley spanning a millennium of Gandhara, Greek, and Mauryan history.",
+  "summary_ur": "ٹیکسلا یونیسکو عالمی ورثہ وادی ہے جہاں گندھارا، یونانی اور موریہ ادوار کے ایک ہزار سالہ آثار محفوظ ہیں۔",
+  "description_en": "Positioned at the crossroads of South and Central Asia, Taxila preserves multiple successive cities (Bhir Mound, Sirkap, Sirsukh), monastic universities like Jaulian, and an acclaimed site museum.",
+  "description_ur": "جنوبی اور وسطی ایشیا کے سنگم پر واقع ٹیکسلا میں قدیم شہروں سرکپ اور سرسکھ کے ساتھ ساتھ جولیاں کی بدھ مت خانقاہ اور میوزیم دیکھنے لائق ہیں۔",
+  "facts_en": [
+    "UNESCO World Heritage Site since 1980.",
+    "Excavated extensively by Sir John Marshall from 1913 onwards.",
+    "Sirkap features grid-planned Hellenistic streets from the Indo-Greek era."
+  ],
+  "facts_ur": [
+    "1980 سے یونیسکو عالمی ورثہ کی فہرست میں شامل ہے۔",
+    "1913 کے بعد سر جان مارشل نے یہاں وسیع کھدائی کی۔",
+    "سرکپ شہر یونانی طرز کی باقاعدہ گلیوں کا نمونہ پیش کرتا ہے۔"
+  ],
+  "audio_script_en": "Welcome to Taxila Archaeological Complex in Taxila, Punjab. Built during c. 6th century BCE – 5th century CE under Achaemenid, Mauryan, Indo-Greek, Scythian, Parthian, and Kushan rulers, it represents Ancient urban planning, Buddhist stupas, and Gandhara monasteries. Taxila is a sprawling UNESCO World Heritage archaeological valley spanning a millennium of Gandhara, Greek, and Mauryan history. One of Asia's great ancient seats of learning, including Bhir Mound, Sirkap, Julian, and Taxila Museum.",
+  "audio_script_ur": "ٹیکسلا، Punjab میں واقع ٹیکسلا کے قدیم آثار میں خوش آمدید۔ یہ c. 6th century BCE – 5th century CE کے دوران موریہ، انڈو گریک، سیتھین، پارتھین اور کشان حکمران کے عہد میں تعمیر ہوا اور قدیم شہری منصوبہ بندی، اسٹوپا اور گندھارا خانقاہیں کا شاہکار ہے۔ ٹیکسلا یونیسکو عالمی ورثہ وادی ہے جہاں گندھارا، یونانی اور موریہ ادوار کے ایک ہزار سالہ آثار محفوظ ہیں۔ قدیم دنیا کا عظیم علمی مرکز جس میں سرکپ، بھیر ماؤنڈ، جولیاں اور ٹیکسلا میوزیم شامل ہیں۔",
+  "timings_en": "Sites and Taxila Museum generally open daily (check museum weekly off-day locally).",
+  "timings_ur": "آثار اور ٹیکسلا میوزیم عموماً روزانہ کھلے رہتے ہیں (میوزیم کی ہفتہ وار تعطیل مقامی طور پر معلوم کریں)۔",
+  "ticket_en": "Separate tickets for museum and major excavated sites; verify at counter.",
+  "ticket_ur": "میوزیم اور اہم آثار کے لیے علیحدہ ٹکٹ ہوتے ہیں؛ کاؤنٹر پر معلوم کریں۔",
+  "how_to_reach_en": "About 35 km northwest of Islamabad/Rawalpindi via GT Road (N-5) or M-1 Motorway.",
+  "how_to_reach_ur": "اسلام آباد/راولپنڈی سے جی ٹی روڈ کے ذریعے تقریباً 35 کلومیٹر شمال مغرب میں واقع۔",
+  "visiting_notes_en": "Timings: Sites and Taxila Museum generally open daily (check museum weekly off-day locally). | Ticket: Separate tickets for museum and major excavated sites; verify at counter. | How to reach: About 35 km northwest of Islamabad/Rawalpindi via GT Road (N-5) or M-1 Motorway.",
+  "visiting_notes_ur": "اوقات: آثار اور ٹیکسلا میوزیم عموماً روزانہ کھلے رہتے ہیں (میوزیم کی ہفتہ وار تعطیل مقامی طور پر معلوم کریں)۔ | ٹکٹ: میوزیم اور اہم آثار کے لیے علیحدہ ٹکٹ ہوتے ہیں؛ کاؤنٹر پر معلوم کریں۔ | رسائی: اسلام آباد/راولپنڈی سے جی ٹی روڈ کے ذریعے تقریباً 35 کلومیٹر شمال مغرب میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "stupa",
+      "caption_en": "Architectural plate of Taxila Archaeological Complex",
+      "caption_ur": "ٹیکسلا کے قدیم آثار کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/list/139/",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

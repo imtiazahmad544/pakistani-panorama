@@ -1,0 +1,78 @@
+{
+  "id": "chaqchan-mosque",
+  "slug": "chaqchan-mosque",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Chaqchan Mosque",
+  "name_ur": "چقچن مسجد خپلو",
+  "aliases": [
+    "chaqchan masjid",
+    "khaplu mosque"
+  ],
+  "city_en": "Khaplu (Ghanche)",
+  "city_ur": "خپلو (گھانچے)",
+  "province": "Gilgit-Baltistan",
+  "latitude": 35.1628,
+  "longitude": 76.3358,
+  "categories": [
+    "mosque",
+    "mountain-heritage"
+  ],
+  "era_en": "14th–15th Century Balti Islamic Heritage",
+  "era_ur": "چودہویں تا پندرہویں صدی کا بلتی ورثہ",
+  "built_period": "c. 1370 CE",
+  "builder_en": "Attributed to Mir Sayyid Ali Hamadani / early Balti converts",
+  "builder_ur": "حضرت میر سید علی ہمدانی اور ابتدائی بلتی معمار",
+  "architecture_style_en": "Tibetan-Kashmiri-Mughal timber-and-mud-brick mosque",
+  "architecture_style_ur": "تبتی، کشمیری اور مقامی طرزِ تعمیر کی قدیم مسجد",
+  "material_en": "Rammed earth, mud brick, river stone, and intricately carved walnut/cedar wood",
+  "material_ur": "مٹی، پتھر اور اخروٹ و دیودار کی منقش لکڑی",
+  "famous_for_en": "One of the oldest mosques in Baltistan, dating back over 600 years in Khaplu.",
+  "famous_for_ur": "بلتستان کی قدیم ترین مساجد میں شامل، جو خپلو میں چھ سو سال سے زائد عرصے سے قائم ہے۔",
+  "summary_en": "Dating to around 1370 in Khaplu, Chaqchan Mosque blends Tibetan, Kashmiri, and Islamic architectural traditions in timber and earth.",
+  "summary_ur": "تقریباً 1370 میں خپلو میں بننے والی چقچن مسجد تبتی، کشمیری اور اسلامی طرزِ تعمیر کا نادر سنگم ہے۔",
+  "description_en": "Restored gently by the Aga Khan Cultural Service Pakistan, the two-storey prayer hall features massive cedar columns, colourful painted beams, and a wooden rooftop turret.",
+  "description_ur": "آغا خان کلچرل سروس کی بحالی کے بعد یہ دو منزلہ مسجد اپنے لکڑی کے ستونوں، رنگین شہتیروں اور پرسکون ماحول کے لیے مشہور ہے۔",
+  "facts_en": [
+    "Built around 1370 CE, making it one of northern Pakistan's earliest mosques.",
+    "Shows seamless transition from Balti-Buddhist timber craftsmanship to Islamic space.",
+    "Stands within walking distance of Khaplu Palace."
+  ],
+  "facts_ur": [
+    "تقریباً 1370 عیسوی میں تعمیر ہوئی اور شمالی پاکستان کی قدیم ترین مساجد میں سے ہے۔",
+    "مقامی لکڑی سازی اور اسلامی عبادت گاہ کا دلکش امتزاج پیش کرتی ہے۔",
+    "خپلو محل سے پیدل فاصلے پر واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Chaqchan Mosque in Khaplu (Ghanche), Gilgit-Baltistan. Built during c. 1370 CE under Attributed to Mir Sayyid Ali Hamadani / early Balti converts, it represents Tibetan-Kashmiri-Mughal timber-and-mud-brick mosque. Dating to around 1370 in Khaplu, Chaqchan Mosque blends Tibetan, Kashmiri, and Islamic architectural traditions in timber and earth. One of the oldest mosques in Baltistan, dating back over 600 years in Khaplu.",
+  "audio_script_ur": "خپلو (گھانچے)، Gilgit-Baltistan میں واقع چقچن مسجد خپلو میں خوش آمدید۔ یہ c. 1370 CE کے دوران حضرت میر سید علی ہمدانی اور ابتدائی بلتی معمار کے عہد میں تعمیر ہوا اور تبتی، کشمیری اور مقامی طرزِ تعمیر کی قدیم مسجد کا شاہکار ہے۔ تقریباً 1370 میں خپلو میں بننے والی چقچن مسجد تبتی، کشمیری اور اسلامی طرزِ تعمیر کا نادر سنگم ہے۔ بلتستان کی قدیم ترین مساجد میں شامل، جو خپلو میں چھ سو سال سے زائد عرصے سے قائم ہے۔",
+  "timings_en": "Open daily around prayer times; remove shoes and dress modestly.",
+  "timings_ur": "نماز کے اوقات میں روزانہ کھلی رہتی ہے؛ باوقار لباس اور جوتے اتارنا لازمی ہے۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "In Khaplu town, walking distance from Khaplu Palace.",
+  "how_to_reach_ur": "خپلو شہر میں خپلو محل سے پیدل فاصلے پر واقع۔",
+  "visiting_notes_en": "Timings: Open daily around prayer times; remove shoes and dress modestly. | Ticket: Free entry. | How to reach: In Khaplu town, walking distance from Khaplu Palace.",
+  "visiting_notes_ur": "اوقات: نماز کے اوقات میں روزانہ کھلی رہتی ہے؛ باوقار لباس اور جوتے اتارنا لازمی ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: خپلو شہر میں خپلو محل سے پیدل فاصلے پر واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "mosque",
+      "caption_en": "Architectural plate of Chaqchan Mosque",
+      "caption_ur": "چقچن مسجد خپلو کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

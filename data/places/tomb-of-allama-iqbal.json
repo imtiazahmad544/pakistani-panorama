@@ -1,0 +1,79 @@
+{
+  "id": "tomb-of-allama-iqbal",
+  "slug": "tomb-of-allama-iqbal",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Tomb of Allama Iqbal",
+  "name_ur": "مزارِ اقبال",
+  "aliases": [
+    "mazar e iqbal",
+    "iqbal tomb",
+    "allama iqbal mazar"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.5882,
+  "longitude": 74.3119,
+  "categories": [
+    "tomb",
+    "modern-heritage"
+  ],
+  "era_en": "20th Century Heritage",
+  "era_ur": "بیسویں صدی کا قومی ورثہ",
+  "built_period": "1951 (completed)",
+  "builder_en": "Designed by Nawab Zain Yar Jang Bahadur",
+  "builder_ur": "نواب زین یار جنگ بہادر کا ڈیزائن کردہ",
+  "architecture_style_en": "Moorish-Mughal red sandstone mausoleum",
+  "architecture_style_ur": "مغل اور مورش طرزِ تعمیر کا امتزاج",
+  "material_en": "Red sandstone from Jaipur and white marble cenotaph gifted from Afghanistan",
+  "material_ur": "جے پور کا سرخ پتھر اور افغانستان سے تحفہ سفید سنگِ مرمر",
+  "famous_for_en": "Final resting place of Pakistan's national poet-philosopher Allama Muhammad Iqbal at Hazuri Bagh.",
+  "famous_for_ur": "شاعرِ مشرق علامہ محمد اقبال کی آخری آرام گاہ جو حضوری باغ میں واقع ہے۔",
+  "summary_en": "Nestled beside Badshahi Mosque in Hazuri Bagh, the red sandstone mausoleum honours Allama Muhammad Iqbal.",
+  "summary_ur": "بادشاہی مسجد کے پہلو میں حضوری باغ میں واقع مزارِ اقبال مفکرِ پاکستان کی یادگار ہے۔",
+  "description_en": "Inscribed inside with verses from Iqbal's Zabur-e-Ajam, the quiet rectangular tomb blends Afghan lapis/marble craftsmanship with Mughal red sandstone.",
+  "description_ur": "مزار کے اندر زبورِ عجم کے اشعار کندہ ہیں اور یہاں پاک رینجرز کے دستے کی تبدیلیِ گارڈ کی تقریب بھی ہوتی ہے۔",
+  "facts_en": [
+    "Allama Iqbal passed away on 21 April 1938; the mausoleum was completed in 1951.",
+    "The marble gravestone was carved in Afghanistan from lapis-veined marble.",
+    "Guarded by a ceremonial honour guard from the Pakistan Rangers."
+  ],
+  "facts_ur": [
+    "علامہ اقبال 21 اپریل 1938 کو وفات پا گئے؛ مزار 1951 میں مکمل ہوا۔",
+    "مرقد کا سنگِ مرمر افغانستان سے آیا تھا۔",
+    "یہاں پاک رینجرز کا اعزازی گارڈ تعینات رہتا ہے۔"
+  ],
+  "audio_script_en": "Welcome to Tomb of Allama Iqbal in Lahore, Punjab. Built during 1951 (completed) under Designed by Nawab Zain Yar Jang Bahadur, it represents Moorish-Mughal red sandstone mausoleum. Nestled beside Badshahi Mosque in Hazuri Bagh, the red sandstone mausoleum honours Allama Muhammad Iqbal. Final resting place of Pakistan's national poet-philosopher Allama Muhammad Iqbal at Hazuri Bagh.",
+  "audio_script_ur": "لاہور، Punjab میں واقع مزارِ اقبال میں خوش آمدید۔ یہ 1951 (completed) کے دوران نواب زین یار جنگ بہادر کا ڈیزائن کردہ کے عہد میں تعمیر ہوا اور مغل اور مورش طرزِ تعمیر کا امتزاج کا شاہکار ہے۔ بادشاہی مسجد کے پہلو میں حضوری باغ میں واقع مزارِ اقبال مفکرِ پاکستان کی یادگار ہے۔ شاعرِ مشرق علامہ محمد اقبال کی آخری آرام گاہ جو حضوری باغ میں واقع ہے۔",
+  "timings_en": "Open daily from morning to evening.",
+  "timings_ur": "روزانہ صبح سے شام تک کھلا رہتا ہے۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "In Hazuri Bagh between Badshahi Mosque and Lahore Fort, Walled City Lahore.",
+  "how_to_reach_ur": "حضوری باغ میں بادشاہی مسجد اور شاہی قلعہ کے درمیان واقع۔",
+  "visiting_notes_en": "Timings: Open daily from morning to evening. | Ticket: Free entry. | How to reach: In Hazuri Bagh between Badshahi Mosque and Lahore Fort, Walled City Lahore.",
+  "visiting_notes_ur": "اوقات: روزانہ صبح سے شام تک کھلا رہتا ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: حضوری باغ میں بادشاہی مسجد اور شاہی قلعہ کے درمیان واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Tomb of Allama Iqbal",
+      "caption_ur": "مزارِ اقبال کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

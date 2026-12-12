@@ -1,0 +1,78 @@
+{
+  "id": "faiz-mahal",
+  "slug": "faiz-mahal",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Faiz Mahal",
+  "name_ur": "فیض محل",
+  "aliases": [
+    "faiz mahal khairpur",
+    "talpur palace"
+  ],
+  "city_en": "Khairpur",
+  "city_ur": "خیرپور",
+  "province": "Sindh",
+  "latitude": 27.5269,
+  "longitude": 68.7589,
+  "categories": [
+    "palace",
+    "talpur"
+  ],
+  "era_en": "Talpur Era (18th–19th Century)",
+  "era_ur": "تالپور دور",
+  "built_period": "1798",
+  "builder_en": "Mir Sohrab Khan Talpur",
+  "builder_ur": "میر سہراب خان تالپور",
+  "architecture_style_en": "Sindhi-Islamic-Colonial royal palace complex",
+  "architecture_style_ur": "سندھی اور شاہی تالپور محل",
+  "material_en": "Brickwork, lime stucco, carved wooden ceilings, and arched verandas",
+  "material_ur": "اینٹیں، چونا پلاسٹر، منقش لکڑی کی چھتیں اور محرابی برآمدے",
+  "famous_for_en": "Former royal court palace of the Talpur Mirs of Khairpur State.",
+  "famous_for_ur": "ریاست خیرپور کے تالپور میروں کا تاریخی شاہی دربار اور محل۔",
+  "summary_en": "Built in 1798 by Mir Sohrab Khan, Faiz Mahal in Khairpur served as the sovereign palace and durbar hall of the Talpur rulers.",
+  "summary_ur": "1798 میں میر سہراب خان کا تعمیر کردہ فیض محل خیرپور کے تالپور حکمرانوں کا شاہی محل اور دربار تھا۔",
+  "description_en": "Surrounded by landscaped gardens and palm trees, the ivory-and-terracotta facade opens into lofty durbar halls with painted wooden beams and ornate arches.",
+  "description_ur": "باغات اور کھجور کے درختوں سے گھرا یہ محل اپنے وسیع دربار ہال، محرابوں اور روایتی فنِ تعمیر کے لیے جانا جاتا ہے۔",
+  "facts_en": [
+    "Constructed in 1798 as the principal court palace of Khairpur State.",
+    "Served royal guests and state ceremonies for over two centuries.",
+    "Remains associated with the Talpur family; access requires prior permission or local coordination."
+  ],
+  "facts_ur": [
+    "1798 میں ریاست خیرپور کے مرکزی شاہی محل کے طور پر تعمیر ہوا۔",
+    "دو صدیوں تک شاہی مہمانوں اور سرکاری تقاریب کا مرکز رہا۔",
+    "آج بھی تالپور خاندان کی ملکیت ہے؛ داخلے کے لیے پیشگی اجازت درکار ہوتی ہے۔"
+  ],
+  "audio_script_en": "Welcome to Faiz Mahal in Khairpur, Sindh. Built during 1798 under Mir Sohrab Khan Talpur, it represents Sindhi-Islamic-Colonial royal palace complex. Built in 1798 by Mir Sohrab Khan, Faiz Mahal in Khairpur served as the sovereign palace and durbar hall of the Talpur rulers. Former royal court palace of the Talpur Mirs of Khairpur State.",
+  "audio_script_ur": "خیرپور، Sindh میں واقع فیض محل میں خوش آمدید۔ یہ 1798 کے دوران میر سہراب خان تالپور کے عہد میں تعمیر ہوا اور سندھی اور شاہی تالپور محل کا شاہکار ہے۔ 1798 میں میر سہراب خان کا تعمیر کردہ فیض محل خیرپور کے تالپور حکمرانوں کا شاہی محل اور دربار تھا۔ ریاست خیرپور کے تالپور میروں کا تاریخی شاہی دربار اور محل۔",
+  "timings_en": "Private heritage residence; exterior/visits depend on prior permission.",
+  "timings_ur": "نجی تاریخی ورثہ ہے؛ اندرونی دورے کے لیے پیشگی اجازت درکار ہوتی ہے۔",
+  "ticket_en": "Not a public ticketed museum; coordinate locally.",
+  "ticket_ur": "عوامی ٹکٹ کا نظام نہیں؛ مقامی طور پر رابطہ کریں۔",
+  "how_to_reach_en": "In the heart of Khairpur city, Sindh, ~30 km south of Sukkur.",
+  "how_to_reach_ur": "سکھر سے تقریباً 30 کلومیٹر جنوب میں خیرپور شہر کے وسط میں واقع۔",
+  "visiting_notes_en": "Timings: Private heritage residence; exterior/visits depend on prior permission. | Ticket: Not a public ticketed museum; coordinate locally. | How to reach: In the heart of Khairpur city, Sindh, ~30 km south of Sukkur.",
+  "visiting_notes_ur": "اوقات: نجی تاریخی ورثہ ہے؛ اندرونی دورے کے لیے پیشگی اجازت درکار ہوتی ہے۔ | ٹکٹ: عوامی ٹکٹ کا نظام نہیں؛ مقامی طور پر رابطہ کریں۔ | رسائی: سکھر سے تقریباً 30 کلومیٹر جنوب میں خیرپور شہر کے وسط میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "palace",
+      "caption_en": "Architectural plate of Faiz Mahal",
+      "caption_ur": "فیض محل کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

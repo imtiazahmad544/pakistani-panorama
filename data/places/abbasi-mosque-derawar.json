@@ -1,0 +1,79 @@
+{
+  "id": "abbasi-mosque-derawar",
+  "slug": "abbasi-mosque-derawar",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Abbasi Mosque (Derawar)",
+  "name_ur": "عباسی مسجد (دراوڑ)",
+  "aliases": [
+    "derawar mosque",
+    "abbasi masjid"
+  ],
+  "city_en": "Cholistan (Bahawalpur)",
+  "city_ur": "چولستان (بہاولپور)",
+  "province": "Punjab",
+  "latitude": 28.7658,
+  "longitude": 71.3358,
+  "categories": [
+    "mosque",
+    "abbasi",
+    "desert"
+  ],
+  "era_en": "19th Century Abbasi Era",
+  "era_ur": "انیسویں صدی کا عباسی دور",
+  "built_period": "1849",
+  "builder_en": "Nawab Bahawal Khan III",
+  "builder_ur": "نواب بہاول خان سوم",
+  "architecture_style_en": "White-marble desert mosque inspired by Moti Masjid Delhi",
+  "architecture_style_ur": "موتی مسجد دہلی سے متاثر سفید سنگِ مرمر کی صحرائی مسجد",
+  "material_en": "White marble cladding over brickwork",
+  "material_ur": "اینٹوں پر سفید سنگِ مرمر کا کام",
+  "famous_for_en": "Gleaming white marble mosque standing against the golden sands and towering bastions of Derawar Fort.",
+  "famous_for_ur": "قلعہ دراوڑ کے سامنے صحرائے چولستان میں چمکتی ہوئی سفید سنگِ مرمر کی مسجد۔",
+  "summary_en": "Built in 1849 in view of Derawar Fort, the Abbasi Mosque rises like a white marble mirage in the Cholistan Desert.",
+  "summary_ur": "1849 میں قلعہ دراوڑ کے روبرو تعمیر ہونے والی عباسی مسجد صحرائے چولستان میں سفید سنگِ مرمر کا نگینہ ہے۔",
+  "description_en": "Featuring three rounded marble domes and slender corner minarets modelled on Mughal Moti Masjids, it stands steps from the royal Abbasi graveyard.",
+  "description_ur": "تین گول گنبدوں اور نازک میناروں والی یہ مسجد شاہی عباسی قبرستان اور قلعہ دراوڑ کے بالکل قریب واقع ہے۔",
+  "facts_en": [
+    "Constructed in 1849 by Nawab Bahawal Khan III.",
+    "Faces the massive mud-brick bastions of Derawar Fort across the desert plain.",
+    "Adjacent to the ornate marble tombs of the Abbasi Nawabs."
+  ],
+  "facts_ur": [
+    "1849 میں نواب بہاول خان سوم نے تعمیر کروائی۔",
+    "قلعہ دراوڑ کے عظیم برجوں کے عین سامنے واقع ہے۔",
+    "متصل احاطے میں عباسی نوابوں کے مقبرے موجود ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Abbasi Mosque (Derawar) in Cholistan (Bahawalpur), Punjab. Built during 1849 under Nawab Bahawal Khan III, it represents White-marble desert mosque inspired by Moti Masjid Delhi. Built in 1849 in view of Derawar Fort, the Abbasi Mosque rises like a white marble mirage in the Cholistan Desert. Gleaming white marble mosque standing against the golden sands and towering bastions of Derawar Fort.",
+  "audio_script_ur": "چولستان (بہاولپور)، Punjab میں واقع عباسی مسجد (دراوڑ) میں خوش آمدید۔ یہ 1849 کے دوران نواب بہاول خان سوم کے عہد میں تعمیر ہوا اور موتی مسجد دہلی سے متاثر سفید سنگِ مرمر کی صحرائی مسجد کا شاہکار ہے۔ 1849 میں قلعہ دراوڑ کے روبرو تعمیر ہونے والی عباسی مسجد صحرائے چولستان میں سفید سنگِ مرمر کا نگینہ ہے۔ قلعہ دراوڑ کے سامنے صحرائے چولستان میں چمکتی ہوئی سفید سنگِ مرمر کی مسجد۔",
+  "timings_en": "Open daily during daylight and prayer times.",
+  "timings_ur": "روزانہ دن اور نماز کے اوقات میں کھلی رہتی ہے۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "In Derawar, ~100 km south of Bahawalpur via Ahmedpur East / Yazman.",
+  "how_to_reach_ur": "بہاولپور سے یزمان یا احمد پور شرقیہ کے راستے تقریباً 100 کلومیٹر جنوب میں دراوڑ میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daylight and prayer times. | Ticket: Free entry. | How to reach: In Derawar, ~100 km south of Bahawalpur via Ahmedpur East / Yazman.",
+  "visiting_notes_ur": "اوقات: روزانہ دن اور نماز کے اوقات میں کھلی رہتی ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: بہاولپور سے یزمان یا احمد پور شرقیہ کے راستے تقریباً 100 کلومیٹر جنوب میں دراوڑ میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "mosque",
+      "caption_en": "Architectural plate of Abbasi Mosque (Derawar)",
+      "caption_ur": "عباسی مسجد (دراوڑ) کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

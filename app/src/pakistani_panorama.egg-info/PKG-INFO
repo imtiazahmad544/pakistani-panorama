@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: pakistani-panorama
+Version: 1.0.0
+Summary: Pakistani Panorama — Offline-first Heritage Explorer with Gemini AI Recognition & Groq Guide
+Requires-Python: >=3.12
+Requires-Dist: flet>=0.25.0
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: pillow>=11.0.0
+Requires-Dist: pydantic>=2.9.0

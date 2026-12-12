@@ -1,0 +1,78 @@
+{
+  "id": "mahabat-khan-mosque",
+  "slug": "mahabat-khan-mosque",
+  "pack_id": "kp-gandhara",
+  "bundled": false,
+  "unesco": false,
+  "name_en": "Mahabat Khan Mosque",
+  "name_ur": "مسجد مہابت خان",
+  "aliases": [
+    "mohabbat khan masjid",
+    "mahabat khan peshawar"
+  ],
+  "city_en": "Peshawar",
+  "city_ur": "پشاور",
+  "province": "Khyber Pakhtunkhwa",
+  "latitude": 34.0067,
+  "longitude": 71.5736,
+  "categories": [
+    "mosque",
+    "mughal"
+  ],
+  "era_en": "Mughal Era",
+  "era_ur": "مغل دور",
+  "built_period": "1660–1670 (completed ~1670s)",
+  "builder_en": "Nawab Mahabat Khan bin Ali Mardan Khan (Governor of Peshawar)",
+  "builder_ur": "نواب مہابت خان (مغل گورنر پشاور)",
+  "architecture_style_en": "White-marble-and-fresco Mughal courtyard mosque",
+  "architecture_style_ur": "سفید سنگِ مرمر اور نقاشی والی مغل مسجد",
+  "material_en": "Brickwork, white marble cladding, and vivid interior floral frescoes",
+  "material_ur": "اینٹیں، سفید سنگِ مرمر اور اندرونی گلکاری نقاشی",
+  "famous_for_en": "Peshawar's iconic 17th-century Mughal mosque near Qissa Khwani Bazaar, renowned for delicate ceiling frescoes.",
+  "famous_for_ur": "قصہ خوانی بازار کے قریب سترہویں صدی کی تاریخی مسجد جو اپنی نفیس اندرونی نقاشی کے لیے مشہور ہے۔",
+  "summary_en": "Built in the 17th century in the heart of old Peshawar, Mahabat Khan Mosque is the city's finest Mughal architectural gem.",
+  "summary_ur": "اندرون پشاور میں سترہویں صدی میں تعمیر ہونے والی مسجد مہابت خان شہر کا سب سے خوبصورت مغل شاہکار ہے۔",
+  "description_en": "Surrounded by old goldsmith and bazaar lanes, the mosque opens onto a tranquil marble courtyard with a central ablution pool, three fluted white domes, and richly painted floral vaults inside.",
+  "description_ur": "اندرون شہر کے بازاروں میں گھری اس مسجد کا سفید صحن، وسطی حوض، تین گنبد اور نماز ہال کی گلکاری دل موہ لیتی ہے۔",
+  "facts_en": [
+    "Built around 1660–1670 under Mughal Governor Nawab Mahabat Khan.",
+    "Features two tall octagonal corner minarets and six smaller decorative turrets.",
+    "Interior prayer hall preserves intricate Mughal floral frescoes and calligraphy."
+  ],
+  "facts_ur": [
+    "1660 تا 1670 کے درمیان مغل گورنر مہابت خان کے دور میں بنی۔",
+    "دو بلند مینار اور چھ چھوٹے مینار اس کے حسن میں اضافہ کرتے ہیں۔",
+    "نماز ہال میں مغل دور کی رنگین نقاشی اور خطاطی محفوظ ہے۔"
+  ],
+  "audio_script_en": "Welcome to Mahabat Khan Mosque in Peshawar, Khyber Pakhtunkhwa. Built during 1660–1670 (completed ~1670s) under Nawab Mahabat Khan bin Ali Mardan Khan (Governor of Peshawar), it represents White-marble-and-fresco Mughal courtyard mosque. Built in the 17th century in the heart of old Peshawar, Mahabat Khan Mosque is the city's finest Mughal architectural gem. Peshawar's iconic 17th-century Mughal mosque near Qissa Khwani Bazaar, renowned for delicate ceiling frescoes.",
+  "audio_script_ur": "پشاور، Khyber Pakhtunkhwa میں واقع مسجد مہابت خان میں خوش آمدید۔ یہ 1660–1670 (completed ~1670s) کے دوران نواب مہابت خان (مغل گورنر پشاور) کے عہد میں تعمیر ہوا اور سفید سنگِ مرمر اور نقاشی والی مغل مسجد کا شاہکار ہے۔ اندرون پشاور میں سترہویں صدی میں تعمیر ہونے والی مسجد مہابت خان شہر کا سب سے خوبصورت مغل شاہکار ہے۔ قصہ خوانی بازار کے قریب سترہویں صدی کی تاریخی مسجد جو اپنی نفیس اندرونی نقاشی کے لیے مشہور ہے۔",
+  "timings_en": "Open daily around prayer times; dress modestly.",
+  "timings_ur": "نماز کے اوقات میں روزانہ کھلی رہتی ہے؛ باوقار لباس لازمی ہے۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "Off Ander Shehr Bazaar near Chowk Yadgar / Qissa Khwani Bazaar, Peshawar.",
+  "how_to_reach_ur": "اندرون پشاور میں چوک یادگار اور قصہ خوانی بازار کے قریب اندر شہر بازار میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily around prayer times; dress modestly. | Ticket: Free entry. | How to reach: Off Ander Shehr Bazaar near Chowk Yadgar / Qissa Khwani Bazaar, Peshawar.",
+  "visiting_notes_ur": "اوقات: نماز کے اوقات میں روزانہ کھلی رہتی ہے؛ باوقار لباس لازمی ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: اندرون پشاور میں چوک یادگار اور قصہ خوانی بازار کے قریب اندر شہر بازار میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "mosque",
+      "caption_en": "Architectural plate of Mahabat Khan Mosque",
+      "caption_ur": "مسجد مہابت خان کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

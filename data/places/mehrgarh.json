@@ -1,0 +1,78 @@
+{
+  "id": "mehrgarh",
+  "slug": "mehrgarh",
+  "pack_id": "north-balochistan",
+  "bundled": false,
+  "unesco": false,
+  "name_en": "Mehrgarh Archaeological Site",
+  "name_ur": "مہر گڑھ کے قدیم آثار",
+  "aliases": [
+    "mehrgarh bolan",
+    "neolithic pakistan"
+  ],
+  "city_en": "Kacchi Plain (Bolan)",
+  "city_ur": "کچھی میدان (بولان)",
+  "province": "Balochistan",
+  "latitude": 29.4,
+  "longitude": 67.6167,
+  "categories": [
+    "archaeology",
+    "neolithic"
+  ],
+  "era_en": "Neolithic & Chalcolithic Eras (c. 7000–2500 BCE)",
+  "era_ur": "جدید حجری دور (7000 تا 2500 قبل مسیح)",
+  "built_period": "c. 7000–2500 BCE",
+  "builder_en": "Early farming & herding communities of Balochistan",
+  "builder_ur": "بلوچستان کے قدیم ترین کاشتکار اور شہری معمار",
+  "architecture_style_en": "Prehistoric mud-brick granary settlements and burial mounds",
+  "architecture_style_ur": "قبل از تاریخ کچی اینٹوں کی بستیاں اور اناج خانے",
+  "material_en": "Hand-moulded sun-dried mud bricks",
+  "material_ur": "دھوپ میں خشک کی گئی کچی اینٹیں",
+  "famous_for_en": "One of the earliest farming and pottery sites in South Asia (c. 7000 BCE), predecessor to the Indus Valley Civilization.",
+  "famous_for_ur": "جنوبی ایشیا کی قدیم ترین زرعی و تہذیبی بستی (تقریباً 7000 ق م) جسے وادیِ سندھ کی تہذیب کا پیش رو مانا جاتا ہے۔",
+  "summary_en": "At the foot of the Bolan Pass in Balochistan, Mehrgarh pushes South Asian settled farming and dentistry history back 9,000 years.",
+  "summary_ur": "درہ بولان کے دامن میں واقع مہر گڑھ جنوبی ایشیا میں زراعت اور انسانی آبادی کی تاریخ کو نو ہزار سال پیچھے لے جاتا ہے۔",
+  "description_en": "Excavated by Jean-François Jarrige and Pakistani archaeologists from 1974, Mehrgarh yielded evidence of early wheat/barley cultivation, cotton, terracotta figurines, and the world's earliest known proto-dentistry.",
+  "description_ur": "1974 میں کی جانے والی کھدائی میں یہاں گندم و جو کی کاشت، کپاس کے قدیم آثار اور انسانی دانتوں کے علاج کے ابتدائی ترین ثبوت ملے۔",
+  "facts_en": [
+    "Continuous Neolithic-to-Bronze-Age sequence spanning ~7000 to 2500 BCE.",
+    "On Pakistan's UNESCO World Heritage Tentative List.",
+    "Finds are displayed in major national museums; the open mound lies in rural Bolan."
+  ],
+  "facts_ur": [
+    "تقریباً 7000 سے 2500 قبل مسیح تک کی مسلسل تہذیبی تہیں موجود ہیں۔",
+    "پاکستان کی یونیسکو عارضی فہرست میں شامل ہے۔",
+    "نوادرات قومی عجائب گھروں میں محفوظ ہیں جبکہ اصل ٹیلہ بولان میں واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Mehrgarh Archaeological Site in Kacchi Plain (Bolan), Balochistan. Built during c. 7000–2500 BCE under Early farming & herding communities of Balochistan, it represents Prehistoric mud-brick granary settlements and burial mounds. At the foot of the Bolan Pass in Balochistan, Mehrgarh pushes South Asian settled farming and dentistry history back 9,000 years. One of the earliest farming and pottery sites in South Asia (c. 7000 BCE), predecessor to the Indus Valley Civilization.",
+  "audio_script_ur": "کچھی میدان (بولان)، Balochistan میں واقع مہر گڑھ کے قدیم آثار میں خوش آمدید۔ یہ c. 7000–2500 BCE کے دوران بلوچستان کے قدیم ترین کاشتکار اور شہری معمار کے عہد میں تعمیر ہوا اور قبل از تاریخ کچی اینٹوں کی بستیاں اور اناج خانے کا شاہکار ہے۔ درہ بولان کے دامن میں واقع مہر گڑھ جنوبی ایشیا میں زراعت اور انسانی آبادی کی تاریخ کو نو ہزار سال پیچھے لے جاتا ہے۔ جنوبی ایشیا کی قدیم ترین زرعی و تہذیبی بستی (تقریباً 7000 ق م) جسے وادیِ سندھ کی تہذیب کا پیش رو مانا جاتا ہے۔",
+  "timings_en": "Unmanned open archaeological mound; visit only during daylight with local escort.",
+  "timings_ur": "کھلا دیہی آثارِ قدیمہ مقام؛ مقامی رہنمائی کے ساتھ صرف دن کی روشنی میں جائیں۔",
+  "ticket_en": "No ticket counter; coordinate locally before visiting.",
+  "ticket_ur": "کوئی ٹکٹ کاؤنٹر نہیں؛ سفر سے قبل مقامی رابطہ ضرور کریں۔",
+  "how_to_reach_en": "Near Dhadhar / Bolan river edge in Kacchi district, ~140 km southeast of Quetta.",
+  "how_to_reach_ur": "کوئٹہ سے تقریباً 140 کلومیٹر جنوب مشرق میں ڈھاڈر، ضلع کچھی کے قریب واقع۔",
+  "visiting_notes_en": "Timings: Unmanned open archaeological mound; visit only during daylight with local escort. | Ticket: No ticket counter; coordinate locally before visiting. | How to reach: Near Dhadhar / Bolan river edge in Kacchi district, ~140 km southeast of Quetta.",
+  "visiting_notes_ur": "اوقات: کھلا دیہی آثارِ قدیمہ مقام؛ مقامی رہنمائی کے ساتھ صرف دن کی روشنی میں جائیں۔ | ٹکٹ: کوئی ٹکٹ کاؤنٹر نہیں؛ سفر سے قبل مقامی رابطہ ضرور کریں۔ | رسائی: کوئٹہ سے تقریباً 140 کلومیٹر جنوب مشرق میں ڈھاڈر، ضلع کچھی کے قریب واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "archaeology",
+      "caption_en": "Architectural plate of Mehrgarh Archaeological Site",
+      "caption_ur": "مہر گڑھ کے قدیم آثار کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

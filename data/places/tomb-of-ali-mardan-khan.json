@@ -1,0 +1,78 @@
+{
+  "id": "tomb-of-ali-mardan-khan",
+  "slug": "tomb-of-ali-mardan-khan",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Tomb of Ali Mardan Khan",
+  "name_ur": "مقبرہ علی مردان خان",
+  "aliases": [
+    "ali mardan tomb",
+    "mughalpura tomb"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.5731,
+  "longitude": 74.3683,
+  "categories": [
+    "tomb",
+    "mughal"
+  ],
+  "era_en": "Mughal Era",
+  "era_ur": "مغل دور",
+  "built_period": "c. 1657",
+  "builder_en": "Mughal court / Ali Mardan Khan's family",
+  "builder_ur": "مغل دربار اور علی مردان خان کا خاندان",
+  "architecture_style_en": "Octagonal two-tier brick-and-stone Mughal mausoleum",
+  "architecture_style_ur": "ہشت پہلو دو منزلہ مغل مقبرہ",
+  "material_en": "Brickwork, lime plaster, and red sandstone trim",
+  "material_ur": "اینٹیں، چونا پلاسٹر اور سرخ پتھر",
+  "famous_for_en": "Resting place of the celebrated Persian-born Mughal engineer behind Shalamar Gardens and the Shah Nahar canal.",
+  "famous_for_ur": "شالامار باغ اور شاہ نہر کے عظیم مغل انجینئر و گورنر علی مردان خان کا مقبرہ۔",
+  "summary_en": "Honouring Shah Jahan's master hydraulic engineer and governor, the Tomb of Ali Mardan Khan stands in Mughalpura, Lahore.",
+  "summary_ur": "لاہور کے مغل پورہ میں واقع مقبرہ علی مردان خان شہنشاہ شاہ جہاں کے عظیم معمار و گورنر کی یادگار ہے۔",
+  "description_en": "Rising as an octagonal structure capped with a tall dome and lotus finial, the tomb remembers the statesman who engineered canals from the Ravi and Kabul valleys.",
+  "description_ur": "بلند گنبد اور ہشت پہلو ساخت والا یہ مقبرہ اُس نامور شخصیت سے منسوب ہے جنہوں نے شالامار باغ کی نہر تعمیر کی۔",
+  "facts_en": [
+    "Ali Mardan Khan served as Governor of Kashmir, Lahore, and Kabul under Shah Jahan.",
+    "Co-designed the hydraulic system of Shalamar Gardens.",
+    "Gateway and octagonal tomb remain standing near Mughalpura."
+  ],
+  "facts_ur": [
+    "علی مردان خان کشمیر، لاہور اور کابل کے مغل گورنر رہے۔",
+    "شالامار باغ کے آبپاشی نظام کی منصوبہ بندی ان ہی کا کارنامہ ہے۔",
+    "مغل پورہ لاہور میں مقبرہ اور داخلی دروازہ موجود ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Tomb of Ali Mardan Khan in Lahore, Punjab. Built during c. 1657 under Mughal court / Ali Mardan Khan's family, it represents Octagonal two-tier brick-and-stone Mughal mausoleum. Honouring Shah Jahan's master hydraulic engineer and governor, the Tomb of Ali Mardan Khan stands in Mughalpura, Lahore. Resting place of the celebrated Persian-born Mughal engineer behind Shalamar Gardens and the Shah Nahar canal.",
+  "audio_script_ur": "لاہور، Punjab میں واقع مقبرہ علی مردان خان میں خوش آمدید۔ یہ c. 1657 کے دوران مغل دربار اور علی مردان خان کا خاندان کے عہد میں تعمیر ہوا اور ہشت پہلو دو منزلہ مغل مقبرہ کا شاہکار ہے۔ لاہور کے مغل پورہ میں واقع مقبرہ علی مردان خان شہنشاہ شاہ جہاں کے عظیم معمار و گورنر کی یادگار ہے۔ شالامار باغ اور شاہ نہر کے عظیم مغل انجینئر و گورنر علی مردان خان کا مقبرہ۔",
+  "timings_en": "Open daytime; check local access gate.",
+  "timings_ur": "دن کے اوقات میں کھلا؛ مقامی داخلی دروازے کی تصدیق کریں۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "In Mughalpura / Singhpuria off GT Road, Lahore.",
+  "how_to_reach_ur": "جی ٹی روڈ کے قریب مغل پورہ لاہور میں واقع۔",
+  "visiting_notes_en": "Timings: Open daytime; check local access gate. | Ticket: Free entry. | How to reach: In Mughalpura / Singhpuria off GT Road, Lahore.",
+  "visiting_notes_ur": "اوقات: دن کے اوقات میں کھلا؛ مقامی داخلی دروازے کی تصدیق کریں۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: جی ٹی روڈ کے قریب مغل پورہ لاہور میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Tomb of Ali Mardan Khan",
+      "caption_ur": "مقبرہ علی مردان خان کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

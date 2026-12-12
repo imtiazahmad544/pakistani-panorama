@@ -1,0 +1,78 @@
+{
+  "id": "tomb-of-shah-shams-sabzwari",
+  "slug": "tomb-of-shah-shams-sabzwari",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Shrine of Hazrat Shah Shams Tabrez",
+  "name_ur": "مزار حضرت شاہ شمس تبریز",
+  "aliases": [
+    "shah shams tabrez",
+    "shah shams sabzwari"
+  ],
+  "city_en": "Multan",
+  "city_ur": "ملتان",
+  "province": "Punjab",
+  "latitude": 30.1972,
+  "longitude": 71.4886,
+  "categories": [
+    "tomb",
+    "sufi"
+  ],
+  "era_en": "14th–18th Century Multani Heritage",
+  "era_ur": "چودہویں تا اٹھارہویں صدی",
+  "built_period": "1330 (rebuilt 1780)",
+  "builder_en": "Disciples and descendants (rebuilt 1780 by Shah Sabzwari's descendants)",
+  "builder_ur": "عقیدت مند اور اولادِ گرامی (1780 میں تعمیرِ نو)",
+  "architecture_style_en": "Square Multani domed shrine clad in green-and-blue glazed tiles",
+  "architecture_style_ur": "سبز و نیلی کاشی کاری والا چوکور ملتانی مزار",
+  "material_en": "Baked brick and green/blue Multani kashi tilework",
+  "material_ur": "اینٹیں اور سبز و نیلی ملتانی کاشی ٹائلیں",
+  "famous_for_en": "Distinctive emerald-green glazed dome towering along the eastern bank of the old Ravi course in Multan.",
+  "famous_for_ur": "اپنے منفرد چمکدار سبز گنبد اور روحانی عقیدت کے لیے ملتان بھر میں معروف۔",
+  "summary_en": "Rebuilt in 1780 in Multan, the emerald-domed Shrine of Shah Shams Sabzwari stands among the city's foremost Sufi landmarks.",
+  "summary_ur": "1780 میں تعمیرِ نو پانے والا سبز گنبد والا مزار شاہ شمس سبزواری ملتان کی نمایاں ترین صوفی زیارت گاہوں میں سے ہے۔",
+  "description_en": "Known locally as Shah Shams Tabrez, the square mausoleum rests on a high platform wrapped in turquoise, cobalt, and emerald ceramic tiles.",
+  "description_ur": "اونچے چبوترے پر قائم اس مزار کا سبز و فیروزی گنبد دور سے ملتان کے افق پر نمایاں دکھائی دیتا ہے۔",
+  "facts_en": [
+    "Hazrat Shah Shams Sabzwari passed away in Multan in 1276 CE.",
+    "Current tiled tomb structure was rebuilt in 1780.",
+    "Renowned for its striking green-glazed dome."
+  ],
+  "facts_ur": [
+    "حضرت شاہ شمس سبزواری کی وفات 1276 عیسوی میں ملتان میں ہوئی۔",
+    "موجودہ کاشی دار عمارت 1780 میں دوبارہ تعمیر ہوئی۔",
+    "اس کا سبز چمکدار گنبد اس کی خاص شناخت ہے۔"
+  ],
+  "audio_script_en": "Welcome to Shrine of Hazrat Shah Shams Tabrez in Multan, Punjab. Built during 1330 (rebuilt 1780) under Disciples and descendants (rebuilt 1780 by Shah Sabzwari's descendants), it represents Square Multani domed shrine clad in green-and-blue glazed tiles. Rebuilt in 1780 in Multan, the emerald-domed Shrine of Shah Shams Sabzwari stands among the city's foremost Sufi landmarks. Distinctive emerald-green glazed dome towering along the eastern bank of the old Ravi course in Multan.",
+  "audio_script_ur": "ملتان، Punjab میں واقع مزار حضرت شاہ شمس تبریز میں خوش آمدید۔ یہ 1330 (rebuilt 1780) کے دوران عقیدت مند اور اولادِ گرامی (1780 میں تعمیرِ نو) کے عہد میں تعمیر ہوا اور سبز و نیلی کاشی کاری والا چوکور ملتانی مزار کا شاہکار ہے۔ 1780 میں تعمیرِ نو پانے والا سبز گنبد والا مزار شاہ شمس سبزواری ملتان کی نمایاں ترین صوفی زیارت گاہوں میں سے ہے۔ اپنے منفرد چمکدار سبز گنبد اور روحانی عقیدت کے لیے ملتان بھر میں معروف۔",
+  "timings_en": "Open daily.",
+  "timings_ur": "روزانہ کھلا رہتا ہے۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "On Shah Shams Road east of Multan Fort.",
+  "how_to_reach_ur": "قلعہ ملتان کے مشرق میں شاہ شمس روڈ پر واقع۔",
+  "visiting_notes_en": "Timings: Open daily. | Ticket: Free entry. | How to reach: On Shah Shams Road east of Multan Fort.",
+  "visiting_notes_ur": "اوقات: روزانہ کھلا رہتا ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: قلعہ ملتان کے مشرق میں شاہ شمس روڈ پر واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Shrine of Hazrat Shah Shams Tabrez",
+      "caption_ur": "مزار حضرت شاہ شمس تبریز کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

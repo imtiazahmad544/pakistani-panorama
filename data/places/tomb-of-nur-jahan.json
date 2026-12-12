@@ -1,0 +1,78 @@
+{
+  "id": "tomb-of-nur-jahan",
+  "slug": "tomb-of-nur-jahan",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Tomb of Empress Nur Jahan",
+  "name_ur": "مقبرہ نور جہاں",
+  "aliases": [
+    "nur jahan tomb",
+    "maqbara noor jehan"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.6177,
+  "longitude": 74.2966,
+  "categories": [
+    "tomb",
+    "mughal"
+  ],
+  "era_en": "Mughal Era",
+  "era_ur": "مغل دور",
+  "built_period": "1645 (completed shortly before/after her death)",
+  "builder_en": "Empress Nur Jahan (commissioned by herself)",
+  "builder_ur": "ملکہ نور جہاں (اپنی زندگی میں تعمیر کرایا)",
+  "architecture_style_en": "Single-storey square Mughal pavilion tomb",
+  "architecture_style_ur": "یک منزلہ مربع مغل مقبرہ",
+  "material_en": "Brickwork originally faced with red sandstone and marble",
+  "material_ur": "اینٹیں، سرخ پتھر اور سنگِ مرمر",
+  "famous_for_en": "Resting place of the influential Mughal empress Nur Jahan, near Jahangir's tomb.",
+  "famous_for_ur": "مغل ملکہ نور جہاں کی آخری آرام گاہ جو مقبرہ جہانگیر کے قریب واقع ہے۔",
+  "summary_en": "Across the railway line from Jahangir's mausoleum in Shahdara stands the peaceful tomb of Empress Nur Jahan.",
+  "summary_ur": "شاہدرہ میں مقبرہ جہانگیر کے قریب ملکہ نور جہاں کا پرسکون مقبرہ واقع ہے۔",
+  "description_en": "Known for her statecraft, poetry, and architectural patronage, Nur Jahan planned her own low-profile sandstone mausoleum inside a walled garden near her husband Jahangir.",
+  "description_ur": "شاعری، سیاست اور فنِ تعمیر کی سرپرست ملکہ نور جہاں نے یہ سادہ مگر وقار سے بھرپور مقبرہ اپنے شوہر کے مقبرے کے قریب بنوایا۔",
+  "facts_en": [
+    "Nur Jahan was the twentieth and most influential wife of Emperor Jahangir.",
+    "Her daughter Ladli Begum is also buried in the central vault.",
+    "Situated a short walk west of Jahangir's tomb complex in Shahdara."
+  ],
+  "facts_ur": [
+    "نور جہاں شہنشاہ جہانگیر کی سب سے بااثر ملکہ تھیں۔",
+    "ان کی صاحبزادی لاڈلی بیگم بھی اسی مقبرے میں مدفون ہیں۔",
+    "شاہدرہ میں مقبرہ جہانگیر سے تھوڑے فاصلے پر واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Tomb of Empress Nur Jahan in Lahore, Punjab. Built during 1645 (completed shortly before/after her death) under Empress Nur Jahan (commissioned by herself), it represents Single-storey square Mughal pavilion tomb. Across the railway line from Jahangir's mausoleum in Shahdara stands the peaceful tomb of Empress Nur Jahan. Resting place of the influential Mughal empress Nur Jahan, near Jahangir's tomb.",
+  "audio_script_ur": "لاہور، Punjab میں واقع مقبرہ نور جہاں میں خوش آمدید۔ یہ 1645 (completed shortly before/after her death) کے دوران ملکہ نور جہاں (اپنی زندگی میں تعمیر کرایا) کے عہد میں تعمیر ہوا اور یک منزلہ مربع مغل مقبرہ کا شاہکار ہے۔ شاہدرہ میں مقبرہ جہانگیر کے قریب ملکہ نور جہاں کا پرسکون مقبرہ واقع ہے۔ مغل ملکہ نور جہاں کی آخری آرام گاہ جو مقبرہ جہانگیر کے قریب واقع ہے۔",
+  "timings_en": "Open during daylight hours; check locally.",
+  "timings_ur": "دن کے اوقات میں کھلا رہتا ہے؛ مقامی طور پر معلوم کریں۔",
+  "ticket_en": "Nominal or covered under Shahdara complex rules; verify locally.",
+  "ticket_ur": "معمولی فیس یا شاہدرہ کمپلیکس کے قواعد کے مطابق؛ موقع پر معلوم کریں۔",
+  "how_to_reach_en": "In Shahdara, Lahore, west of Jahangir's tomb across the railway crossing.",
+  "how_to_reach_ur": "شاہدرہ لاہور میں مقبرہ جہانگیر کے مغرب میں ریلوے لائن کے پار واقع۔",
+  "visiting_notes_en": "Timings: Open during daylight hours; check locally. | Ticket: Nominal or covered under Shahdara complex rules; verify locally. | How to reach: In Shahdara, Lahore, west of Jahangir's tomb across the railway crossing.",
+  "visiting_notes_ur": "اوقات: دن کے اوقات میں کھلا رہتا ہے؛ مقامی طور پر معلوم کریں۔ | ٹکٹ: معمولی فیس یا شاہدرہ کمپلیکس کے قواعد کے مطابق؛ موقع پر معلوم کریں۔ | رسائی: شاہدرہ لاہور میں مقبرہ جہانگیر کے مغرب میں ریلوے لائن کے پار واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Tomb of Empress Nur Jahan",
+      "caption_ur": "مقبرہ نور جہاں کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

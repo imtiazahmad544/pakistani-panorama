@@ -1,0 +1,78 @@
+{
+  "id": "tomb-of-ghulam-shah-kalhoro",
+  "slug": "tomb-of-ghulam-shah-kalhoro",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Tomb of Mian Ghulam Shah Kalhoro",
+  "name_ur": "مقبرہ میاں غلام شاہ کلہوڑو",
+  "aliases": [
+    "ghulam shah kalhoro tomb",
+    "kalhora tomb hyderabad"
+  ],
+  "city_en": "Hyderabad",
+  "city_ur": "حیدرآباد",
+  "province": "Sindh",
+  "latitude": 25.4111,
+  "longitude": 68.3686,
+  "categories": [
+    "tomb",
+    "kalhora"
+  ],
+  "era_en": "Kalhora Era (18th Century)",
+  "era_ur": "کلہوڑا دور (اٹھارہویں صدی)",
+  "built_period": "1772",
+  "builder_en": "Mian Sarfaraz Khan Kalhoro",
+  "builder_ur": "میاں سرفراز خان کلہوڑو",
+  "architecture_style_en": "Square fortified Kalhora mausoleum with frescoes and kashi tilework",
+  "architecture_style_ur": "فصیل بند چوکور کلہوڑا مقبرہ",
+  "material_en": "Brickwork, lime plaster, painted frescoes, and glazed tiles",
+  "material_ur": "اینٹیں، چونا پلاسٹر، نقاشی اور کاشی ٹائلیں",
+  "famous_for_en": "Resting place of Hyderabad's founder Mian Ghulam Shah Kalhoro, enclosed inside defensive battlements.",
+  "famous_for_ur": "بانیِ حیدرآباد میاں غلام شاہ کلہوڑو کا قلعہ بند مقبرہ اور سب سے پرانی محفوظ عمارت۔",
+  "summary_en": "Built in 1772, the walled mausoleum of Mian Ghulam Shah Kalhoro is Hyderabad's oldest surviving monument.",
+  "summary_ur": "1772 میں تعمیر ہونے والا مقبرہ میاں غلام شاہ کلہوڑو حیدرآباد کی قدیم ترین محفوظ تاریخی عمارت ہے۔",
+  "description_en": "Surrounded by a battlemented mud-and-brick perimeter wall, the tomb's square chamber preserves vivid floral murals and traditional Sindhi craftsmanship.",
+  "description_ur": "فصیل سے گھری اس مربع عمارت کے اندرونی حصے میں گلکاری اور سندھی فنِ تعمیر کے خوبصورت نمونے محفوظ ہیں۔",
+  "facts_en": [
+    "Mian Ghulam Shah Kalhoro founded modern Hyderabad in 1768 and died in 1772.",
+    "Oldest surviving intact building in Hyderabad.",
+    "Restored under Sindh heritage conservation efforts."
+  ],
+  "facts_ur": [
+    "میاں غلام شاہ کلہوڑو نے 1768 میں حیدرآباد بسایا اور 1772 میں وفات پائی۔",
+    "حیدرآباد کی سب سے قدیم محفوظ عمارت ہے۔",
+    "سندھ کے محکمہ ثقافت و ورثہ کی نگرانی میں محفوظ ہے۔"
+  ],
+  "audio_script_en": "Welcome to Tomb of Mian Ghulam Shah Kalhoro in Hyderabad, Sindh. Built during 1772 under Mian Sarfaraz Khan Kalhoro, it represents Square fortified Kalhora mausoleum with frescoes and kashi tilework. Built in 1772, the walled mausoleum of Mian Ghulam Shah Kalhoro is Hyderabad's oldest surviving monument. Resting place of Hyderabad's founder Mian Ghulam Shah Kalhoro, enclosed inside defensive battlements.",
+  "audio_script_ur": "حیدرآباد، Sindh میں واقع مقبرہ میاں غلام شاہ کلہوڑو میں خوش آمدید۔ یہ 1772 کے دوران میاں سرفراز خان کلہوڑو کے عہد میں تعمیر ہوا اور فصیل بند چوکور کلہوڑا مقبرہ کا شاہکار ہے۔ 1772 میں تعمیر ہونے والا مقبرہ میاں غلام شاہ کلہوڑو حیدرآباد کی قدیم ترین محفوظ تاریخی عمارت ہے۔ بانیِ حیدرآباد میاں غلام شاہ کلہوڑو کا قلعہ بند مقبرہ اور سب سے پرانی محفوظ عمارت۔",
+  "timings_en": "Open daily during daytime.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے۔",
+  "ticket_en": "Free or nominal fee; verify locally.",
+  "ticket_ur": "مفت یا معمولی فیس؛ موقع پر معلوم کریں۔",
+  "how_to_reach_en": "In northern Hyderabad off Station Road / Hirabad.",
+  "how_to_reach_ur": "حیدرآباد میں ہیرا آباد / اسٹیشن روڈ کے قریب واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daytime. | Ticket: Free or nominal fee; verify locally. | How to reach: In northern Hyderabad off Station Road / Hirabad.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا رہتا ہے۔ | ٹکٹ: مفت یا معمولی فیس؛ موقع پر معلوم کریں۔ | رسائی: حیدرآباد میں ہیرا آباد / اسٹیشن روڈ کے قریب واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Tomb of Mian Ghulam Shah Kalhoro",
+      "caption_ur": "مقبرہ میاں غلام شاہ کلہوڑو کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

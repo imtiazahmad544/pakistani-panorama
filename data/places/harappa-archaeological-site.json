@@ -1,0 +1,78 @@
+{
+  "id": "harappa-archaeological-site",
+  "slug": "harappa-archaeological-site",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Harappa Archaeological Site",
+  "name_ur": "ہڑپہ کے قدیم آثار",
+  "aliases": [
+    "harappa museum",
+    "harappan civilization"
+  ],
+  "city_en": "Sahiwal",
+  "city_ur": "ساہیوال",
+  "province": "Punjab",
+  "latitude": 30.6292,
+  "longitude": 72.8644,
+  "categories": [
+    "archaeology",
+    "indus"
+  ],
+  "era_en": "Indus Valley Civilization (c. 3300–1300 BCE)",
+  "era_ur": "وادیِ سندھ / ہڑپہ تہذیب",
+  "built_period": "c. 3300–1300 BCE (Mature phase 2600–1900 BCE)",
+  "builder_en": "Builders of the Indus/Harappan Civilization",
+  "builder_ur": "ہڑپہ تہذیب کے قدیم شہری معمار",
+  "architecture_style_en": "Fortified Bronze Age city mounds, granary platforms, and brick drains",
+  "architecture_style_ur": "قدیم فصیل بند شہر، اناج گھر اور پکی نالیاں",
+  "material_en": "Standardized baked and sun-dried mud bricks",
+  "material_ur": "مخصوص تناسب کی پختہ اور کچی اینٹیں",
+  "famous_for_en": "Type-site of the Indus Valley (Harappan) Civilization, first excavated in the 1920s.",
+  "famous_for_ur": "وادیِ سندھ (ہڑپہ) تہذیب کا پہلا دریافت ہونے والا مرکزی شہر۔",
+  "summary_en": "Near Sahiwal in Punjab, Harappa gave its name to the entire Bronze Age Harappan Civilization.",
+  "summary_ur": "ساہیوال کے قریب واقع ہڑپہ اُس عظیم قدیم تہذیب کا مرکز ہے جس کے نام پر پوری ہڑپہ تہذیب منسوب ہے۔",
+  "description_en": "Though 19th-century railway ballast quarrying damaged upper brick layers, Harappa's deep mounds preserve Ravi-phase beginnings, circular grain-threshing platforms, cemeteries, and an informative site museum.",
+  "description_ur": "انیسویں صدی میں ریلوے پٹڑی کے لیے اینٹیں نکالے جانے کے باوجود یہاں قدیم تہذیب کے گہرے آثار، گول چبوترے اور عجائب گھر محفوظ ہیں۔",
+  "facts_en": [
+    "Gave the name 'Harappan Civilization' to the Indus Valley culture after excavations in 1920–1921.",
+    "Shows continuous urban development from the Ravi Phase (~3300 BCE).",
+    "Harappa Museum displays terracotta figurines, seals, and painted pottery."
+  ],
+  "facts_ur": [
+    "1920–1921 کی کھدائی کے بعد پوری وادیِ سندھ تہذیب 'ہڑپہ تہذیب' کہلائی۔",
+    "تقریباً 3300 قبل مسیح کے راوی دور سے مسلسل آبادی کے آثار ملتے ہیں۔",
+    "ہڑپہ میوزیم میں قدیم مہریں، مورتیاں اور منقش برتن موجود ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Harappa Archaeological Site in Sahiwal, Punjab. Built during c. 3300–1300 BCE (Mature phase 2600–1900 BCE) under Builders of the Indus/Harappan Civilization, it represents Fortified Bronze Age city mounds, granary platforms, and brick drains. Near Sahiwal in Punjab, Harappa gave its name to the entire Bronze Age Harappan Civilization. Type-site of the Indus Valley (Harappan) Civilization, first excavated in the 1920s.",
+  "audio_script_ur": "ساہیوال، Punjab میں واقع ہڑپہ کے قدیم آثار میں خوش آمدید۔ یہ c. 3300–1300 BCE (Mature phase 2600–1900 BCE) کے دوران ہڑپہ تہذیب کے قدیم شہری معمار کے عہد میں تعمیر ہوا اور قدیم فصیل بند شہر، اناج گھر اور پکی نالیاں کا شاہکار ہے۔ ساہیوال کے قریب واقع ہڑپہ اُس عظیم قدیم تہذیب کا مرکز ہے جس کے نام پر پوری ہڑپہ تہذیب منسوب ہے۔ وادیِ سندھ (ہڑپہ) تہذیب کا پہلا دریافت ہونے والا مرکزی شہر۔",
+  "timings_en": "Open daily during daylight hours; verify museum off-day locally.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا؛ میوزیم کی تعطیل مقامی طور پر معلوم کریں۔",
+  "ticket_en": "Ticketed archaeological park and museum; verify at counter.",
+  "ticket_ur": "آثار و میوزیم ٹکٹ لاگو ہے؛ کاؤنٹر پر معلوم کریں۔",
+  "how_to_reach_en": "About 24 km west of Sahiwal off GT Road / N-5.",
+  "how_to_reach_ur": "ساہیوال سے تقریباً 24 کلومیٹر مغرب میں جی ٹی روڈ کے قریب واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daylight hours; verify museum off-day locally. | Ticket: Ticketed archaeological park and museum; verify at counter. | How to reach: About 24 km west of Sahiwal off GT Road / N-5.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا؛ میوزیم کی تعطیل مقامی طور پر معلوم کریں۔ | ٹکٹ: آثار و میوزیم ٹکٹ لاگو ہے؛ کاؤنٹر پر معلوم کریں۔ | رسائی: ساہیوال سے تقریباً 24 کلومیٹر مغرب میں جی ٹی روڈ کے قریب واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "archaeology",
+      "caption_en": "Architectural plate of Harappa Archaeological Site",
+      "caption_ur": "ہڑپہ کے قدیم آثار کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

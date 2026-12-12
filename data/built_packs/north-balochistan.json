@@ -1,0 +1,658 @@
+{
+  "pack": {
+    "id": "north-balochistan",
+    "title_en": "North & Balochistan Explorer",
+    "title_ur": "شمالی علاقہ جات اور بلوچستان پیک",
+    "description_en": "Neolithic Balochistan, Himalayan forts of Hunza & Baltistan, and northern heritage.",
+    "description_ur": "بلوچستان کے قدیم آثار، ہنزہ و بلتستان کے قلعے اور شمالی ورثہ۔",
+    "province": "Gilgit-Baltistan & Balochistan",
+    "version": 1,
+    "place_ids": [
+      "mehrgarh",
+      "altit-fort",
+      "shigar-fort"
+    ],
+    "size_bytes": 37003,
+    "sha256": "f329964f4c3c3b90c424afda6362651d83f9d5f33acfc845bf05c243896717d8"
+  },
+  "places": [
+    {
+      "id": "mehrgarh",
+      "slug": "mehrgarh",
+      "pack_id": "north-balochistan",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Mehrgarh Archaeological Site",
+      "name_ur": "مہر گڑھ کے قدیم آثار",
+      "aliases": [
+        "mehrgarh bolan",
+        "neolithic pakistan"
+      ],
+      "city_en": "Kacchi Plain (Bolan)",
+      "city_ur": "کچھی میدان (بولان)",
+      "province": "Balochistan",
+      "latitude": 29.4,
+      "longitude": 67.6167,
+      "categories": [
+        "archaeology",
+        "neolithic"
+      ],
+      "era_en": "Neolithic & Chalcolithic Eras (c. 7000–2500 BCE)",
+      "era_ur": "جدید حجری دور (7000 تا 2500 قبل مسیح)",
+      "built_period": "c. 7000–2500 BCE",
+      "builder_en": "Early farming & herding communities of Balochistan",
+      "builder_ur": "بلوچستان کے قدیم ترین کاشتکار اور شہری معمار",
+      "architecture_style_en": "Prehistoric mud-brick granary settlements and burial mounds",
+      "architecture_style_ur": "قبل از تاریخ کچی اینٹوں کی بستیاں اور اناج خانے",
+      "material_en": "Hand-moulded sun-dried mud bricks",
+      "material_ur": "دھوپ میں خشک کی گئی کچی اینٹیں",
+      "famous_for_en": "One of the earliest farming and pottery sites in South Asia (c. 7000 BCE), predecessor to the Indus Valley Civilization.",
+      "famous_for_ur": "جنوبی ایشیا کی قدیم ترین زرعی و تہذیبی بستی (تقریباً 7000 ق م) جسے وادیِ سندھ کی تہذیب کا پیش رو مانا جاتا ہے۔",
+      "summary_en": "At the foot of the Bolan Pass in Balochistan, Mehrgarh pushes South Asian settled farming and dentistry history back 9,000 years.",
+      "summary_ur": "درہ بولان کے دامن میں واقع مہر گڑھ جنوبی ایشیا میں زراعت اور انسانی آبادی کی تاریخ کو نو ہزار سال پیچھے لے جاتا ہے۔",
+      "description_en": "Excavated by Jean-François Jarrige and Pakistani archaeologists from 1974, Mehrgarh yielded evidence of early wheat/barley cultivation, cotton, terracotta figurines, and the world's earliest known proto-dentistry.",
+      "description_ur": "1974 میں کی جانے والی کھدائی میں یہاں گندم و جو کی کاشت، کپاس کے قدیم آثار اور انسانی دانتوں کے علاج کے ابتدائی ترین ثبوت ملے۔",
+      "facts_en": [
+        "Continuous Neolithic-to-Bronze-Age sequence spanning ~7000 to 2500 BCE.",
+        "On Pakistan's UNESCO World Heritage Tentative List.",
+        "Finds are displayed in major national museums; the open mound lies in rural Bolan."
+      ],
+      "facts_ur": [
+        "تقریباً 7000 سے 2500 قبل مسیح تک کی مسلسل تہذیبی تہیں موجود ہیں۔",
+        "پاکستان کی یونیسکو عارضی فہرست میں شامل ہے۔",
+        "نوادرات قومی عجائب گھروں میں محفوظ ہیں جبکہ اصل ٹیلہ بولان میں واقع ہے۔"
+      ],
+      "audio_script_en": "Welcome to Mehrgarh Archaeological Site in Kacchi Plain (Bolan), Balochistan. Built during c. 7000–2500 BCE under Early farming & herding communities of Balochistan, it represents Prehistoric mud-brick granary settlements and burial mounds. At the foot of the Bolan Pass in Balochistan, Mehrgarh pushes South Asian settled farming and dentistry history back 9,000 years. One of the earliest farming and pottery sites in South Asia (c. 7000 BCE), predecessor to the Indus Valley Civilization.",
+      "audio_script_ur": "کچھی میدان (بولان)، Balochistan میں واقع مہر گڑھ کے قدیم آثار میں خوش آمدید۔ یہ c. 7000–2500 BCE کے دوران بلوچستان کے قدیم ترین کاشتکار اور شہری معمار کے عہد میں تعمیر ہوا اور قبل از تاریخ کچی اینٹوں کی بستیاں اور اناج خانے کا شاہکار ہے۔ درہ بولان کے دامن میں واقع مہر گڑھ جنوبی ایشیا میں زراعت اور انسانی آبادی کی تاریخ کو نو ہزار سال پیچھے لے جاتا ہے۔ جنوبی ایشیا کی قدیم ترین زرعی و تہذیبی بستی (تقریباً 7000 ق م) جسے وادیِ سندھ کی تہذیب کا پیش رو مانا جاتا ہے۔",
+      "timings_en": "Unmanned open archaeological mound; visit only during daylight with local escort.",
+      "timings_ur": "کھلا دیہی آثارِ قدیمہ مقام؛ مقامی رہنمائی کے ساتھ صرف دن کی روشنی میں جائیں۔",
+      "ticket_en": "No ticket counter; coordinate locally before visiting.",
+      "ticket_ur": "کوئی ٹکٹ کاؤنٹر نہیں؛ سفر سے قبل مقامی رابطہ ضرور کریں۔",
+      "how_to_reach_en": "Near Dhadhar / Bolan river edge in Kacchi district, ~140 km southeast of Quetta.",
+      "how_to_reach_ur": "کوئٹہ سے تقریباً 140 کلومیٹر جنوب مشرق میں ڈھاڈر، ضلع کچھی کے قریب واقع۔",
+      "visiting_notes_en": "Timings: Unmanned open archaeological mound; visit only during daylight with local escort. | Ticket: No ticket counter; coordinate locally before visiting. | How to reach: Near Dhadhar / Bolan river edge in Kacchi district, ~140 km southeast of Quetta.",
+      "visiting_notes_ur": "اوقات: کھلا دیہی آثارِ قدیمہ مقام؛ مقامی رہنمائی کے ساتھ صرف دن کی روشنی میں جائیں۔ | ٹکٹ: کوئی ٹکٹ کاؤنٹر نہیں؛ سفر سے قبل مقامی رابطہ ضرور کریں۔ | رسائی: کوئٹہ سے تقریباً 140 کلومیٹر جنوب مشرق میں ڈھاڈر، ضلع کچھی کے قریب واقع۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "archaeology",
+          "caption_en": "Architectural plate of Mehrgarh Archaeological Site",
+          "caption_ur": "مہر گڑھ کے قدیم آثار کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "mehrgarh__history",
+          "place_id": "mehrgarh",
+          "intent": "history",
+          "question_en": "Tell me about the history of Mehrgarh Archaeological Site.",
+          "question_ur": "مہر گڑھ کے قدیم آثار کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Mehrgarh Archaeological Site",
+            "about Mehrgarh Archaeological Site",
+            "Mehrgarh Archaeological Site history",
+            "Mehrgarh Archaeological Site ki tareekh",
+            "Mehrgarh Archaeological Site kya hai",
+            "tell me about Mehrgarh Archaeological Site"
+          ],
+          "answer_en": "At the foot of the Bolan Pass in Balochistan, Mehrgarh pushes South Asian settled farming and dentistry history back 9,000 years. Excavated by Jean-François Jarrige and Pakistani archaeologists from 1974, Mehrgarh yielded evidence of early wheat/barley cultivation, cotton, terracotta figurines, and the world's earliest known proto-dentistry.",
+          "answer_ur": "درہ بولان کے دامن میں واقع مہر گڑھ جنوبی ایشیا میں زراعت اور انسانی آبادی کی تاریخ کو نو ہزار سال پیچھے لے جاتا ہے۔ 1974 میں کی جانے والی کھدائی میں یہاں گندم و جو کی کاشت، کپاس کے قدیم آثار اور انسانی دانتوں کے علاج کے ابتدائی ترین ثبوت ملے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "mehrgarh__built_in",
+          "place_id": "mehrgarh",
+          "intent": "built_in",
+          "question_en": "When was Mehrgarh Archaeological Site built?",
+          "question_ur": "مہر گڑھ کے قدیم آثار کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Mehrgarh Archaeological Site built",
+            "Mehrgarh Archaeological Site built year",
+            "Mehrgarh Archaeological Site kab bana",
+            "Mehrgarh Archaeological Site kab tameer hua",
+            "era of Mehrgarh Archaeological Site"
+          ],
+          "answer_en": "Mehrgarh Archaeological Site dates to c. 7000–2500 BCE (Neolithic & Chalcolithic Eras (c. 7000–2500 BCE)).",
+          "answer_ur": "مہر گڑھ کے قدیم آثار کی تعمیر c. 7000–2500 BCE (جدید حجری دور (7000 تا 2500 قبل مسیح)) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "mehrgarh__builder",
+          "place_id": "mehrgarh",
+          "intent": "builder",
+          "question_en": "Who built Mehrgarh Archaeological Site?",
+          "question_ur": "مہر گڑھ کے قدیم آثار کس نے بنوایا؟",
+          "aliases": [
+            "who built Mehrgarh Archaeological Site",
+            "builder of Mehrgarh Archaeological Site",
+            "Mehrgarh Archaeological Site kis ne banwaya",
+            "who constructed Mehrgarh Archaeological Site"
+          ],
+          "answer_en": "Mehrgarh Archaeological Site is associated with: Early farming & herding communities of Balochistan.",
+          "answer_ur": "مہر گڑھ کے قدیم آثار کی تعمیر بلوچستان کے قدیم ترین کاشتکار اور شہری معمار سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "mehrgarh__famous_for",
+          "place_id": "mehrgarh",
+          "intent": "famous_for",
+          "question_en": "What is Mehrgarh Archaeological Site famous for?",
+          "question_ur": "مہر گڑھ کے قدیم آثار کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Mehrgarh Archaeological Site famous for",
+            "famous for Mehrgarh Archaeological Site",
+            "Mehrgarh Archaeological Site kyun mashhoor hai",
+            "highlights of Mehrgarh Archaeological Site"
+          ],
+          "answer_en": "One of the earliest farming and pottery sites in South Asia (c. 7000 BCE), predecessor to the Indus Valley Civilization.",
+          "answer_ur": "جنوبی ایشیا کی قدیم ترین زرعی و تہذیبی بستی (تقریباً 7000 ق م) جسے وادیِ سندھ کی تہذیب کا پیش رو مانا جاتا ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "mehrgarh__architecture",
+          "place_id": "mehrgarh",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Mehrgarh Archaeological Site?",
+          "question_ur": "مہر گڑھ کے قدیم آثار کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Mehrgarh Archaeological Site architecture",
+            "Mehrgarh Archaeological Site style",
+            "Mehrgarh Archaeological Site material",
+            "Mehrgarh Archaeological Site kis cheez se bana hai"
+          ],
+          "answer_en": "Style: Prehistoric mud-brick granary settlements and burial mounds. Materials: Hand-moulded sun-dried mud bricks.",
+          "answer_ur": "طرزِ تعمیر: قبل از تاریخ کچی اینٹوں کی بستیاں اور اناج خانے۔ تعمیراتی مواد: دھوپ میں خشک کی گئی کچی اینٹیں۔",
+          "origin": "generated"
+        },
+        {
+          "id": "mehrgarh__timings",
+          "place_id": "mehrgarh",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Mehrgarh Archaeological Site?",
+          "question_ur": "مہر گڑھ کے قدیم آثار کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Mehrgarh Archaeological Site timings",
+            "Mehrgarh Archaeological Site opening hours",
+            "Mehrgarh Archaeological Site kab khulta hai",
+            "when to visit Mehrgarh Archaeological Site"
+          ],
+          "answer_en": "Unmanned open archaeological mound; visit only during daylight with local escort. (Last verified: 2026-12-01)",
+          "answer_ur": "کھلا دیہی آثارِ قدیمہ مقام؛ مقامی رہنمائی کے ساتھ صرف دن کی روشنی میں جائیں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "mehrgarh__ticket",
+          "place_id": "mehrgarh",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Mehrgarh Archaeological Site?",
+          "question_ur": "مہر گڑھ کے قدیم آثار کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Mehrgarh Archaeological Site ticket",
+            "Mehrgarh Archaeological Site ticket price",
+            "Mehrgarh Archaeological Site entry fee",
+            "Mehrgarh Archaeological Site ka ticket"
+          ],
+          "answer_en": "No ticket counter; coordinate locally before visiting. (Last verified: 2026-12-01)",
+          "answer_ur": "کوئی ٹکٹ کاؤنٹر نہیں؛ سفر سے قبل مقامی رابطہ ضرور کریں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "mehrgarh__how_to_reach",
+          "place_id": "mehrgarh",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Mehrgarh Archaeological Site?",
+          "question_ur": "مہر گڑھ کے قدیم آثار کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Mehrgarh Archaeological Site",
+            "directions to Mehrgarh Archaeological Site",
+            "where is Mehrgarh Archaeological Site",
+            "Mehrgarh Archaeological Site kaise jayen",
+            "Mehrgarh Archaeological Site kahan hai"
+          ],
+          "answer_en": "Located in Kacchi Plain (Bolan), Balochistan. Near Dhadhar / Bolan river edge in Kacchi district, ~140 km southeast of Quetta.",
+          "answer_ur": "کچھی میدان (بولان)، Balochistan میں واقع ہے۔ کوئٹہ سے تقریباً 140 کلومیٹر جنوب مشرق میں ڈھاڈر، ضلع کچھی کے قریب واقع۔",
+          "origin": "generated"
+        }
+      ]
+    },
+    {
+      "id": "altit-fort",
+      "slug": "altit-fort",
+      "pack_id": "north-balochistan",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Altit Fort & Royal Garden",
+      "name_ur": "التت قلعہ اور شاہی باغ",
+      "aliases": [
+        "altit hunza",
+        "shikari tower"
+      ],
+      "city_en": "Altit (Hunza)",
+      "city_ur": "التت (ہنزہ)",
+      "province": "Gilgit-Baltistan",
+      "latitude": 36.3164,
+      "longitude": 74.6808,
+      "categories": [
+        "fort",
+        "mountain-heritage"
+      ],
+      "era_en": "c. 11th Century Origins / Mountain Heritage",
+      "era_ur": "گیارہویں صدی کی بنیاد اور ہنزہ ورثہ",
+      "built_period": "Over 900–1,100 years old (Shikari Tower earliest core)",
+      "builder_en": "Early rulers of Hunza / Balti craftsmen",
+      "builder_ur": "ہنزہ کے قدیم حکمران اور بلتی معمار",
+      "architecture_style_en": "Cliff-edge Himalayan watchtower fort and wooden royal garden",
+      "architecture_style_ur": "عمودی چٹان پر واقع پہاڑی قلعہ اور شاہی باغ",
+      "material_en": "Dry-stone masonry, cedar timber cribbage, and mud plaster",
+      "material_ur": "پتھر، دیودار کی لکڑی اور مٹی کا پلستر",
+      "famous_for_en": "Oldest surviving monument in Gilgit-Baltistan, perched dramatically above a sheer cliff over the Hunza River.",
+      "famous_for_ur": "گلگت بلتستان کی قدیم ترین محفوظ عمارت جو دریائے ہنزہ کے اوپر عمودی چٹان پر کھڑی ہے۔",
+      "summary_en": "Standing on a sheer precipice above the Hunza River, Altit Fort is older than Baltit Fort and features the ancient Shikari watchtower.",
+      "summary_ur": "دریائے ہنزہ کے اوپر بلند چٹان پر قائم التت قلعہ بلتت قلعہ سے بھی قدیم اور گلگت بلتستان کی پرانی ترین یادگار ہے۔",
+      "description_en": "Restored with UNESCO Asia-Pacific recognition alongside the serene Khabasi Royal Garden, Altit preserves the Shikari Tower, carved wooden rooms, and views across the Karakoram valley.",
+      "description_ur": "یونیسکو ایوارڈ یافتہ بحالی اور خوبصورت خباصی شاہی باغ کے ساتھ التت قلعہ اپنے شکاری ٹاور اور قراقرم کے نظاروں کے لیے مشہور ہے۔",
+      "facts_en": [
+        "Shikari Tower dates back roughly 900–1,100 years.",
+        "Awarded the UNESCO Asia-Pacific Heritage Award of Distinction in 2011.",
+        "Includes the Khabasi Café and Women's Social Enterprise crafts nearby."
+      ],
+      "facts_ur": [
+        "شکاری ٹاور تقریباً 900 سے 1100 سال قدیم مانا جاتا ہے۔",
+        "2011 میں یونیسکو ایشیا پیسیفک تحفظِ ورثہ ایوارڈ حاصل کیا۔",
+        "قلعے کے ساتھ خوبصورت شاہی باغ اور مقامی دستکاری مرکز واقع ہے۔"
+      ],
+      "audio_script_en": "Welcome to Altit Fort & Royal Garden in Altit (Hunza), Gilgit-Baltistan. Built during Over 900–1,100 years old (Shikari Tower earliest core) under Early rulers of Hunza / Balti craftsmen, it represents Cliff-edge Himalayan watchtower fort and wooden royal garden. Standing on a sheer precipice above the Hunza River, Altit Fort is older than Baltit Fort and features the ancient Shikari watchtower. Oldest surviving monument in Gilgit-Baltistan, perched dramatically above a sheer cliff over the Hunza River.",
+      "audio_script_ur": "التت (ہنزہ)، Gilgit-Baltistan میں واقع التت قلعہ اور شاہی باغ میں خوش آمدید۔ یہ Over 900–1,100 years old (Shikari Tower earliest core) کے دوران ہنزہ کے قدیم حکمران اور بلتی معمار کے عہد میں تعمیر ہوا اور عمودی چٹان پر واقع پہاڑی قلعہ اور شاہی باغ کا شاہکار ہے۔ دریائے ہنزہ کے اوپر بلند چٹان پر قائم التت قلعہ بلتت قلعہ سے بھی قدیم اور گلگت بلتستان کی پرانی ترین یادگار ہے۔ گلگت بلتستان کی قدیم ترین محفوظ عمارت جو دریائے ہنزہ کے اوپر عمودی چٹان پر کھڑی ہے۔",
+      "timings_en": "Open daily spring through autumn; winter schedule reduced.",
+      "timings_ur": "بہار تا خزاں روزانہ کھلا؛ سردیوں میں اوقات محدود ہوتے ہیں۔",
+      "ticket_en": "Ticketed museum including guided tour (local/foreign rates differ; verify at gate).",
+      "ticket_ur": "گائیڈڈ ٹور سمیت داخلہ ٹکٹ لاگو؛ گیٹ پر نرخ معلوم کریں۔",
+      "how_to_reach_en": "In Altit village, ~3 km east of Karimabad in central Hunza.",
+      "how_to_reach_ur": "ہنزہ میں کریم آباد سے تقریباً 3 کلومیٹر مشرق میں التت گاؤں میں واقع۔",
+      "visiting_notes_en": "Timings: Open daily spring through autumn; winter schedule reduced. | Ticket: Ticketed museum including guided tour (local/foreign rates differ; verify at gate). | How to reach: In Altit village, ~3 km east of Karimabad in central Hunza.",
+      "visiting_notes_ur": "اوقات: بہار تا خزاں روزانہ کھلا؛ سردیوں میں اوقات محدود ہوتے ہیں۔ | ٹکٹ: گائیڈڈ ٹور سمیت داخلہ ٹکٹ لاگو؛ گیٹ پر نرخ معلوم کریں۔ | رسائی: ہنزہ میں کریم آباد سے تقریباً 3 کلومیٹر مشرق میں التت گاؤں میں واقع۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "fort",
+          "caption_en": "Architectural plate of Altit Fort & Royal Garden",
+          "caption_ur": "التت قلعہ اور شاہی باغ کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "altit-fort__history",
+          "place_id": "altit-fort",
+          "intent": "history",
+          "question_en": "Tell me about the history of Altit Fort & Royal Garden.",
+          "question_ur": "التت قلعہ اور شاہی باغ کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Altit Fort & Royal Garden",
+            "about Altit Fort & Royal Garden",
+            "Altit Fort & Royal Garden history",
+            "Altit Fort & Royal Garden ki tareekh",
+            "Altit Fort & Royal Garden kya hai",
+            "tell me about Altit Fort & Royal Garden"
+          ],
+          "answer_en": "Standing on a sheer precipice above the Hunza River, Altit Fort is older than Baltit Fort and features the ancient Shikari watchtower. Restored with UNESCO Asia-Pacific recognition alongside the serene Khabasi Royal Garden, Altit preserves the Shikari Tower, carved wooden rooms, and views across the Karakoram valley.",
+          "answer_ur": "دریائے ہنزہ کے اوپر بلند چٹان پر قائم التت قلعہ بلتت قلعہ سے بھی قدیم اور گلگت بلتستان کی پرانی ترین یادگار ہے۔ یونیسکو ایوارڈ یافتہ بحالی اور خوبصورت خباصی شاہی باغ کے ساتھ التت قلعہ اپنے شکاری ٹاور اور قراقرم کے نظاروں کے لیے مشہور ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "altit-fort__built_in",
+          "place_id": "altit-fort",
+          "intent": "built_in",
+          "question_en": "When was Altit Fort & Royal Garden built?",
+          "question_ur": "التت قلعہ اور شاہی باغ کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Altit Fort & Royal Garden built",
+            "Altit Fort & Royal Garden built year",
+            "Altit Fort & Royal Garden kab bana",
+            "Altit Fort & Royal Garden kab tameer hua",
+            "era of Altit Fort & Royal Garden"
+          ],
+          "answer_en": "Altit Fort & Royal Garden dates to Over 900–1,100 years old (Shikari Tower earliest core) (c. 11th Century Origins / Mountain Heritage).",
+          "answer_ur": "التت قلعہ اور شاہی باغ کی تعمیر Over 900–1,100 years old (Shikari Tower earliest core) (گیارہویں صدی کی بنیاد اور ہنزہ ورثہ) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "altit-fort__builder",
+          "place_id": "altit-fort",
+          "intent": "builder",
+          "question_en": "Who built Altit Fort & Royal Garden?",
+          "question_ur": "التت قلعہ اور شاہی باغ کس نے بنوایا؟",
+          "aliases": [
+            "who built Altit Fort & Royal Garden",
+            "builder of Altit Fort & Royal Garden",
+            "Altit Fort & Royal Garden kis ne banwaya",
+            "who constructed Altit Fort & Royal Garden"
+          ],
+          "answer_en": "Altit Fort & Royal Garden is associated with: Early rulers of Hunza / Balti craftsmen.",
+          "answer_ur": "التت قلعہ اور شاہی باغ کی تعمیر ہنزہ کے قدیم حکمران اور بلتی معمار سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "altit-fort__famous_for",
+          "place_id": "altit-fort",
+          "intent": "famous_for",
+          "question_en": "What is Altit Fort & Royal Garden famous for?",
+          "question_ur": "التت قلعہ اور شاہی باغ کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Altit Fort & Royal Garden famous for",
+            "famous for Altit Fort & Royal Garden",
+            "Altit Fort & Royal Garden kyun mashhoor hai",
+            "highlights of Altit Fort & Royal Garden"
+          ],
+          "answer_en": "Oldest surviving monument in Gilgit-Baltistan, perched dramatically above a sheer cliff over the Hunza River.",
+          "answer_ur": "گلگت بلتستان کی قدیم ترین محفوظ عمارت جو دریائے ہنزہ کے اوپر عمودی چٹان پر کھڑی ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "altit-fort__architecture",
+          "place_id": "altit-fort",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Altit Fort & Royal Garden?",
+          "question_ur": "التت قلعہ اور شاہی باغ کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Altit Fort & Royal Garden architecture",
+            "Altit Fort & Royal Garden style",
+            "Altit Fort & Royal Garden material",
+            "Altit Fort & Royal Garden kis cheez se bana hai"
+          ],
+          "answer_en": "Style: Cliff-edge Himalayan watchtower fort and wooden royal garden. Materials: Dry-stone masonry, cedar timber cribbage, and mud plaster.",
+          "answer_ur": "طرزِ تعمیر: عمودی چٹان پر واقع پہاڑی قلعہ اور شاہی باغ۔ تعمیراتی مواد: پتھر، دیودار کی لکڑی اور مٹی کا پلستر۔",
+          "origin": "generated"
+        },
+        {
+          "id": "altit-fort__timings",
+          "place_id": "altit-fort",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Altit Fort & Royal Garden?",
+          "question_ur": "التت قلعہ اور شاہی باغ کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Altit Fort & Royal Garden timings",
+            "Altit Fort & Royal Garden opening hours",
+            "Altit Fort & Royal Garden kab khulta hai",
+            "when to visit Altit Fort & Royal Garden"
+          ],
+          "answer_en": "Open daily spring through autumn; winter schedule reduced. (Last verified: 2026-12-01)",
+          "answer_ur": "بہار تا خزاں روزانہ کھلا؛ سردیوں میں اوقات محدود ہوتے ہیں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "altit-fort__ticket",
+          "place_id": "altit-fort",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Altit Fort & Royal Garden?",
+          "question_ur": "التت قلعہ اور شاہی باغ کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Altit Fort & Royal Garden ticket",
+            "Altit Fort & Royal Garden ticket price",
+            "Altit Fort & Royal Garden entry fee",
+            "Altit Fort & Royal Garden ka ticket"
+          ],
+          "answer_en": "Ticketed museum including guided tour (local/foreign rates differ; verify at gate). (Last verified: 2026-12-01)",
+          "answer_ur": "گائیڈڈ ٹور سمیت داخلہ ٹکٹ لاگو؛ گیٹ پر نرخ معلوم کریں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "altit-fort__how_to_reach",
+          "place_id": "altit-fort",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Altit Fort & Royal Garden?",
+          "question_ur": "التت قلعہ اور شاہی باغ کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Altit Fort & Royal Garden",
+            "directions to Altit Fort & Royal Garden",
+            "where is Altit Fort & Royal Garden",
+            "Altit Fort & Royal Garden kaise jayen",
+            "Altit Fort & Royal Garden kahan hai"
+          ],
+          "answer_en": "Located in Altit (Hunza), Gilgit-Baltistan. In Altit village, ~3 km east of Karimabad in central Hunza.",
+          "answer_ur": "التت (ہنزہ)، Gilgit-Baltistan میں واقع ہے۔ ہنزہ میں کریم آباد سے تقریباً 3 کلومیٹر مشرق میں التت گاؤں میں واقع۔",
+          "origin": "generated"
+        }
+      ]
+    },
+    {
+      "id": "shigar-fort",
+      "slug": "shigar-fort",
+      "pack_id": "north-balochistan",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Shigar Fort (Fong-Khar)",
+      "name_ur": "شگر قلعہ (فونگ کھر)",
+      "aliases": [
+        "fong khar",
+        "shigar palace",
+        "serena shigar"
+      ],
+      "city_en": "Shigar",
+      "city_ur": "شگر",
+      "province": "Gilgit-Baltistan",
+      "latitude": 35.4258,
+      "longitude": 75.7444,
+      "categories": [
+        "fort",
+        "palace",
+        "mountain-heritage"
+      ],
+      "era_en": "17th Century Amacha Dynasty",
+      "era_ur": "سترہویں صدی کا اماچہ دور",
+      "built_period": "17th century (c. 1634)",
+      "builder_en": "Raja Hassan Khan of the Amacha Dynasty",
+      "builder_ur": "اماچہ خاندان کے راجہ حسن خان",
+      "architecture_style_en": "Balti boulder-perched fort-palace ('Palace on the Rock')",
+      "architecture_style_ur": "چٹان پر تعمیر شدہ بلتی قلعہ و محل (فونگ کھر)",
+      "material_en": "River stone, interlocking cedar timber cribbage, mud plaster, and carved walnut",
+      "material_ur": "دریائی پتھر، دیودار کے شہتیر اور منقش اخروٹ کی لکڑی",
+      "famous_for_en": "17th-century 'Palace on the Rock' restored into a UNESCO-recognized heritage museum and boutique lodge.",
+      "famous_for_ur": "سترہویں صدی کا 'چٹان پر محل' جو اب عالمی ایوارڈ یافتہ ورثہ میوزیم اور ہوٹل ہے۔",
+      "summary_en": "Built atop a massive boulder in Shigar Valley, Shigar Fort ('Fong-Khar') showcases centuries-old Balti royal architecture.",
+      "summary_ur": "وادیِ شگر میں ایک دیو ہیکل چٹان پر بنایا گیا شگر قلعہ (فونگ کھر) بلتی شاہی فنِ تعمیر کا شاہکار ہے۔",
+      "description_en": "Known in Balti as Fong-Khar ('Palace on the Rock'), the 400-year-old fort of the Amacha Rajas was conserved by the Aga Khan Cultural Service into an assembly hall museum, gardens, and heritage hotel.",
+      "description_ur": "بلتی زبان میں 'فونگ کھر' کہلانے والا چار سو سالہ قلعہ آغا خان کلچرل سروس کی بحالی کے بعد میوزیم، باغات اور ورثہ رہائش گاہ بن چکا ہے۔",
+      "facts_en": [
+        "Constructed in the early 17th century on top of an ancient boulder.",
+        "Winner of the 2006 UNESCO Asia-Pacific Heritage Award of Excellence.",
+        "Steps from the 14th-century Amburiq Mosque."
+      ],
+      "facts_ur": [
+        "سترہویں صدی کے اوائل میں ایک عظیم چٹان پر تعمیر ہوا۔",
+        "2006 میں یونیسکو ایشیا پیسیفک تحفظِ ورثہ ایوارڈ حاصل کیا۔",
+        "چودہویں صدی کی امبوریق مسجد سے چند قدم کے فاصلے پر ہے۔"
+      ],
+      "audio_script_en": "Welcome to Shigar Fort (Fong-Khar) in Shigar, Gilgit-Baltistan. Built during 17th century (c. 1634) under Raja Hassan Khan of the Amacha Dynasty, it represents Balti boulder-perched fort-palace ('Palace on the Rock'). Built atop a massive boulder in Shigar Valley, Shigar Fort ('Fong-Khar') showcases centuries-old Balti royal architecture. 17th-century 'Palace on the Rock' restored into a UNESCO-recognized heritage museum and boutique lodge.",
+      "audio_script_ur": "شگر، Gilgit-Baltistan میں واقع شگر قلعہ (فونگ کھر) میں خوش آمدید۔ یہ 17th century (c. 1634) کے دوران اماچہ خاندان کے راجہ حسن خان کے عہد میں تعمیر ہوا اور چٹان پر تعمیر شدہ بلتی قلعہ و محل (فونگ کھر) کا شاہکار ہے۔ وادیِ شگر میں ایک دیو ہیکل چٹان پر بنایا گیا شگر قلعہ (فونگ کھر) بلتی شاہی فنِ تعمیر کا شاہکار ہے۔ سترہویں صدی کا 'چٹان پر محل' جو اب عالمی ایوارڈ یافتہ ورثہ میوزیم اور ہوٹل ہے۔",
+      "timings_en": "Daytime museum/garden visits open daily.",
+      "timings_ur": "میوزیم اور باغات روزانہ دن کے اوقات میں کھلے رہتے ہیں۔",
+      "ticket_en": "Museum tour ticket for non-staying visitors; verify at reception.",
+      "ticket_ur": "سیاحوں کے لیے میوزیم ٹکٹ استقبالیہ پر دستیاب ہے؛ نرخ معلوم کریں۔",
+      "how_to_reach_en": "In Shigar town, ~32 km north of Skardu along the Shigar River.",
+      "how_to_reach_ur": "سکردو سے دریائے شگر کے کنارے تقریباً 32 کلومیٹر شمال میں شگر میں واقع۔",
+      "visiting_notes_en": "Timings: Daytime museum/garden visits open daily. | Ticket: Museum tour ticket for non-staying visitors; verify at reception. | How to reach: In Shigar town, ~32 km north of Skardu along the Shigar River.",
+      "visiting_notes_ur": "اوقات: میوزیم اور باغات روزانہ دن کے اوقات میں کھلے رہتے ہیں۔ | ٹکٹ: سیاحوں کے لیے میوزیم ٹکٹ استقبالیہ پر دستیاب ہے؛ نرخ معلوم کریں۔ | رسائی: سکردو سے دریائے شگر کے کنارے تقریباً 32 کلومیٹر شمال میں شگر میں واقع۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "fort",
+          "caption_en": "Architectural plate of Shigar Fort (Fong-Khar)",
+          "caption_ur": "شگر قلعہ (فونگ کھر) کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "shigar-fort__history",
+          "place_id": "shigar-fort",
+          "intent": "history",
+          "question_en": "Tell me about the history of Shigar Fort (Fong-Khar).",
+          "question_ur": "شگر قلعہ (فونگ کھر) کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Shigar Fort",
+            "about Shigar Fort",
+            "Shigar Fort history",
+            "Shigar Fort ki tareekh",
+            "Shigar Fort kya hai",
+            "tell me about Shigar Fort"
+          ],
+          "answer_en": "Built atop a massive boulder in Shigar Valley, Shigar Fort ('Fong-Khar') showcases centuries-old Balti royal architecture. Known in Balti as Fong-Khar ('Palace on the Rock'), the 400-year-old fort of the Amacha Rajas was conserved by the Aga Khan Cultural Service into an assembly hall museum, gardens, and heritage hotel.",
+          "answer_ur": "وادیِ شگر میں ایک دیو ہیکل چٹان پر بنایا گیا شگر قلعہ (فونگ کھر) بلتی شاہی فنِ تعمیر کا شاہکار ہے۔ بلتی زبان میں 'فونگ کھر' کہلانے والا چار سو سالہ قلعہ آغا خان کلچرل سروس کی بحالی کے بعد میوزیم، باغات اور ورثہ رہائش گاہ بن چکا ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "shigar-fort__built_in",
+          "place_id": "shigar-fort",
+          "intent": "built_in",
+          "question_en": "When was Shigar Fort (Fong-Khar) built?",
+          "question_ur": "شگر قلعہ (فونگ کھر) کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Shigar Fort built",
+            "Shigar Fort built year",
+            "Shigar Fort kab bana",
+            "Shigar Fort kab tameer hua",
+            "era of Shigar Fort"
+          ],
+          "answer_en": "Shigar Fort (Fong-Khar) dates to 17th century (c. 1634) (17th Century Amacha Dynasty).",
+          "answer_ur": "شگر قلعہ (فونگ کھر) کی تعمیر 17th century (c. 1634) (سترہویں صدی کا اماچہ دور) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "shigar-fort__builder",
+          "place_id": "shigar-fort",
+          "intent": "builder",
+          "question_en": "Who built Shigar Fort (Fong-Khar)?",
+          "question_ur": "شگر قلعہ (فونگ کھر) کس نے بنوایا؟",
+          "aliases": [
+            "who built Shigar Fort",
+            "builder of Shigar Fort",
+            "Shigar Fort kis ne banwaya",
+            "who constructed Shigar Fort"
+          ],
+          "answer_en": "Shigar Fort (Fong-Khar) is associated with: Raja Hassan Khan of the Amacha Dynasty.",
+          "answer_ur": "شگر قلعہ (فونگ کھر) کی تعمیر اماچہ خاندان کے راجہ حسن خان سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "shigar-fort__famous_for",
+          "place_id": "shigar-fort",
+          "intent": "famous_for",
+          "question_en": "What is Shigar Fort (Fong-Khar) famous for?",
+          "question_ur": "شگر قلعہ (فونگ کھر) کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Shigar Fort famous for",
+            "famous for Shigar Fort",
+            "Shigar Fort kyun mashhoor hai",
+            "highlights of Shigar Fort"
+          ],
+          "answer_en": "17th-century 'Palace on the Rock' restored into a UNESCO-recognized heritage museum and boutique lodge.",
+          "answer_ur": "سترہویں صدی کا 'چٹان پر محل' جو اب عالمی ایوارڈ یافتہ ورثہ میوزیم اور ہوٹل ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "shigar-fort__architecture",
+          "place_id": "shigar-fort",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Shigar Fort (Fong-Khar)?",
+          "question_ur": "شگر قلعہ (فونگ کھر) کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Shigar Fort architecture",
+            "Shigar Fort style",
+            "Shigar Fort material",
+            "Shigar Fort kis cheez se bana hai"
+          ],
+          "answer_en": "Style: Balti boulder-perched fort-palace ('Palace on the Rock'). Materials: River stone, interlocking cedar timber cribbage, mud plaster, and carved walnut.",
+          "answer_ur": "طرزِ تعمیر: چٹان پر تعمیر شدہ بلتی قلعہ و محل (فونگ کھر)۔ تعمیراتی مواد: دریائی پتھر، دیودار کے شہتیر اور منقش اخروٹ کی لکڑی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "shigar-fort__timings",
+          "place_id": "shigar-fort",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Shigar Fort (Fong-Khar)?",
+          "question_ur": "شگر قلعہ (فونگ کھر) کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Shigar Fort timings",
+            "Shigar Fort opening hours",
+            "Shigar Fort kab khulta hai",
+            "when to visit Shigar Fort"
+          ],
+          "answer_en": "Daytime museum/garden visits open daily. (Last verified: 2026-12-01)",
+          "answer_ur": "میوزیم اور باغات روزانہ دن کے اوقات میں کھلے رہتے ہیں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "shigar-fort__ticket",
+          "place_id": "shigar-fort",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Shigar Fort (Fong-Khar)?",
+          "question_ur": "شگر قلعہ (فونگ کھر) کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Shigar Fort ticket",
+            "Shigar Fort ticket price",
+            "Shigar Fort entry fee",
+            "Shigar Fort ka ticket"
+          ],
+          "answer_en": "Museum tour ticket for non-staying visitors; verify at reception. (Last verified: 2026-12-01)",
+          "answer_ur": "سیاحوں کے لیے میوزیم ٹکٹ استقبالیہ پر دستیاب ہے؛ نرخ معلوم کریں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "shigar-fort__how_to_reach",
+          "place_id": "shigar-fort",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Shigar Fort (Fong-Khar)?",
+          "question_ur": "شگر قلعہ (فونگ کھر) کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Shigar Fort",
+            "directions to Shigar Fort",
+            "where is Shigar Fort",
+            "Shigar Fort kaise jayen",
+            "Shigar Fort kahan hai"
+          ],
+          "answer_en": "Located in Shigar, Gilgit-Baltistan. In Shigar town, ~32 km north of Skardu along the Shigar River.",
+          "answer_ur": "شگر، Gilgit-Baltistan میں واقع ہے۔ سکردو سے دریائے شگر کے کنارے تقریباً 32 کلومیٹر شمال میں شگر میں واقع۔",
+          "origin": "generated"
+        }
+      ]
+    }
+  ]
+}

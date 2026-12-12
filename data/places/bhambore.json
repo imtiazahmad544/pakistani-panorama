@@ -1,0 +1,79 @@
+{
+  "id": "bhambore",
+  "slug": "bhambore",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Bhambore Archaeological Site",
+  "name_ur": "بھنبھور کے آثار",
+  "aliases": [
+    "banbhore",
+    "debal",
+    "bhambhor"
+  ],
+  "city_en": "Thatta",
+  "city_ur": "ٹھٹھہ",
+  "province": "Sindh",
+  "latitude": 24.7525,
+  "longitude": 67.5214,
+  "categories": [
+    "archaeology",
+    "port-city"
+  ],
+  "era_en": "Scytho-Parthian, Hindu-Buddhist & Early Islamic (1st century BCE – 13th century CE)",
+  "era_ur": "قدیم و ابتدائی اسلامی دور",
+  "built_period": "1st century BCE – 13th century CE",
+  "builder_en": "Successive port-city rulers (often identified with ancient Debal)",
+  "builder_ur": "قدیم بندرگاہی شہر کے مختلف حکمران (ممکنہ طور پر قدیم دیبل)",
+  "architecture_style_en": "Fortified coastal port city with South Asia's earliest dated mosque remains",
+  "architecture_style_ur": "فصیل بند ساحلی شہر اور ابتدائی اسلامی مسجد کے آثار",
+  "material_en": "Semi-dressed sandstone blocks, mud brick, and coral stone",
+  "material_ur": "تراشیدہ پتھر اور کچی اینٹیں",
+  "famous_for_en": "Excavated ruins of an ancient Indus delta port containing remains of an early 8th-century mosque.",
+  "famous_for_ur": "قدیم بندرگاہ دیبل سے منسوب شہر اور برصغیر کی ابتدائی ترین مسجد کے آثار۔",
+  "summary_en": "Overlooking Gharo Creek between Karachi and Thatta, Bhambore preserves layers from the 1st century BCE through the early Islamic era.",
+  "summary_ur": "کراچی اور ٹھٹھہ کے درمیان گھارو کریک پر واقع بھنبھور پہلی صدی قبل مسیح سے ابتدائی اسلامی دور تک کا بندرگاہی شہر ہے۔",
+  "description_en": "Archaeologists uncovered fortified bastions, a Hindu temple, pottery workshops, and a courtyard mosque with Kufic inscriptions dating back to 727 CE, widely associated with the historic port of Debal.",
+  "description_ur": "کھدائی میں یہاں قلعہ بند شہر، مندر اور 727 عیسوی کے کوفی کتبوں والی ایک قدیم مسجد کے آثار ملے ہیں جسے اکثر تاریخی دیبل سے جوڑا جاتا ہے۔",
+  "facts_en": [
+    "Contains remains of a mosque dated by Kufic inscription to 109 AH (727 CE).",
+    "Linked in local folklore to the classic Sindhi legend of Sassi and Punnu.",
+    "Adjacent Bhambore Museum displays coins, pottery, and inscriptions."
+  ],
+  "facts_ur": [
+    "یہاں 109 ہجری (727 عیسوی) کے کوفی کتبوں والی مسجد کے آثار موجود ہیں۔",
+    "سندھ کی لوک داستان سسی پنوں سے بھی یہ شہر منسوب ہے۔",
+    "بھنبھور میوزیم میں قدیم سکے، برتن اور کتبے محفوظ ہیں۔"
+  ],
+  "audio_script_en": "Welcome to Bhambore Archaeological Site in Thatta, Sindh. Built during 1st century BCE – 13th century CE under Successive port-city rulers (often identified with ancient Debal), it represents Fortified coastal port city with South Asia's earliest dated mosque remains. Overlooking Gharo Creek between Karachi and Thatta, Bhambore preserves layers from the 1st century BCE through the early Islamic era. Excavated ruins of an ancient Indus delta port containing remains of an early 8th-century mosque.",
+  "audio_script_ur": "ٹھٹھہ، Sindh میں واقع بھنبھور کے آثار میں خوش آمدید۔ یہ 1st century BCE – 13th century CE کے دوران قدیم بندرگاہی شہر کے مختلف حکمران (ممکنہ طور پر قدیم دیبل) کے عہد میں تعمیر ہوا اور فصیل بند ساحلی شہر اور ابتدائی اسلامی مسجد کے آثار کا شاہکار ہے۔ کراچی اور ٹھٹھہ کے درمیان گھارو کریک پر واقع بھنبھور پہلی صدی قبل مسیح سے ابتدائی اسلامی دور تک کا بندرگاہی شہر ہے۔ قدیم بندرگاہ دیبل سے منسوب شہر اور برصغیر کی ابتدائی ترین مسجد کے آثار۔",
+  "timings_en": "Open daily during daytime; verify museum off-days locally.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا؛ میوزیم کی تعطیل مقامی طور پر معلوم کریں۔",
+  "ticket_en": "Nominal heritage ticket; verify at site.",
+  "ticket_ur": "معمولی داخلہ ٹکٹ؛ موقع پر معلوم کریں۔",
+  "how_to_reach_en": "About 64 km east of Karachi off the National Highway (N-5) near Gharo.",
+  "how_to_reach_ur": "گھارو کے قریب نیشنل ہائی وے این فائیو سے کراچی کے مشرق میں تقریباً 64 کلومیٹر۔",
+  "visiting_notes_en": "Timings: Open daily during daytime; verify museum off-days locally. | Ticket: Nominal heritage ticket; verify at site. | How to reach: About 64 km east of Karachi off the National Highway (N-5) near Gharo.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا؛ میوزیم کی تعطیل مقامی طور پر معلوم کریں۔ | ٹکٹ: معمولی داخلہ ٹکٹ؛ موقع پر معلوم کریں۔ | رسائی: گھارو کے قریب نیشنل ہائی وے این فائیو سے کراچی کے مشرق میں تقریباً 64 کلومیٹر۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "archaeology",
+      "caption_en": "Architectural plate of Bhambore Archaeological Site",
+      "caption_ur": "بھنبھور کے آثار کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

@@ -1,0 +1,80 @@
+{
+  "id": "pakka-qila-hyderabad",
+  "slug": "pakka-qila-hyderabad",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Pakka Qila (Hyderabad Fort)",
+  "name_ur": "پکا قلعہ حیدرآباد",
+  "aliases": [
+    "hyderabad fort",
+    "pacco qillo",
+    "nerunkot"
+  ],
+  "city_en": "Hyderabad",
+  "city_ur": "حیدرآباد",
+  "province": "Sindh",
+  "latitude": 25.3833,
+  "longitude": 68.3736,
+  "categories": [
+    "fort",
+    "kalhora",
+    "talpur"
+  ],
+  "era_en": "Kalhora & Talpur Eras",
+  "era_ur": "کلہوڑا اور تالپور ادوار",
+  "built_period": "1768",
+  "builder_en": "Mian Ghulam Shah Kalhoro",
+  "builder_ur": "میاں غلام شاہ کلہوڑو",
+  "architecture_style_en": "Hilltop burnt-brick citadel of Hyderabad",
+  "architecture_style_ur": "گنجو ٹکر کی پہاڑی پر پکی اینٹوں کا قلعہ",
+  "material_en": "Burnt brick battlements over limestone ridge",
+  "material_ur": "چونا پتھر کی چٹان پر پختہ اینٹوں کی فصیل",
+  "famous_for_en": "Founding citadel of modern Hyderabad city built by Mian Ghulam Shah Kalhoro in 1768.",
+  "famous_for_ur": "1768 میں حیدرآباد شہر کی بنیاد رکھنے والا میاں غلام شاہ کلہوڑو کا قلعہ۔",
+  "summary_en": "Built in 1768 atop the Ganjo Takar ridge, Pakka Qila gave birth to the historic city of Hyderabad, Sindh.",
+  "summary_ur": "1768 میں گنجو ٹکر کی پہاڑی پر بننے والا پکا قلعہ سندھ کے شہر حیدرآباد کا نقطہ آغاز تھا۔",
+  "description_en": "Replacing earlier earthen forts with 'pakka' (burnt brick) ramparts, the fort served as the capital stronghold of both the Kalhora and Talpur dynasties.",
+  "description_ur": "پکی اینٹوں سے تعمیر ہونے کی وجہ سے 'پکا قلعہ' کہلایا اور کلہوڑا و تالپور دونوں خاندانوں کا دارالحکومت رہا۔",
+  "facts_en": [
+    "Constructed in 1768 by Mian Ghulam Shah Kalhoro near ancient Nerunkot.",
+    "Retains its grand arched main gateway and stretches of historic brick bastion.",
+    "Preserves the Miran-jo-Haram residential quarter inside."
+  ],
+  "facts_ur": [
+    "1768 میں قدیم نیرون کوٹ کی جگہ تعمیر کیا گیا۔",
+    "مرکزی محرابی دروازہ اور تاریخی فصیل کے حصے آج بھی موجود ہیں۔",
+    "کلہوڑا اور تالپور عہدِ حکومت کا مرکز رہا۔"
+  ],
+  "audio_script_en": "Welcome to Pakka Qila (Hyderabad Fort) in Hyderabad, Sindh. Built during 1768 under Mian Ghulam Shah Kalhoro, it represents Hilltop burnt-brick citadel of Hyderabad. Built in 1768 atop the Ganjo Takar ridge, Pakka Qila gave birth to the historic city of Hyderabad, Sindh. Founding citadel of modern Hyderabad city built by Mian Ghulam Shah Kalhoro in 1768.",
+  "audio_script_ur": "حیدرآباد، Sindh میں واقع پکا قلعہ حیدرآباد میں خوش آمدید۔ یہ 1768 کے دوران میاں غلام شاہ کلہوڑو کے عہد میں تعمیر ہوا اور گنجو ٹکر کی پہاڑی پر پکی اینٹوں کا قلعہ کا شاہکار ہے۔ 1768 میں گنجو ٹکر کی پہاڑی پر بننے والا پکا قلعہ سندھ کے شہر حیدرآباد کا نقطہ آغاز تھا۔ 1768 میں حیدرآباد شہر کی بنیاد رکھنے والا میاں غلام شاہ کلہوڑو کا قلعہ۔",
+  "timings_en": "Open neighbourhood/monument during daytime.",
+  "timings_ur": "دن کے اوقات میں مشاہدے کے لیے کھلا۔",
+  "ticket_en": "No ticket required for outer gate/fort area.",
+  "ticket_ur": "کوئی ٹکٹ درکار نہیں۔",
+  "how_to_reach_en": "At Shahi Bazaar / Qila Road in old Hyderabad city.",
+  "how_to_reach_ur": "پرانے حیدرآباد میں شاہی بازار کے قریب قلعہ روڈ پر واقع۔",
+  "visiting_notes_en": "Timings: Open neighbourhood/monument during daytime. | Ticket: No ticket required for outer gate/fort area. | How to reach: At Shahi Bazaar / Qila Road in old Hyderabad city.",
+  "visiting_notes_ur": "اوقات: دن کے اوقات میں مشاہدے کے لیے کھلا۔ | ٹکٹ: کوئی ٹکٹ درکار نہیں۔ | رسائی: پرانے حیدرآباد میں شاہی بازار کے قریب قلعہ روڈ پر واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Pakka Qila (Hyderabad Fort)",
+      "caption_ur": "پکا قلعہ حیدرآباد کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

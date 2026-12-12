@@ -1,0 +1,33 @@
+# Environments & secrets
+.env
+backend/.env
+app/.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Databases & local state
+*.db
+*.sqlite
+*.sqlite3
+
+# Flet / Flutter / Android build artifacts
+build/
+dist/
+app/build/
+app/storage/
+.flet/
+
+# IDE
+.vscode/
+.idea/
+*.swp

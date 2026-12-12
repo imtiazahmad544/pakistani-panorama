@@ -1,0 +1,78 @@
+{
+  "id": "shahi-eidgah-multan",
+  "slug": "shahi-eidgah-multan",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Shahi Eidgah Mosque Multan",
+  "name_ur": "شاہی عیدگاہ مسجد ملتان",
+  "aliases": [
+    "eidgah multan",
+    "abdul samad khan mosque"
+  ],
+  "city_en": "Multan",
+  "city_ur": "ملتان",
+  "province": "Punjab",
+  "latitude": 30.2072,
+  "longitude": 71.4822,
+  "categories": [
+    "mosque",
+    "mughal"
+  ],
+  "era_en": "Late Mughal Era",
+  "era_ur": "عہدِ مغلیہ متاخر",
+  "built_period": "1735",
+  "builder_en": "Nawab Abdul Samad Khan (Governor of Multan)",
+  "builder_ur": "نواب عبدالصمد خان (گورنر ملتان)",
+  "architecture_style_en": "Seven-bay Mughal congregational Eidgah mosque",
+  "architecture_style_ur": "سات محرابی گنبدوں والی مغل عیدگاہ مسجد",
+  "material_en": "Brickwork, lime plaster, and Multani blue glazed kashi tiles",
+  "material_ur": "اینٹیں اور ملتانی نیلی کاشی کاری",
+  "famous_for_en": "1735 Mughal Eidgah adorned with three tall and four smaller domes and Multani ceramic mosaics.",
+  "famous_for_ur": "1735 کی تاریخی مغل عیدگاہ جو سات گنبدوں اور ملتانی کاشی کاری کے لیے معروف ہے۔",
+  "summary_en": "Built in 1735 by Governor Nawab Abdul Samad Khan, Shahi Eidgah is one of Multan's grandest late Mughal mosques.",
+  "summary_ur": "1735 میں گورنر نواب عبدالصمد خان کی تعمیر کردہ شاہی عیدگاہ ملتان کی عظیم مغل مساجد میں شامل ہے۔",
+  "description_en": "Covering a spacious prayer courtyard east of Multan Fort, the seven-bay prayer hall blends traditional Mughal bulbous domes with Multan's bright blue tilework.",
+  "description_ur": "قلعہ ملتان کے مشرق میں واقع اس کشادہ مسجد کے سات گنبد اور نیلی ٹائلوں والی محرابیں قابلِ دید ہیں۔",
+  "facts_en": [
+    "Constructed in 1735 during Mughal Emperor Muhammad Shah's reign.",
+    "Retains seven domes and vibrant restored Multani tile panels.",
+    "Served historically as Multan's grand Eid congregation ground."
+  ],
+  "facts_ur": [
+    "1735 میں مغل بادشاہ محمد شاہ کے عہد میں تعمیر ہوئی۔",
+    "سات گنبد اور بحال شدہ ملتانی کاشی ٹائلیں نمایاں ہیں۔",
+    "ملتان کی تاریخی مرکزی عیدگاہ رہی ہے۔"
+  ],
+  "audio_script_en": "Welcome to Shahi Eidgah Mosque Multan in Multan, Punjab. Built during 1735 under Nawab Abdul Samad Khan (Governor of Multan), it represents Seven-bay Mughal congregational Eidgah mosque. Built in 1735 by Governor Nawab Abdul Samad Khan, Shahi Eidgah is one of Multan's grandest late Mughal mosques. 1735 Mughal Eidgah adorned with three tall and four smaller domes and Multani ceramic mosaics.",
+  "audio_script_ur": "ملتان، Punjab میں واقع شاہی عیدگاہ مسجد ملتان میں خوش آمدید۔ یہ 1735 کے دوران نواب عبدالصمد خان (گورنر ملتان) کے عہد میں تعمیر ہوا اور سات محرابی گنبدوں والی مغل عیدگاہ مسجد کا شاہکار ہے۔ 1735 میں گورنر نواب عبدالصمد خان کی تعمیر کردہ شاہی عیدگاہ ملتان کی عظیم مغل مساجد میں شامل ہے۔ 1735 کی تاریخی مغل عیدگاہ جو سات گنبدوں اور ملتانی کاشی کاری کے لیے معروف ہے۔",
+  "timings_en": "Open daily around prayer times.",
+  "timings_ur": "نماز کے اوقات میں روزانہ کھلی رہتی ہے۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "On Khanewal Road northeast of Qasim Bagh in Multan.",
+  "how_to_reach_ur": "ملتان میں خانیوال روڈ پر قاسم باغ کے شمال مشرق میں واقع۔",
+  "visiting_notes_en": "Timings: Open daily around prayer times. | Ticket: Free entry. | How to reach: On Khanewal Road northeast of Qasim Bagh in Multan.",
+  "visiting_notes_ur": "اوقات: نماز کے اوقات میں روزانہ کھلی رہتی ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: ملتان میں خانیوال روڈ پر قاسم باغ کے شمال مشرق میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "mosque",
+      "caption_en": "Architectural plate of Shahi Eidgah Mosque Multan",
+      "caption_ur": "شاہی عیدگاہ مسجد ملتان کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

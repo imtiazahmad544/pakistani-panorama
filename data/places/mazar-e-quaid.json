@@ -1,0 +1,78 @@
+{
+  "id": "mazar-e-quaid",
+  "slug": "mazar-e-quaid",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Mazar-e-Quaid (Jinnah Mausoleum)",
+  "name_ur": "مزارِ قائد",
+  "aliases": [
+    "jinnah mausoleum",
+    "quaid tomb karachi"
+  ],
+  "city_en": "Karachi",
+  "city_ur": "کراچی",
+  "province": "Sindh",
+  "latitude": 24.8754,
+  "longitude": 67.041,
+  "categories": [
+    "tomb",
+    "modern-heritage"
+  ],
+  "era_en": "Modern Heritage",
+  "era_ur": "جدید قومی ورثہ",
+  "built_period": "1960–1970",
+  "builder_en": "Designed by architect Yahya Merchant",
+  "builder_ur": "معمار یحییٰ مرچنٹ کا ڈیزائن کردہ",
+  "architecture_style_en": "Modernist white-marble Samanid-inspired domed mausoleum",
+  "architecture_style_ur": "سفید سنگِ مرمر کا جدید گنبد نما مقبرہ",
+  "material_en": "White marble over reinforced concrete, copper grilles, and crystal chandelier",
+  "material_ur": "سفید سنگِ مرمر، تانبے کی جالیاں اور بلوری فانوس",
+  "famous_for_en": "Resting place of Pakistan's founder Quaid-e-Azam Muhammad Ali Jinnah and an enduring symbol of Karachi.",
+  "famous_for_ur": "بانیِ پاکستان قائداعظم محمد علی جناح کی آخری آرام گاہ اور کراچی کی علامت۔",
+  "summary_en": "Rising on an elevated terrace in central Karachi, Mazar-e-Quaid honours the founder of Pakistan, Muhammad Ali Jinnah.",
+  "summary_ur": "کراچی کے قلب میں بلند چبوترے پر قائم مزارِ قائد بانیِ پاکستان محمد علی جناح کی قومی یادگار ہے۔",
+  "description_en": "Designed by Mumbai-based architect Yahya Merchant, the square white marble chamber with pointed Moorish arches and a curved dome sits amid terraced gardens, fountains, and an adjacent museum of Jinnah's personal belongings.",
+  "description_ur": "سفید سنگِ مرمر کے اس مربع مقبرے میں خوبصورت محرابیں، گنبد، فواروں والا باغ اور قائداعظم کے تبرکات کا میوزیم شامل ہے۔",
+  "facts_en": [
+    "Completed in 1970; also houses the graves of Fatima Jinnah, Liaquat Ali Khan, and Sardar Abdur Rab Nishtar.",
+    "Features a massive four-tiered crystal chandelier gifted by China.",
+    "Set in a 61-acre landscaped park in central Karachi."
+  ],
+  "facts_ur": [
+    "1970 میں مکمل ہوا؛ یہاں مادرِ ملت فاطمہ جناح اور لیاقت علی خان بھی مدفون ہیں۔",
+    "اندر چین کی طرف سے تحفے میں دیا گیا شاندار فانوس آویزاں ہے۔",
+    "یہ مزار 61 ایکڑ کے خوبصورت پارک میں قائم ہے۔"
+  ],
+  "audio_script_en": "Welcome to Mazar-e-Quaid (Jinnah Mausoleum) in Karachi, Sindh. Built during 1960–1970 under Designed by architect Yahya Merchant, it represents Modernist white-marble Samanid-inspired domed mausoleum. Rising on an elevated terrace in central Karachi, Mazar-e-Quaid honours the founder of Pakistan, Muhammad Ali Jinnah. Resting place of Pakistan's founder Quaid-e-Azam Muhammad Ali Jinnah and an enduring symbol of Karachi.",
+  "audio_script_ur": "کراچی، Sindh میں واقع مزارِ قائد میں خوش آمدید۔ یہ 1960–1970 کے دوران معمار یحییٰ مرچنٹ کا ڈیزائن کردہ کے عہد میں تعمیر ہوا اور سفید سنگِ مرمر کا جدید گنبد نما مقبرہ کا شاہکار ہے۔ کراچی کے قلب میں بلند چبوترے پر قائم مزارِ قائد بانیِ پاکستان محمد علی جناح کی قومی یادگار ہے۔ بانیِ پاکستان قائداعظم محمد علی جناح کی آخری آرام گاہ اور کراچی کی علامت۔",
+  "timings_en": "Open daily; verify afternoon/evening closing hours locally.",
+  "timings_ur": "روزانہ کھلا رہتا ہے؛ بند ہونے کے اوقات مقامی طور پر معلوم کریں۔",
+  "ticket_en": "Nominal gate ticket; verify at counter.",
+  "ticket_ur": "معمولی داخلی ٹکٹ؛ کاؤنٹر پر معلوم کریں۔",
+  "how_to_reach_en": "At M.A. Jinnah Road / Jamshed Quarter, central Karachi; served by Green Line BRT (Numaish).",
+  "how_to_reach_ur": "وسطی کراچی میں ایم اے جناح روڈ پر واقع؛ گرین لائن بی آر ٹی نمائش اسٹیشن کے قریب۔",
+  "visiting_notes_en": "Timings: Open daily; verify afternoon/evening closing hours locally. | Ticket: Nominal gate ticket; verify at counter. | How to reach: At M.A. Jinnah Road / Jamshed Quarter, central Karachi; served by Green Line BRT (Numaish).",
+  "visiting_notes_ur": "اوقات: روزانہ کھلا رہتا ہے؛ بند ہونے کے اوقات مقامی طور پر معلوم کریں۔ | ٹکٹ: معمولی داخلی ٹکٹ؛ کاؤنٹر پر معلوم کریں۔ | رسائی: وسطی کراچی میں ایم اے جناح روڈ پر واقع؛ گرین لائن بی آر ٹی نمائش اسٹیشن کے قریب۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Mazar-e-Quaid (Jinnah Mausoleum)",
+      "caption_ur": "مزارِ قائد کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

@@ -1,0 +1,80 @@
+{
+  "id": "shrine-of-data-ganj-bakhsh",
+  "slug": "shrine-of-data-ganj-bakhsh",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Data Darbar (Shrine of Hazrat Ali Hujwiri)",
+  "name_ur": "داتا دربار (مزار حضرت علی ہجویری)",
+  "aliases": [
+    "data darbar lahore",
+    "ali hujwiri",
+    "kashf al mahjub"
+  ],
+  "city_en": "Lahore",
+  "city_ur": "لاہور",
+  "province": "Punjab",
+  "latitude": 31.5764,
+  "longitude": 74.3044,
+  "categories": [
+    "tomb",
+    "sufi",
+    "mosque"
+  ],
+  "era_en": "11th Century Ghaznavid Origins / Modern Complex",
+  "era_ur": "گیارہویں صدی کی روحانی بنیاد",
+  "built_period": "11th century shrine; 1978–1999 grand marble complex",
+  "builder_en": "Ghaznavid & later Muslim rulers; modern complex by Government of Punjab",
+  "builder_ur": "غزنوی دور کی بنیاد اور جدید سفید سنگِ مرمر کا کمپلیکس",
+  "architecture_style_en": "Grand white-marble shrine and mosque courtyard",
+  "architecture_style_ur": "وسیع سفید سنگِ مرمر کا مزار اور جامع مسجد",
+  "material_en": "White marble, gilded dome, and calligraphic marble screens",
+  "material_ur": "سفید سنگِ مرمر، سنہری گنبد اور خطاطی",
+  "famous_for_en": "Resting place of 11th-century Sufi scholar Hazrat Ali al-Hujwiri, author of Kashf al-Mahjub.",
+  "famous_for_ur": "کشف المحجوب کے مصنف گیارہویں صدی کے عظیم صوفی بزرگ حضرت داتا گنج بخش علی ہجویری کا مزار۔",
+  "summary_en": "Located outside Bhati Gate in Lahore, Data Darbar honours Hazrat Ali al-Hujwiri, whose 11th-century treatise Kashf al-Mahjub shaped South Asian Sufism.",
+  "summary_ur": "لاہور کے بھاٹی گیٹ کے باہر واقع داتا دربار گیارہویں صدی کے عظیم عالم و صوفی حضرت علی ہجویری کی آخری آرام گاہ ہے۔",
+  "description_en": "Drawing devotees round the clock, the sprawling marble complex encompasses the historic shrine sanctuary, a monumental prayer hall, library, and continuous langar kitchen.",
+  "description_ur": "یہاں چوبیس گھنٹے زائرین کی آمد رہتی ہے؛ وسیع سفید مسجد، لائبریری اور لنگر خانہ کمپلیکس کا حصہ ہیں۔",
+  "facts_en": [
+    "Hazrat Ali al-Hujwiri arrived in Lahore in the 11th century and authored Kashf al-Mahjub.",
+    "One of the largest and most visited Sufi complexes in South Asia.",
+    "Situated just west of Bhati Gate on Lower Mall."
+  ],
+  "facts_ur": [
+    "حضرت علی ہجویری گیارہویں صدی میں لاہور تشریف لائے اور کشف المحجوب تصنیف کی۔",
+    "جنوبی ایشیا کے سب سے بڑے صوفی مراکز میں شمار ہوتا ہے۔",
+    "بھاٹی گیٹ کے قریب لوئر مال پر واقع ہے۔"
+  ],
+  "audio_script_en": "Welcome to Data Darbar (Shrine of Hazrat Ali Hujwiri) in Lahore, Punjab. Built during 11th century shrine; 1978–1999 grand marble complex under Ghaznavid & later Muslim rulers; modern complex by Government of Punjab, it represents Grand white-marble shrine and mosque courtyard. Located outside Bhati Gate in Lahore, Data Darbar honours Hazrat Ali al-Hujwiri, whose 11th-century treatise Kashf al-Mahjub shaped South Asian Sufism. Resting place of 11th-century Sufi scholar Hazrat Ali al-Hujwiri, author of Kashf al-Mahjub.",
+  "audio_script_ur": "لاہور، Punjab میں واقع داتا دربار (مزار حضرت علی ہجویری) میں خوش آمدید۔ یہ 11th century shrine; 1978–1999 grand marble complex کے دوران غزنوی دور کی بنیاد اور جدید سفید سنگِ مرمر کا کمپلیکس کے عہد میں تعمیر ہوا اور وسیع سفید سنگِ مرمر کا مزار اور جامع مسجد کا شاہکار ہے۔ لاہور کے بھاٹی گیٹ کے باہر واقع داتا دربار گیارہویں صدی کے عظیم عالم و صوفی حضرت علی ہجویری کی آخری آرام گاہ ہے۔ کشف المحجوب کے مصنف گیارہویں صدی کے عظیم صوفی بزرگ حضرت داتا گنج بخش علی ہجویری کا مزار۔",
+  "timings_en": "Open 24 hours; separate prayer/visiting arrangements apply.",
+  "timings_ur": "چوبیس گھنٹے کھلا رہتا ہے؛ زیارت کے باوقار قواعد لاگو ہیں۔",
+  "ticket_en": "Free entry.",
+  "ticket_ur": "داخلہ مفت ہے۔",
+  "how_to_reach_en": "On Lower Mall / Circular Road near Bhati Gate, Lahore (Metrobus Bhati Chowk).",
+  "how_to_reach_ur": "بھاٹی گیٹ کے قریب لوئر مال لاہور پر واقع (میٹرو بس بھاٹی چوک اسٹیشن)۔",
+  "visiting_notes_en": "Timings: Open 24 hours; separate prayer/visiting arrangements apply. | Ticket: Free entry. | How to reach: On Lower Mall / Circular Road near Bhati Gate, Lahore (Metrobus Bhati Chowk).",
+  "visiting_notes_ur": "اوقات: چوبیس گھنٹے کھلا رہتا ہے؛ زیارت کے باوقار قواعد لاگو ہیں۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: بھاٹی گیٹ کے قریب لوئر مال لاہور پر واقع (میٹرو بس بھاٹی چوک اسٹیشن)۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "tomb",
+      "caption_en": "Architectural plate of Data Darbar (Shrine of Hazrat Ali Hujwiri)",
+      "caption_ur": "داتا دربار (مزار حضرت علی ہجویری) کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

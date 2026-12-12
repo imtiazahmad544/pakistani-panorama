@@ -1,0 +1,657 @@
+{
+  "pack": {
+    "id": "kp-gandhara",
+    "title_en": "Khyber Pakhtunkhwa & Gandhara",
+    "title_ur": "خیبر پختونخوا اور گندھارا پیک",
+    "description_en": "Iconic Peshawar monuments, Swat Buddhist sites, and frontier forts.",
+    "description_ur": "پشاور کی یادگاریں، سوات کے بدھ مت آثار اور سرحدی قلعے۔",
+    "province": "Khyber Pakhtunkhwa",
+    "version": 1,
+    "place_ids": [
+      "mahabat-khan-mosque",
+      "bala-hisar-fort",
+      "butkara-stupa"
+    ],
+    "size_bytes": 35882,
+    "sha256": "933a99b409ad0e08f9dba9c75fd61b95dbc6efd255bcadce975dfba5920842ce"
+  },
+  "places": [
+    {
+      "id": "mahabat-khan-mosque",
+      "slug": "mahabat-khan-mosque",
+      "pack_id": "kp-gandhara",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Mahabat Khan Mosque",
+      "name_ur": "مسجد مہابت خان",
+      "aliases": [
+        "mohabbat khan masjid",
+        "mahabat khan peshawar"
+      ],
+      "city_en": "Peshawar",
+      "city_ur": "پشاور",
+      "province": "Khyber Pakhtunkhwa",
+      "latitude": 34.0067,
+      "longitude": 71.5736,
+      "categories": [
+        "mosque",
+        "mughal"
+      ],
+      "era_en": "Mughal Era",
+      "era_ur": "مغل دور",
+      "built_period": "1660–1670 (completed ~1670s)",
+      "builder_en": "Nawab Mahabat Khan bin Ali Mardan Khan (Governor of Peshawar)",
+      "builder_ur": "نواب مہابت خان (مغل گورنر پشاور)",
+      "architecture_style_en": "White-marble-and-fresco Mughal courtyard mosque",
+      "architecture_style_ur": "سفید سنگِ مرمر اور نقاشی والی مغل مسجد",
+      "material_en": "Brickwork, white marble cladding, and vivid interior floral frescoes",
+      "material_ur": "اینٹیں، سفید سنگِ مرمر اور اندرونی گلکاری نقاشی",
+      "famous_for_en": "Peshawar's iconic 17th-century Mughal mosque near Qissa Khwani Bazaar, renowned for delicate ceiling frescoes.",
+      "famous_for_ur": "قصہ خوانی بازار کے قریب سترہویں صدی کی تاریخی مسجد جو اپنی نفیس اندرونی نقاشی کے لیے مشہور ہے۔",
+      "summary_en": "Built in the 17th century in the heart of old Peshawar, Mahabat Khan Mosque is the city's finest Mughal architectural gem.",
+      "summary_ur": "اندرون پشاور میں سترہویں صدی میں تعمیر ہونے والی مسجد مہابت خان شہر کا سب سے خوبصورت مغل شاہکار ہے۔",
+      "description_en": "Surrounded by old goldsmith and bazaar lanes, the mosque opens onto a tranquil marble courtyard with a central ablution pool, three fluted white domes, and richly painted floral vaults inside.",
+      "description_ur": "اندرون شہر کے بازاروں میں گھری اس مسجد کا سفید صحن، وسطی حوض، تین گنبد اور نماز ہال کی گلکاری دل موہ لیتی ہے۔",
+      "facts_en": [
+        "Built around 1660–1670 under Mughal Governor Nawab Mahabat Khan.",
+        "Features two tall octagonal corner minarets and six smaller decorative turrets.",
+        "Interior prayer hall preserves intricate Mughal floral frescoes and calligraphy."
+      ],
+      "facts_ur": [
+        "1660 تا 1670 کے درمیان مغل گورنر مہابت خان کے دور میں بنی۔",
+        "دو بلند مینار اور چھ چھوٹے مینار اس کے حسن میں اضافہ کرتے ہیں۔",
+        "نماز ہال میں مغل دور کی رنگین نقاشی اور خطاطی محفوظ ہے۔"
+      ],
+      "audio_script_en": "Welcome to Mahabat Khan Mosque in Peshawar, Khyber Pakhtunkhwa. Built during 1660–1670 (completed ~1670s) under Nawab Mahabat Khan bin Ali Mardan Khan (Governor of Peshawar), it represents White-marble-and-fresco Mughal courtyard mosque. Built in the 17th century in the heart of old Peshawar, Mahabat Khan Mosque is the city's finest Mughal architectural gem. Peshawar's iconic 17th-century Mughal mosque near Qissa Khwani Bazaar, renowned for delicate ceiling frescoes.",
+      "audio_script_ur": "پشاور، Khyber Pakhtunkhwa میں واقع مسجد مہابت خان میں خوش آمدید۔ یہ 1660–1670 (completed ~1670s) کے دوران نواب مہابت خان (مغل گورنر پشاور) کے عہد میں تعمیر ہوا اور سفید سنگِ مرمر اور نقاشی والی مغل مسجد کا شاہکار ہے۔ اندرون پشاور میں سترہویں صدی میں تعمیر ہونے والی مسجد مہابت خان شہر کا سب سے خوبصورت مغل شاہکار ہے۔ قصہ خوانی بازار کے قریب سترہویں صدی کی تاریخی مسجد جو اپنی نفیس اندرونی نقاشی کے لیے مشہور ہے۔",
+      "timings_en": "Open daily around prayer times; dress modestly.",
+      "timings_ur": "نماز کے اوقات میں روزانہ کھلی رہتی ہے؛ باوقار لباس لازمی ہے۔",
+      "ticket_en": "Free entry.",
+      "ticket_ur": "داخلہ مفت ہے۔",
+      "how_to_reach_en": "Off Ander Shehr Bazaar near Chowk Yadgar / Qissa Khwani Bazaar, Peshawar.",
+      "how_to_reach_ur": "اندرون پشاور میں چوک یادگار اور قصہ خوانی بازار کے قریب اندر شہر بازار میں واقع۔",
+      "visiting_notes_en": "Timings: Open daily around prayer times; dress modestly. | Ticket: Free entry. | How to reach: Off Ander Shehr Bazaar near Chowk Yadgar / Qissa Khwani Bazaar, Peshawar.",
+      "visiting_notes_ur": "اوقات: نماز کے اوقات میں روزانہ کھلی رہتی ہے؛ باوقار لباس لازمی ہے۔ | ٹکٹ: داخلہ مفت ہے۔ | رسائی: اندرون پشاور میں چوک یادگار اور قصہ خوانی بازار کے قریب اندر شہر بازار میں واقع۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "mosque",
+          "caption_en": "Architectural plate of Mahabat Khan Mosque",
+          "caption_ur": "مسجد مہابت خان کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "mahabat-khan-mosque__history",
+          "place_id": "mahabat-khan-mosque",
+          "intent": "history",
+          "question_en": "Tell me about the history of Mahabat Khan Mosque.",
+          "question_ur": "مسجد مہابت خان کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Mahabat Khan Mosque",
+            "about Mahabat Khan Mosque",
+            "Mahabat Khan Mosque history",
+            "Mahabat Khan Mosque ki tareekh",
+            "Mahabat Khan Mosque kya hai",
+            "tell me about Mahabat Khan Mosque"
+          ],
+          "answer_en": "Built in the 17th century in the heart of old Peshawar, Mahabat Khan Mosque is the city's finest Mughal architectural gem. Surrounded by old goldsmith and bazaar lanes, the mosque opens onto a tranquil marble courtyard with a central ablution pool, three fluted white domes, and richly painted floral vaults inside.",
+          "answer_ur": "اندرون پشاور میں سترہویں صدی میں تعمیر ہونے والی مسجد مہابت خان شہر کا سب سے خوبصورت مغل شاہکار ہے۔ اندرون شہر کے بازاروں میں گھری اس مسجد کا سفید صحن، وسطی حوض، تین گنبد اور نماز ہال کی گلکاری دل موہ لیتی ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "mahabat-khan-mosque__built_in",
+          "place_id": "mahabat-khan-mosque",
+          "intent": "built_in",
+          "question_en": "When was Mahabat Khan Mosque built?",
+          "question_ur": "مسجد مہابت خان کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Mahabat Khan Mosque built",
+            "Mahabat Khan Mosque built year",
+            "Mahabat Khan Mosque kab bana",
+            "Mahabat Khan Mosque kab tameer hua",
+            "era of Mahabat Khan Mosque"
+          ],
+          "answer_en": "Mahabat Khan Mosque dates to 1660–1670 (completed ~1670s) (Mughal Era).",
+          "answer_ur": "مسجد مہابت خان کی تعمیر 1660–1670 (completed ~1670s) (مغل دور) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "mahabat-khan-mosque__builder",
+          "place_id": "mahabat-khan-mosque",
+          "intent": "builder",
+          "question_en": "Who built Mahabat Khan Mosque?",
+          "question_ur": "مسجد مہابت خان کس نے بنوایا؟",
+          "aliases": [
+            "who built Mahabat Khan Mosque",
+            "builder of Mahabat Khan Mosque",
+            "Mahabat Khan Mosque kis ne banwaya",
+            "who constructed Mahabat Khan Mosque"
+          ],
+          "answer_en": "Mahabat Khan Mosque is associated with: Nawab Mahabat Khan bin Ali Mardan Khan (Governor of Peshawar).",
+          "answer_ur": "مسجد مہابت خان کی تعمیر نواب مہابت خان (مغل گورنر پشاور) سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "mahabat-khan-mosque__famous_for",
+          "place_id": "mahabat-khan-mosque",
+          "intent": "famous_for",
+          "question_en": "What is Mahabat Khan Mosque famous for?",
+          "question_ur": "مسجد مہابت خان کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Mahabat Khan Mosque famous for",
+            "famous for Mahabat Khan Mosque",
+            "Mahabat Khan Mosque kyun mashhoor hai",
+            "highlights of Mahabat Khan Mosque"
+          ],
+          "answer_en": "Peshawar's iconic 17th-century Mughal mosque near Qissa Khwani Bazaar, renowned for delicate ceiling frescoes.",
+          "answer_ur": "قصہ خوانی بازار کے قریب سترہویں صدی کی تاریخی مسجد جو اپنی نفیس اندرونی نقاشی کے لیے مشہور ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "mahabat-khan-mosque__architecture",
+          "place_id": "mahabat-khan-mosque",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Mahabat Khan Mosque?",
+          "question_ur": "مسجد مہابت خان کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Mahabat Khan Mosque architecture",
+            "Mahabat Khan Mosque style",
+            "Mahabat Khan Mosque material",
+            "Mahabat Khan Mosque kis cheez se bana hai"
+          ],
+          "answer_en": "Style: White-marble-and-fresco Mughal courtyard mosque. Materials: Brickwork, white marble cladding, and vivid interior floral frescoes.",
+          "answer_ur": "طرزِ تعمیر: سفید سنگِ مرمر اور نقاشی والی مغل مسجد۔ تعمیراتی مواد: اینٹیں، سفید سنگِ مرمر اور اندرونی گلکاری نقاشی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "mahabat-khan-mosque__timings",
+          "place_id": "mahabat-khan-mosque",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Mahabat Khan Mosque?",
+          "question_ur": "مسجد مہابت خان کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Mahabat Khan Mosque timings",
+            "Mahabat Khan Mosque opening hours",
+            "Mahabat Khan Mosque kab khulta hai",
+            "when to visit Mahabat Khan Mosque"
+          ],
+          "answer_en": "Open daily around prayer times; dress modestly. (Last verified: 2026-12-01)",
+          "answer_ur": "نماز کے اوقات میں روزانہ کھلی رہتی ہے؛ باوقار لباس لازمی ہے۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "mahabat-khan-mosque__ticket",
+          "place_id": "mahabat-khan-mosque",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Mahabat Khan Mosque?",
+          "question_ur": "مسجد مہابت خان کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Mahabat Khan Mosque ticket",
+            "Mahabat Khan Mosque ticket price",
+            "Mahabat Khan Mosque entry fee",
+            "Mahabat Khan Mosque ka ticket"
+          ],
+          "answer_en": "Free entry. (Last verified: 2026-12-01)",
+          "answer_ur": "داخلہ مفت ہے۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "mahabat-khan-mosque__how_to_reach",
+          "place_id": "mahabat-khan-mosque",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Mahabat Khan Mosque?",
+          "question_ur": "مسجد مہابت خان کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Mahabat Khan Mosque",
+            "directions to Mahabat Khan Mosque",
+            "where is Mahabat Khan Mosque",
+            "Mahabat Khan Mosque kaise jayen",
+            "Mahabat Khan Mosque kahan hai"
+          ],
+          "answer_en": "Located in Peshawar, Khyber Pakhtunkhwa. Off Ander Shehr Bazaar near Chowk Yadgar / Qissa Khwani Bazaar, Peshawar.",
+          "answer_ur": "پشاور، Khyber Pakhtunkhwa میں واقع ہے۔ اندرون پشاور میں چوک یادگار اور قصہ خوانی بازار کے قریب اندر شہر بازار میں واقع۔",
+          "origin": "generated"
+        }
+      ]
+    },
+    {
+      "id": "bala-hisar-fort",
+      "slug": "bala-hisar-fort",
+      "pack_id": "kp-gandhara",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Bala Hisar Fort",
+      "name_ur": "قلعہ بالا حصار پشاور",
+      "aliases": [
+        "bala hisar peshawar",
+        "sumeragarh"
+      ],
+      "city_en": "Peshawar",
+      "city_ur": "پشاور",
+      "province": "Khyber Pakhtunkhwa",
+      "latitude": 34.0119,
+      "longitude": 71.5694,
+      "categories": [
+        "fort",
+        "durrani",
+        "sikh"
+      ],
+      "era_en": "Durrani, Sikh & Modern Eras (atop ancient mound)",
+      "era_ur": "درانی، سکھ اور جدید ادوار",
+      "built_period": "1747–1834 (ancient mound referenced by Xuanzang in 7th century CE)",
+      "builder_en": "Ahmad Shah Durrani / Taimur Shah Durrani; rebuilt 1834 by Hari Singh Nalwa",
+      "builder_ur": "احمد شاہ درانی اور تیمور شاہ درانی؛ 1834 میں سکھ عہد میں تعمیرِ نو",
+      "architecture_style_en": "Elevated red-brick citadel overlooking old Peshawar",
+      "architecture_style_ur": "بلند ٹیلے پر سرخ اینٹوں کا مضبوط قلعہ",
+      "material_en": "Kiln-baked red bricks and thick terraced battlements",
+      "material_ur": "پکی سرخ اینٹیں اور مضبوط فصیلیں",
+      "famous_for_en": "Towering brick fortress overlooking Peshawar city, serving as Frontier Corps headquarters with a heritage museum inside.",
+      "famous_for_ur": "پشاور شہر کے اوپر ایستادہ بلند سرخ قلعہ جو اس وقت فرنٹیئر کور کا ہیڈکوارٹر اور میوزیم رکھتا ہے۔",
+      "summary_en": "Rising on an ancient mound at the northwest edge of old Peshawar, Bala Hisar ('Elevated Fort') has guarded the city for centuries.",
+      "summary_ur": "قدیم پشاور کے کنارے ایک بلند ٹیلے پر قائم قلعہ بالا حصار صدیوں سے شہر کی حفاظت کا نشان رہا ہے۔",
+      "description_en": "Mentioned by Chinese pilgrim Xuanzang in 630 CE, later serving as the Durrani winter capital palace and rebuilt in brick in 1834, Bala Hisar now houses Frontier Corps KP HQ and a military heritage museum.",
+      "description_ur": "630 عیسوی میں چینی سیاح ہیون سانگ نے بھی اس ٹیلے کا ذکر کیا؛ درانی اور سکھ ادوار سے گزر کر اب یہاں ایف سی ہیڈکوارٹر اور میوزیم قائم ہے۔",
+      "facts_en": [
+        "Name 'Bala Hisar' means 'High Fort' in Persian/Dari.",
+        "Served as winter court under Timur Shah Durrani in the late 18th century.",
+        "Active military compound; public visits require prior official clearance/weekends arrangement."
+      ],
+      "facts_ur": [
+        "فارسی میں بالا حصار کے معنی 'بلند قلعہ' کے ہیں۔",
+        "اٹھارہویں صدی میں تیمور شاہ درانی کا سرمائی دربار رہا۔",
+        "عسکری احاطہ ہونے کے باعث اندرونی دورے کے لیے پیشگی اجازت درکار ہوتی ہے۔"
+      ],
+      "audio_script_en": "Welcome to Bala Hisar Fort in Peshawar, Khyber Pakhtunkhwa. Built during 1747–1834 (ancient mound referenced by Xuanzang in 7th century CE) under Ahmad Shah Durrani / Taimur Shah Durrani; rebuilt 1834 by Hari Singh Nalwa, it represents Elevated red-brick citadel overlooking old Peshawar. Rising on an ancient mound at the northwest edge of old Peshawar, Bala Hisar ('Elevated Fort') has guarded the city for centuries. Towering brick fortress overlooking Peshawar city, serving as Frontier Corps headquarters with a heritage museum inside.",
+      "audio_script_ur": "پشاور، Khyber Pakhtunkhwa میں واقع قلعہ بالا حصار پشاور میں خوش آمدید۔ یہ 1747–1834 (ancient mound referenced by Xuanzang in 7th century CE) کے دوران احمد شاہ درانی اور تیمور شاہ درانی؛ 1834 میں سکھ عہد میں تعمیرِ نو کے عہد میں تعمیر ہوا اور بلند ٹیلے پر سرخ اینٹوں کا مضبوط قلعہ کا شاہکار ہے۔ قدیم پشاور کے کنارے ایک بلند ٹیلے پر قائم قلعہ بالا حصار صدیوں سے شہر کی حفاظت کا نشان رہا ہے۔ پشاور شہر کے اوپر ایستادہ بلند سرخ قلعہ جو اس وقت فرنٹیئر کور کا ہیڈکوارٹر اور میوزیم رکھتا ہے۔",
+      "timings_en": "Exterior visible from GT Road; interior access only by prior official permission.",
+      "timings_ur": "جی ٹی روڈ سے بیرونی نظارہ ہر وقت؛ اندرونی دورے کے لیے پیشگی سرکاری اجازت ضروری ہے۔",
+      "ticket_en": "No public ticketing.",
+      "ticket_ur": "عوامی ٹکٹ کا نظام نہیں۔",
+      "how_to_reach_en": "On GT Road / Khyber Road at the northwest edge of Walled City Peshawar.",
+      "how_to_reach_ur": "پشاور میں جی ٹی روڈ پر اندرون شہر کے شمال مغربی کنارے پر واقع۔",
+      "visiting_notes_en": "Timings: Exterior visible from GT Road; interior access only by prior official permission. | Ticket: No public ticketing. | How to reach: On GT Road / Khyber Road at the northwest edge of Walled City Peshawar.",
+      "visiting_notes_ur": "اوقات: جی ٹی روڈ سے بیرونی نظارہ ہر وقت؛ اندرونی دورے کے لیے پیشگی سرکاری اجازت ضروری ہے۔ | ٹکٹ: عوامی ٹکٹ کا نظام نہیں۔ | رسائی: پشاور میں جی ٹی روڈ پر اندرون شہر کے شمال مغربی کنارے پر واقع۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "fort",
+          "caption_en": "Architectural plate of Bala Hisar Fort",
+          "caption_ur": "قلعہ بالا حصار پشاور کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "bala-hisar-fort__history",
+          "place_id": "bala-hisar-fort",
+          "intent": "history",
+          "question_en": "Tell me about the history of Bala Hisar Fort.",
+          "question_ur": "قلعہ بالا حصار پشاور کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Bala Hisar Fort",
+            "about Bala Hisar Fort",
+            "Bala Hisar Fort history",
+            "Bala Hisar Fort ki tareekh",
+            "Bala Hisar Fort kya hai",
+            "tell me about Bala Hisar Fort"
+          ],
+          "answer_en": "Rising on an ancient mound at the northwest edge of old Peshawar, Bala Hisar ('Elevated Fort') has guarded the city for centuries. Mentioned by Chinese pilgrim Xuanzang in 630 CE, later serving as the Durrani winter capital palace and rebuilt in brick in 1834, Bala Hisar now houses Frontier Corps KP HQ and a military heritage museum.",
+          "answer_ur": "قدیم پشاور کے کنارے ایک بلند ٹیلے پر قائم قلعہ بالا حصار صدیوں سے شہر کی حفاظت کا نشان رہا ہے۔ 630 عیسوی میں چینی سیاح ہیون سانگ نے بھی اس ٹیلے کا ذکر کیا؛ درانی اور سکھ ادوار سے گزر کر اب یہاں ایف سی ہیڈکوارٹر اور میوزیم قائم ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "bala-hisar-fort__built_in",
+          "place_id": "bala-hisar-fort",
+          "intent": "built_in",
+          "question_en": "When was Bala Hisar Fort built?",
+          "question_ur": "قلعہ بالا حصار پشاور کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Bala Hisar Fort built",
+            "Bala Hisar Fort built year",
+            "Bala Hisar Fort kab bana",
+            "Bala Hisar Fort kab tameer hua",
+            "era of Bala Hisar Fort"
+          ],
+          "answer_en": "Bala Hisar Fort dates to 1747–1834 (ancient mound referenced by Xuanzang in 7th century CE) (Durrani, Sikh & Modern Eras (atop ancient mound)).",
+          "answer_ur": "قلعہ بالا حصار پشاور کی تعمیر 1747–1834 (ancient mound referenced by Xuanzang in 7th century CE) (درانی، سکھ اور جدید ادوار) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "bala-hisar-fort__builder",
+          "place_id": "bala-hisar-fort",
+          "intent": "builder",
+          "question_en": "Who built Bala Hisar Fort?",
+          "question_ur": "قلعہ بالا حصار پشاور کس نے بنوایا؟",
+          "aliases": [
+            "who built Bala Hisar Fort",
+            "builder of Bala Hisar Fort",
+            "Bala Hisar Fort kis ne banwaya",
+            "who constructed Bala Hisar Fort"
+          ],
+          "answer_en": "Bala Hisar Fort is associated with: Ahmad Shah Durrani / Taimur Shah Durrani; rebuilt 1834 by Hari Singh Nalwa.",
+          "answer_ur": "قلعہ بالا حصار پشاور کی تعمیر احمد شاہ درانی اور تیمور شاہ درانی؛ 1834 میں سکھ عہد میں تعمیرِ نو سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "bala-hisar-fort__famous_for",
+          "place_id": "bala-hisar-fort",
+          "intent": "famous_for",
+          "question_en": "What is Bala Hisar Fort famous for?",
+          "question_ur": "قلعہ بالا حصار پشاور کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Bala Hisar Fort famous for",
+            "famous for Bala Hisar Fort",
+            "Bala Hisar Fort kyun mashhoor hai",
+            "highlights of Bala Hisar Fort"
+          ],
+          "answer_en": "Towering brick fortress overlooking Peshawar city, serving as Frontier Corps headquarters with a heritage museum inside.",
+          "answer_ur": "پشاور شہر کے اوپر ایستادہ بلند سرخ قلعہ جو اس وقت فرنٹیئر کور کا ہیڈکوارٹر اور میوزیم رکھتا ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "bala-hisar-fort__architecture",
+          "place_id": "bala-hisar-fort",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Bala Hisar Fort?",
+          "question_ur": "قلعہ بالا حصار پشاور کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Bala Hisar Fort architecture",
+            "Bala Hisar Fort style",
+            "Bala Hisar Fort material",
+            "Bala Hisar Fort kis cheez se bana hai"
+          ],
+          "answer_en": "Style: Elevated red-brick citadel overlooking old Peshawar. Materials: Kiln-baked red bricks and thick terraced battlements.",
+          "answer_ur": "طرزِ تعمیر: بلند ٹیلے پر سرخ اینٹوں کا مضبوط قلعہ۔ تعمیراتی مواد: پکی سرخ اینٹیں اور مضبوط فصیلیں۔",
+          "origin": "generated"
+        },
+        {
+          "id": "bala-hisar-fort__timings",
+          "place_id": "bala-hisar-fort",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Bala Hisar Fort?",
+          "question_ur": "قلعہ بالا حصار پشاور کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Bala Hisar Fort timings",
+            "Bala Hisar Fort opening hours",
+            "Bala Hisar Fort kab khulta hai",
+            "when to visit Bala Hisar Fort"
+          ],
+          "answer_en": "Exterior visible from GT Road; interior access only by prior official permission. (Last verified: 2026-12-01)",
+          "answer_ur": "جی ٹی روڈ سے بیرونی نظارہ ہر وقت؛ اندرونی دورے کے لیے پیشگی سرکاری اجازت ضروری ہے۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "bala-hisar-fort__ticket",
+          "place_id": "bala-hisar-fort",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Bala Hisar Fort?",
+          "question_ur": "قلعہ بالا حصار پشاور کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Bala Hisar Fort ticket",
+            "Bala Hisar Fort ticket price",
+            "Bala Hisar Fort entry fee",
+            "Bala Hisar Fort ka ticket"
+          ],
+          "answer_en": "No public ticketing. (Last verified: 2026-12-01)",
+          "answer_ur": "عوامی ٹکٹ کا نظام نہیں۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "bala-hisar-fort__how_to_reach",
+          "place_id": "bala-hisar-fort",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Bala Hisar Fort?",
+          "question_ur": "قلعہ بالا حصار پشاور کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Bala Hisar Fort",
+            "directions to Bala Hisar Fort",
+            "where is Bala Hisar Fort",
+            "Bala Hisar Fort kaise jayen",
+            "Bala Hisar Fort kahan hai"
+          ],
+          "answer_en": "Located in Peshawar, Khyber Pakhtunkhwa. On GT Road / Khyber Road at the northwest edge of Walled City Peshawar.",
+          "answer_ur": "پشاور، Khyber Pakhtunkhwa میں واقع ہے۔ پشاور میں جی ٹی روڈ پر اندرون شہر کے شمال مغربی کنارے پر واقع۔",
+          "origin": "generated"
+        }
+      ]
+    },
+    {
+      "id": "butkara-stupa",
+      "slug": "butkara-stupa",
+      "pack_id": "kp-gandhara",
+      "bundled": false,
+      "unesco": false,
+      "name_en": "Butkara Stupa (Butkara I)",
+      "name_ur": "بٹ کڑہ اسٹوپا سوات",
+      "aliases": [
+        "butkara swat",
+        "mingora stupa"
+      ],
+      "city_en": "Mingora (Swat)",
+      "city_ur": "مینگورہ (سوات)",
+      "province": "Khyber Pakhtunkhwa",
+      "latitude": 34.7756,
+      "longitude": 72.3619,
+      "categories": [
+        "archaeology",
+        "gandhara"
+      ],
+      "era_en": "Mauryan & Gandhara Eras (c. 3rd century BCE – 10th century CE)",
+      "era_ur": "موریہ اور گندھارا دور",
+      "built_period": "c. 3rd century BCE (rebuilt across five phases)",
+      "builder_en": "Attributed originally to Emperor Ashoka; expanded by Indo-Greek and Kushan rulers",
+      "builder_ur": "اشوکِ اعظم سے منسوب؛ انڈو گریک اور کشان دور میں توسیع",
+      "architecture_style_en": "Layered hemispherical Gandhara central stupa encircled by 200+ votive monuments",
+      "architecture_style_ur": "پانچ تہوں والا گندھارا مرکزی اسٹوپا اور دو سو سے زائد ذیلی اسٹوپے",
+      "material_en": "Schist masonry, soapstone, and Gandhara carved reliefs",
+      "material_ur": "شسٹ پتھر اور گندھارا تراشیدہ نقوش",
+      "famous_for_en": "Major Gandhara Buddhist sanctuary in Swat Valley yielding iconic sculptures now in Swat Museum.",
+      "famous_for_ur": "وادیِ سوات کا عظیم گندھارا مرکز جہاں سے دریافت شدہ مجسمے سوات میوزیم میں محفوظ ہیں۔",
+      "summary_en": "Near Mingora in Swat Valley, Butkara I reveals five successive rebuilds of an ancient Buddhist stupa dating back to the Mauryan period.",
+      "summary_ur": "مینگورہ سوات کے قریب واقع بٹ کڑہ اسٹوپا موریہ دور سے لے کر پانچ مختلف ادوار کی تعمیر کی تہوں کو ظاہر کرتا ہے۔",
+      "description_en": "Excavated carefully by Italian archaeologist Domenico Faccenna from 1956 onwards, the site surrounds a layered central stupa with more than 200 smaller votive stupas and shrines.",
+      "description_ur": "1956 کے بعد اطالوی ماہرینِ آثارِ قدیمہ کی کھدائی میں مرکزی اسٹوپے کے گرد دو سو سے زائد چھوٹے اسٹوپے اور منقش پتھر برآمد ہوئے۔",
+      "facts_en": [
+        "Earliest core dates back to the 3rd–2nd century BCE.",
+        "Expanded five times over the centuries, visible in exposed concentric masonry rings.",
+        "Rich sculptural finds are exhibited nearby at the Swat Museum."
+      ],
+      "facts_ur": [
+        "ابتدائی ڈھانچہ تیسری تا دوسری صدی قبل مسیح کا ہے۔",
+        "مختلف ادوار میں پانچ مرتبہ توسیع کی تہیں واضح نظر آتی ہیں۔",
+        "یہاں سے ملنے والے مجسمے قریب ہی سوات میوزیم میں موجود ہیں۔"
+      ],
+      "audio_script_en": "Welcome to Butkara Stupa (Butkara I) in Mingora (Swat), Khyber Pakhtunkhwa. Built during c. 3rd century BCE (rebuilt across five phases) under Attributed originally to Emperor Ashoka; expanded by Indo-Greek and Kushan rulers, it represents Layered hemispherical Gandhara central stupa encircled by 200+ votive monuments. Near Mingora in Swat Valley, Butkara I reveals five successive rebuilds of an ancient Buddhist stupa dating back to the Mauryan period. Major Gandhara Buddhist sanctuary in Swat Valley yielding iconic sculptures now in Swat Museum.",
+      "audio_script_ur": "مینگورہ (سوات)، Khyber Pakhtunkhwa میں واقع بٹ کڑہ اسٹوپا سوات میں خوش آمدید۔ یہ c. 3rd century BCE (rebuilt across five phases) کے دوران اشوکِ اعظم سے منسوب؛ انڈو گریک اور کشان دور میں توسیع کے عہد میں تعمیر ہوا اور پانچ تہوں والا گندھارا مرکزی اسٹوپا اور دو سو سے زائد ذیلی اسٹوپے کا شاہکار ہے۔ مینگورہ سوات کے قریب واقع بٹ کڑہ اسٹوپا موریہ دور سے لے کر پانچ مختلف ادوار کی تعمیر کی تہوں کو ظاہر کرتا ہے۔ وادیِ سوات کا عظیم گندھارا مرکز جہاں سے دریافت شدہ مجسمے سوات میوزیم میں محفوظ ہیں۔",
+      "timings_en": "Open daily during daylight hours.",
+      "timings_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے۔",
+      "ticket_en": "Nominal archaeological entry; verify locally (Swat Museum ticketed separately).",
+      "ticket_ur": "معمولی فیس؛ مقامی طور پر تصدیق کریں (سوات میوزیم کا ٹکٹ الگ ہوتا ہے)۔",
+      "how_to_reach_en": "In Mingora / Jambil valley edge, Swat, near Swat Museum.",
+      "how_to_reach_ur": "مینگورہ سوات میں سوات میوزیم کے قریب واقع۔",
+      "visiting_notes_en": "Timings: Open daily during daylight hours. | Ticket: Nominal archaeological entry; verify locally (Swat Museum ticketed separately). | How to reach: In Mingora / Jambil valley edge, Swat, near Swat Museum.",
+      "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا رہتا ہے۔ | ٹکٹ: معمولی فیس؛ مقامی طور پر تصدیق کریں (سوات میوزیم کا ٹکٹ الگ ہوتا ہے)۔ | رسائی: مینگورہ سوات میں سوات میوزیم کے قریب واقع۔",
+      "visiting_last_verified": "2026-12-01",
+      "images": [
+        {
+          "kind": "hero",
+          "url_or_path": null,
+          "motif": "stupa",
+          "caption_en": "Architectural plate of Butkara Stupa (Butkara I)",
+          "caption_ur": "بٹ کڑہ اسٹوپا سوات کا تعمیراتی خاکہ",
+          "credit": "Pakistani Panorama Vector Plate",
+          "licence": "CC-BY-4.0 (Project Illustration)",
+          "sort_order": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+          "url": "https://whc.unesco.org/en/statesparties/pk",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "dataset_version": 1,
+      "qa_items": [
+        {
+          "id": "butkara-stupa__history",
+          "place_id": "butkara-stupa",
+          "intent": "history",
+          "question_en": "Tell me about the history of Butkara Stupa (Butkara I).",
+          "question_ur": "بٹ کڑہ اسٹوپا سوات کی تاریخ کیا ہے؟",
+          "aliases": [
+            "history of Butkara Stupa",
+            "about Butkara Stupa",
+            "Butkara Stupa history",
+            "Butkara Stupa ki tareekh",
+            "Butkara Stupa kya hai",
+            "tell me about Butkara Stupa"
+          ],
+          "answer_en": "Near Mingora in Swat Valley, Butkara I reveals five successive rebuilds of an ancient Buddhist stupa dating back to the Mauryan period. Excavated carefully by Italian archaeologist Domenico Faccenna from 1956 onwards, the site surrounds a layered central stupa with more than 200 smaller votive stupas and shrines.",
+          "answer_ur": "مینگورہ سوات کے قریب واقع بٹ کڑہ اسٹوپا موریہ دور سے لے کر پانچ مختلف ادوار کی تعمیر کی تہوں کو ظاہر کرتا ہے۔ 1956 کے بعد اطالوی ماہرینِ آثارِ قدیمہ کی کھدائی میں مرکزی اسٹوپے کے گرد دو سو سے زائد چھوٹے اسٹوپے اور منقش پتھر برآمد ہوئے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "butkara-stupa__built_in",
+          "place_id": "butkara-stupa",
+          "intent": "built_in",
+          "question_en": "When was Butkara Stupa (Butkara I) built?",
+          "question_ur": "بٹ کڑہ اسٹوپا سوات کب تعمیر ہوا؟",
+          "aliases": [
+            "when was Butkara Stupa built",
+            "Butkara Stupa built year",
+            "Butkara Stupa kab bana",
+            "Butkara Stupa kab tameer hua",
+            "era of Butkara Stupa"
+          ],
+          "answer_en": "Butkara Stupa (Butkara I) dates to c. 3rd century BCE (rebuilt across five phases) (Mauryan & Gandhara Eras (c. 3rd century BCE – 10th century CE)).",
+          "answer_ur": "بٹ کڑہ اسٹوپا سوات کی تعمیر c. 3rd century BCE (rebuilt across five phases) (موریہ اور گندھارا دور) میں ہوئی۔",
+          "origin": "generated"
+        },
+        {
+          "id": "butkara-stupa__builder",
+          "place_id": "butkara-stupa",
+          "intent": "builder",
+          "question_en": "Who built Butkara Stupa (Butkara I)?",
+          "question_ur": "بٹ کڑہ اسٹوپا سوات کس نے بنوایا؟",
+          "aliases": [
+            "who built Butkara Stupa",
+            "builder of Butkara Stupa",
+            "Butkara Stupa kis ne banwaya",
+            "who constructed Butkara Stupa"
+          ],
+          "answer_en": "Butkara Stupa (Butkara I) is associated with: Attributed originally to Emperor Ashoka; expanded by Indo-Greek and Kushan rulers.",
+          "answer_ur": "بٹ کڑہ اسٹوپا سوات کی تعمیر اشوکِ اعظم سے منسوب؛ انڈو گریک اور کشان دور میں توسیع سے منسوب ہے۔",
+          "origin": "generated"
+        },
+        {
+          "id": "butkara-stupa__famous_for",
+          "place_id": "butkara-stupa",
+          "intent": "famous_for",
+          "question_en": "What is Butkara Stupa (Butkara I) famous for?",
+          "question_ur": "بٹ کڑہ اسٹوپا سوات کس لیے مشہور ہے؟",
+          "aliases": [
+            "what is Butkara Stupa famous for",
+            "famous for Butkara Stupa",
+            "Butkara Stupa kyun mashhoor hai",
+            "highlights of Butkara Stupa"
+          ],
+          "answer_en": "Major Gandhara Buddhist sanctuary in Swat Valley yielding iconic sculptures now in Swat Museum.",
+          "answer_ur": "وادیِ سوات کا عظیم گندھارا مرکز جہاں سے دریافت شدہ مجسمے سوات میوزیم میں محفوظ ہیں۔",
+          "origin": "generated"
+        },
+        {
+          "id": "butkara-stupa__architecture",
+          "place_id": "butkara-stupa",
+          "intent": "architecture",
+          "question_en": "What is the architecture and material of Butkara Stupa (Butkara I)?",
+          "question_ur": "بٹ کڑہ اسٹوپا سوات کا طرزِ تعمیر اور تعمیراتی سامان کیا ہے؟",
+          "aliases": [
+            "Butkara Stupa architecture",
+            "Butkara Stupa style",
+            "Butkara Stupa material",
+            "Butkara Stupa kis cheez se bana hai"
+          ],
+          "answer_en": "Style: Layered hemispherical Gandhara central stupa encircled by 200+ votive monuments. Materials: Schist masonry, soapstone, and Gandhara carved reliefs.",
+          "answer_ur": "طرزِ تعمیر: پانچ تہوں والا گندھارا مرکزی اسٹوپا اور دو سو سے زائد ذیلی اسٹوپے۔ تعمیراتی مواد: شسٹ پتھر اور گندھارا تراشیدہ نقوش۔",
+          "origin": "generated"
+        },
+        {
+          "id": "butkara-stupa__timings",
+          "place_id": "butkara-stupa",
+          "intent": "timings",
+          "question_en": "What are the visiting timings of Butkara Stupa (Butkara I)?",
+          "question_ur": "بٹ کڑہ اسٹوپا سوات کے سیر و سیاحت کے اوقات کیا ہیں؟",
+          "aliases": [
+            "Butkara Stupa timings",
+            "Butkara Stupa opening hours",
+            "Butkara Stupa kab khulta hai",
+            "when to visit Butkara Stupa"
+          ],
+          "answer_en": "Open daily during daylight hours. (Last verified: 2026-12-01)",
+          "answer_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "butkara-stupa__ticket",
+          "place_id": "butkara-stupa",
+          "intent": "ticket",
+          "question_en": "What is the ticket price for Butkara Stupa (Butkara I)?",
+          "question_ur": "بٹ کڑہ اسٹوپا سوات کا داخلہ ٹکٹ کتنا ہے؟",
+          "aliases": [
+            "Butkara Stupa ticket",
+            "Butkara Stupa ticket price",
+            "Butkara Stupa entry fee",
+            "Butkara Stupa ka ticket"
+          ],
+          "answer_en": "Nominal archaeological entry; verify locally (Swat Museum ticketed separately). (Last verified: 2026-12-01)",
+          "answer_ur": "معمولی فیس؛ مقامی طور پر تصدیق کریں (سوات میوزیم کا ٹکٹ الگ ہوتا ہے)۔ (آخری تصدیق: 2026-12-01)",
+          "origin": "generated"
+        },
+        {
+          "id": "butkara-stupa__how_to_reach",
+          "place_id": "butkara-stupa",
+          "intent": "how_to_reach",
+          "question_en": "How to reach Butkara Stupa (Butkara I)?",
+          "question_ur": "بٹ کڑہ اسٹوپا سوات کیسے پہنچا جا سکتا ہے؟",
+          "aliases": [
+            "how to reach Butkara Stupa",
+            "directions to Butkara Stupa",
+            "where is Butkara Stupa",
+            "Butkara Stupa kaise jayen",
+            "Butkara Stupa kahan hai"
+          ],
+          "answer_en": "Located in Mingora (Swat), Khyber Pakhtunkhwa. In Mingora / Jambil valley edge, Swat, near Swat Museum.",
+          "answer_ur": "مینگورہ (سوات)، Khyber Pakhtunkhwa میں واقع ہے۔ مینگورہ سوات میں سوات میوزیم کے قریب واقع۔",
+          "origin": "generated"
+        }
+      ]
+    }
+  ]
+}

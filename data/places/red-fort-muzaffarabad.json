@@ -1,0 +1,79 @@
+{
+  "id": "red-fort-muzaffarabad",
+  "slug": "red-fort-muzaffarabad",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Red Fort Muzaffarabad (Chak Fort)",
+  "name_ur": "لال قلعہ مظفرآباد",
+  "aliases": [
+    "muzaffarabad fort",
+    "chak fort",
+    "ruqaiya fort"
+  ],
+  "city_en": "Muzaffarabad",
+  "city_ur": "مظفرآباد",
+  "province": "Azad Kashmir",
+  "latitude": 34.3769,
+  "longitude": 73.4731,
+  "categories": [
+    "fort",
+    "mountain-heritage"
+  ],
+  "era_en": "16th–17th Century Chak & Bomba Eras",
+  "era_ur": "سولہویں تا سترہویں صدی کا چک دور",
+  "built_period": "1559–1646",
+  "builder_en": "Chak rulers of Kashmir; completed by Sultan Muzaffar Khan in 1646",
+  "builder_ur": "چک حکمران؛ 1646 میں سلطان مظفر خان نے مکمل کیا",
+  "architecture_style_en": "River-bend terraced stone fortress",
+  "architecture_style_ur": "دریائے نیلم کے موڑ پر پتھریلا قلعہ",
+  "material_en": "River cobbles, dressed stone, and lime mortar",
+  "material_ur": "دریائی پتھر، تراشیدہ پتھر اور چونا گارا",
+  "famous_for_en": "Fortress embracing a sharp bend of the Neelum River in Muzaffarabad.",
+  "famous_for_ur": "مظفرآباد میں دریائے نیلم کے خوبصورت موڑ پر قائم تاریخی قلعہ۔",
+  "summary_en": "Guarding a dramatic bend of the Neelum River, the Red Fort of Muzaffarabad dates back to the 16th–17th centuries.",
+  "summary_ur": "دریائے نیلم کے کنارے واقع لال قلعہ مظفرآباد سولہویں اور سترہویں صدی کی اہم کشمیری یادگار ہے۔",
+  "description_en": "Started by the Chak rulers in 1559 and finished by Sultan Muzaffar Khan (founder of Muzaffarabad) in 1646, the fort preserves step-down river terraces, battlements, and arched doorways.",
+  "description_ur": "1559 میں چک حکمرانوں کی شروع کردہ تعمیر 1646 میں مظفرآباد کے بانی سلطان مظفر خان نے مکمل کی؛ دریا کی طرف بنی سیڑھیاں اور برج اس کی پہچان ہیں۔",
+  "facts_en": [
+    "Completed in 1646 by Sultan Muzaffar Khan of the Bomba dynasty.",
+    "Surrounded on three sides by the Neelum (Kishanganga) River.",
+    "Restored following earthquake damage in 2005."
+  ],
+  "facts_ur": [
+    "1646 میں بمبہ خاندان کے سلطان مظفر خان نے مکمل کروایا۔",
+    "تین اطراف سے دریائے نیلم کا پانی اس کے نیچے بہتا ہے۔",
+    "2005 کے زلزلے کے بعد اس کی بحالی کا کام کیا گیا۔"
+  ],
+  "audio_script_en": "Welcome to Red Fort Muzaffarabad (Chak Fort) in Muzaffarabad, Azad Kashmir. Built during 1559–1646 under Chak rulers of Kashmir; completed by Sultan Muzaffar Khan in 1646, it represents River-bend terraced stone fortress. Guarding a dramatic bend of the Neelum River, the Red Fort of Muzaffarabad dates back to the 16th–17th centuries. Fortress embracing a sharp bend of the Neelum River in Muzaffarabad.",
+  "audio_script_ur": "مظفرآباد، Azad Kashmir میں واقع لال قلعہ مظفرآباد میں خوش آمدید۔ یہ 1559–1646 کے دوران چک حکمران؛ 1646 میں سلطان مظفر خان نے مکمل کیا کے عہد میں تعمیر ہوا اور دریائے نیلم کے موڑ پر پتھریلا قلعہ کا شاہکار ہے۔ دریائے نیلم کے کنارے واقع لال قلعہ مظفرآباد سولہویں اور سترہویں صدی کی اہم کشمیری یادگار ہے۔ مظفرآباد میں دریائے نیلم کے خوبصورت موڑ پر قائم تاریخی قلعہ۔",
+  "timings_en": "Open daily during daytime.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے۔",
+  "ticket_en": "Nominal entry fee; verify at gate.",
+  "ticket_ur": "معمولی داخلہ ٹکٹ؛ گیٹ پر معلوم کریں۔",
+  "how_to_reach_en": "In Muzaffarabad city near Naluchi / Chehla Bandi along the Neelum River.",
+  "how_to_reach_ur": "مظفرآباد شہر میں دریائے نیلم کے کنارے چہلہ بانڈی کے قریب واقع۔",
+  "visiting_notes_en": "Timings: Open daily during daytime. | Ticket: Nominal entry fee; verify at gate. | How to reach: In Muzaffarabad city near Naluchi / Chehla Bandi along the Neelum River.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا رہتا ہے۔ | ٹکٹ: معمولی داخلہ ٹکٹ؛ گیٹ پر معلوم کریں۔ | رسائی: مظفرآباد شہر میں دریائے نیلم کے کنارے چہلہ بانڈی کے قریب واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Red Fort Muzaffarabad (Chak Fort)",
+      "caption_ur": "لال قلعہ مظفرآباد کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

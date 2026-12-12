@@ -1,0 +1,79 @@
+{
+  "id": "katas-raj-temples",
+  "slug": "katas-raj-temples",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Katas Raj Temples",
+  "name_ur": "کٹاس راج مندر",
+  "aliases": [
+    "katas raj",
+    "satghara temples",
+    "katas chakwal"
+  ],
+  "city_en": "Chakwal",
+  "city_ur": "چکوال",
+  "province": "Punjab",
+  "latitude": 32.7236,
+  "longitude": 72.9508,
+  "categories": [
+    "temple",
+    "archaeology"
+  ],
+  "era_en": "Hindu Shahi & Medieval Eras",
+  "era_ur": "ہندو شاہی اور قرون وسطیٰ کا دور",
+  "built_period": "7th–10th centuries CE (with later additions)",
+  "builder_en": "Hindu Shahi rulers and regional patrons",
+  "builder_ur": "ہندو شاہی حکمران اور مقامی سرپرست",
+  "architecture_style_en": "Nagara-influenced Kashmiri/Salt Range stone temples around a sacred pond",
+  "architecture_style_ur": "مقدس تالاب کے گرد پتھر کے مندر",
+  "material_en": "Carved sandstone and brick masonry with lime plaster",
+  "material_ur": "تراشیدہ پتھر اور اینٹیں",
+  "famous_for_en": "A cluster of seven historic temples surrounding a sacred emerald pond in the Salt Range.",
+  "famous_for_ur": "کوہستانِ نمک میں ایک مقدس سبز تالاب کے گرد واقع سات قدیم مندروں کا مجموعہ۔",
+  "summary_en": "Set in the Salt Range hills near Chakwal, Katas Raj preserves ancient stone temples framing a revered spring-fed pond.",
+  "summary_ur": "چکوال کے قریب کوہستانِ نمک میں واقع کٹاس راج مندر ایک مقدس چشمے کے گرد قدیم تعمیرات کا مرکز ہے۔",
+  "description_en": "Known in classical texts as a major pilgrimage and scholarly site—where Al-Biruni also stayed while studying Sanskrit and measuring the Earth's circumference—the complex mixes Hindu Shahi shikhara towers with Sikh-era havelis.",
+  "description_ur": "یہاں البیرونی نے بھی قیام کر کے سنسکرت اور زمین کی پیمائش پر تحقیق کی؛ کمپلیکس میں ہندو شاہی مندر اور بعد کے ادوار کی حویلیاں شامل ہیں۔",
+  "facts_en": [
+    "The Satghara complex groups seven stone temples beside the sacred pond.",
+    "Scholar Al-Biruni worked near Nandana and Katas in the 11th century.",
+    "Protected heritage monument under Punjab Archaeology."
+  ],
+  "facts_ur": [
+    "ست گھرا کمپلیکس میں تالاب کے کنارے سات قدیم مندر ہیں۔",
+    "گیارہویں صدی میں البیرونی نے اسی خطے میں سائنسی تحقیق کی۔",
+    "محکمہ آثارِ قدیمہ پنجاب کے تحت محفوظ ورثہ ہے۔"
+  ],
+  "audio_script_en": "Welcome to Katas Raj Temples in Chakwal, Punjab. Built during 7th–10th centuries CE (with later additions) under Hindu Shahi rulers and regional patrons, it represents Nagara-influenced Kashmiri/Salt Range stone temples around a sacred pond. Set in the Salt Range hills near Chakwal, Katas Raj preserves ancient stone temples framing a revered spring-fed pond. A cluster of seven historic temples surrounding a sacred emerald pond in the Salt Range.",
+  "audio_script_ur": "چکوال، Punjab میں واقع کٹاس راج مندر میں خوش آمدید۔ یہ 7th–10th centuries CE (with later additions) کے دوران ہندو شاہی حکمران اور مقامی سرپرست کے عہد میں تعمیر ہوا اور مقدس تالاب کے گرد پتھر کے مندر کا شاہکار ہے۔ چکوال کے قریب کوہستانِ نمک میں واقع کٹاس راج مندر ایک مقدس چشمے کے گرد قدیم تعمیرات کا مرکز ہے۔ کوہستانِ نمک میں ایک مقدس سبز تالاب کے گرد واقع سات قدیم مندروں کا مجموعہ۔",
+  "timings_en": "Open daily during daytime; verify locally.",
+  "timings_ur": "روزانہ دن کے اوقات میں کھلا رہتا ہے؛ مقامی طور پر تصدیق کریں۔",
+  "ticket_en": "Nominal entry or free depending on current provincial rules; verify at gate.",
+  "ticket_ur": "معمولی فیس یا مفت؛ گیٹ پر تصدیق کریں۔",
+  "how_to_reach_en": "Near Choa Saidan Shah, Chakwal district; exit M-2 Motorway at Kallar Kahar.",
+  "how_to_reach_ur": "چوآ سیدن شاہ، ضلع چکوال کے قریب؛ ایم ٹو موٹروے کلر کہار انٹرچینج سے آسانی سے رسائی۔",
+  "visiting_notes_en": "Timings: Open daily during daytime; verify locally. | Ticket: Nominal entry or free depending on current provincial rules; verify at gate. | How to reach: Near Choa Saidan Shah, Chakwal district; exit M-2 Motorway at Kallar Kahar.",
+  "visiting_notes_ur": "اوقات: روزانہ دن کے اوقات میں کھلا رہتا ہے؛ مقامی طور پر تصدیق کریں۔ | ٹکٹ: معمولی فیس یا مفت؛ گیٹ پر تصدیق کریں۔ | رسائی: چوآ سیدن شاہ، ضلع چکوال کے قریب؛ ایم ٹو موٹروے کلر کہار انٹرچینج سے آسانی سے رسائی۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "temple",
+      "caption_en": "Architectural plate of Katas Raj Temples",
+      "caption_ur": "کٹاس راج مندر کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

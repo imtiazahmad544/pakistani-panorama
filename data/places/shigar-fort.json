@@ -1,0 +1,80 @@
+{
+  "id": "shigar-fort",
+  "slug": "shigar-fort",
+  "pack_id": "north-balochistan",
+  "bundled": false,
+  "unesco": false,
+  "name_en": "Shigar Fort (Fong-Khar)",
+  "name_ur": "شگر قلعہ (فونگ کھر)",
+  "aliases": [
+    "fong khar",
+    "shigar palace",
+    "serena shigar"
+  ],
+  "city_en": "Shigar",
+  "city_ur": "شگر",
+  "province": "Gilgit-Baltistan",
+  "latitude": 35.4258,
+  "longitude": 75.7444,
+  "categories": [
+    "fort",
+    "palace",
+    "mountain-heritage"
+  ],
+  "era_en": "17th Century Amacha Dynasty",
+  "era_ur": "سترہویں صدی کا اماچہ دور",
+  "built_period": "17th century (c. 1634)",
+  "builder_en": "Raja Hassan Khan of the Amacha Dynasty",
+  "builder_ur": "اماچہ خاندان کے راجہ حسن خان",
+  "architecture_style_en": "Balti boulder-perched fort-palace ('Palace on the Rock')",
+  "architecture_style_ur": "چٹان پر تعمیر شدہ بلتی قلعہ و محل (فونگ کھر)",
+  "material_en": "River stone, interlocking cedar timber cribbage, mud plaster, and carved walnut",
+  "material_ur": "دریائی پتھر، دیودار کے شہتیر اور منقش اخروٹ کی لکڑی",
+  "famous_for_en": "17th-century 'Palace on the Rock' restored into a UNESCO-recognized heritage museum and boutique lodge.",
+  "famous_for_ur": "سترہویں صدی کا 'چٹان پر محل' جو اب عالمی ایوارڈ یافتہ ورثہ میوزیم اور ہوٹل ہے۔",
+  "summary_en": "Built atop a massive boulder in Shigar Valley, Shigar Fort ('Fong-Khar') showcases centuries-old Balti royal architecture.",
+  "summary_ur": "وادیِ شگر میں ایک دیو ہیکل چٹان پر بنایا گیا شگر قلعہ (فونگ کھر) بلتی شاہی فنِ تعمیر کا شاہکار ہے۔",
+  "description_en": "Known in Balti as Fong-Khar ('Palace on the Rock'), the 400-year-old fort of the Amacha Rajas was conserved by the Aga Khan Cultural Service into an assembly hall museum, gardens, and heritage hotel.",
+  "description_ur": "بلتی زبان میں 'فونگ کھر' کہلانے والا چار سو سالہ قلعہ آغا خان کلچرل سروس کی بحالی کے بعد میوزیم، باغات اور ورثہ رہائش گاہ بن چکا ہے۔",
+  "facts_en": [
+    "Constructed in the early 17th century on top of an ancient boulder.",
+    "Winner of the 2006 UNESCO Asia-Pacific Heritage Award of Excellence.",
+    "Steps from the 14th-century Amburiq Mosque."
+  ],
+  "facts_ur": [
+    "سترہویں صدی کے اوائل میں ایک عظیم چٹان پر تعمیر ہوا۔",
+    "2006 میں یونیسکو ایشیا پیسیفک تحفظِ ورثہ ایوارڈ حاصل کیا۔",
+    "چودہویں صدی کی امبوریق مسجد سے چند قدم کے فاصلے پر ہے۔"
+  ],
+  "audio_script_en": "Welcome to Shigar Fort (Fong-Khar) in Shigar, Gilgit-Baltistan. Built during 17th century (c. 1634) under Raja Hassan Khan of the Amacha Dynasty, it represents Balti boulder-perched fort-palace ('Palace on the Rock'). Built atop a massive boulder in Shigar Valley, Shigar Fort ('Fong-Khar') showcases centuries-old Balti royal architecture. 17th-century 'Palace on the Rock' restored into a UNESCO-recognized heritage museum and boutique lodge.",
+  "audio_script_ur": "شگر، Gilgit-Baltistan میں واقع شگر قلعہ (فونگ کھر) میں خوش آمدید۔ یہ 17th century (c. 1634) کے دوران اماچہ خاندان کے راجہ حسن خان کے عہد میں تعمیر ہوا اور چٹان پر تعمیر شدہ بلتی قلعہ و محل (فونگ کھر) کا شاہکار ہے۔ وادیِ شگر میں ایک دیو ہیکل چٹان پر بنایا گیا شگر قلعہ (فونگ کھر) بلتی شاہی فنِ تعمیر کا شاہکار ہے۔ سترہویں صدی کا 'چٹان پر محل' جو اب عالمی ایوارڈ یافتہ ورثہ میوزیم اور ہوٹل ہے۔",
+  "timings_en": "Daytime museum/garden visits open daily.",
+  "timings_ur": "میوزیم اور باغات روزانہ دن کے اوقات میں کھلے رہتے ہیں۔",
+  "ticket_en": "Museum tour ticket for non-staying visitors; verify at reception.",
+  "ticket_ur": "سیاحوں کے لیے میوزیم ٹکٹ استقبالیہ پر دستیاب ہے؛ نرخ معلوم کریں۔",
+  "how_to_reach_en": "In Shigar town, ~32 km north of Skardu along the Shigar River.",
+  "how_to_reach_ur": "سکردو سے دریائے شگر کے کنارے تقریباً 32 کلومیٹر شمال میں شگر میں واقع۔",
+  "visiting_notes_en": "Timings: Daytime museum/garden visits open daily. | Ticket: Museum tour ticket for non-staying visitors; verify at reception. | How to reach: In Shigar town, ~32 km north of Skardu along the Shigar River.",
+  "visiting_notes_ur": "اوقات: میوزیم اور باغات روزانہ دن کے اوقات میں کھلے رہتے ہیں۔ | ٹکٹ: سیاحوں کے لیے میوزیم ٹکٹ استقبالیہ پر دستیاب ہے؛ نرخ معلوم کریں۔ | رسائی: سکردو سے دریائے شگر کے کنارے تقریباً 32 کلومیٹر شمال میں شگر میں واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "fort",
+      "caption_en": "Architectural plate of Shigar Fort (Fong-Khar)",
+      "caption_ur": "شگر قلعہ (فونگ کھر) کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

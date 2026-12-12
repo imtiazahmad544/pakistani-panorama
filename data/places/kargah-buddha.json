@@ -1,0 +1,79 @@
+{
+  "id": "kargah-buddha",
+  "slug": "kargah-buddha",
+  "pack_id": null,
+  "bundled": true,
+  "unesco": false,
+  "name_en": "Kargah Buddha Rock Carving",
+  "name_ur": "کارگاہ بدھ کا چٹانی مجسمہ",
+  "aliases": [
+    "kargah buddha gilgit",
+    "yashani rock"
+  ],
+  "city_en": "Gilgit",
+  "city_ur": "گلگت",
+  "province": "Gilgit-Baltistan",
+  "latitude": 35.9108,
+  "longitude": 74.245,
+  "categories": [
+    "archaeology",
+    "gandhara",
+    "mountain-heritage"
+  ],
+  "era_en": "c. 7th Century CE",
+  "era_ur": "ساتویں صدی عیسوی",
+  "built_period": "c. 7th century CE",
+  "builder_en": "Ancient Buddhist patrons of Greater Gilgit / Patola Shahi era",
+  "builder_ur": "قدیم پٹولا شاہی / بدھ مت دور کے فنکار",
+  "architecture_style_en": "Monumental cliff-face high-relief Buddha carving",
+  "architecture_style_ur": "پہاڑی چٹان پر تراشیدہ بلند مجسمہ",
+  "material_en": "Carved directly into living granite cliff face",
+  "material_ur": "قدرتی گرینائٹ چٹان میں براہِ راست تراشیدہ",
+  "famous_for_en": "50-foot standing Buddha relief carved high into a cliff face overlooking Kargah Nullah.",
+  "famous_for_ur": "کارگاہ نالے کے اوپر چٹان میں تراشا گیا تقریباً 50 فٹ بلند بدھ کا مجسمہ۔",
+  "summary_en": "Just west of Gilgit town, the 7th-century Kargah Buddha stands carved nearly 50 feet tall into a steep cliff wall.",
+  "summary_ur": "گلگت شہر سے مغرب میں واقع ساتویں صدی عیسوی کا کارگاہ بدھ چٹان میں تراشا گیا ایک عظیم تاریخی مجسمہ ہے۔",
+  "description_en": "Positioned beside ancient Silk Road routes linking Kashmir, Baltistan, and Central Asia, the site also yielded famous birch-bark Gilgit Manuscripts nearby in 1931.",
+  "description_ur": "قدیم شاہراہِ ریشم کے راستے پر واقع اس مقام کے قریب 1931 میں معروف 'گلگت مخطوطات' بھی دریافت ہوئے تھے۔",
+  "facts_en": [
+    "Carved around the 7th century CE in standing abhaya-mudra posture.",
+    "Stands roughly 15 metres (50 feet) high on the rock wall.",
+    "Nearby Naupur excavations uncovered the famed Gilgit Buddhist manuscripts."
+  ],
+  "facts_ur": [
+    "ساتویں صدی عیسوی کے قریب چٹان پر تراشا گیا۔",
+    "تقریباً 15 میٹر (50 فٹ) بلندی رکھتا ہے۔",
+    "قریب ہی 1931 میں معروف گلگت مخطوطات دریافت ہوئے۔"
+  ],
+  "audio_script_en": "Welcome to Kargah Buddha Rock Carving in Gilgit, Gilgit-Baltistan. Built during c. 7th century CE under Ancient Buddhist patrons of Greater Gilgit / Patola Shahi era, it represents Monumental cliff-face high-relief Buddha carving. Just west of Gilgit town, the 7th-century Kargah Buddha stands carved nearly 50 feet tall into a steep cliff wall. 50-foot standing Buddha relief carved high into a cliff face overlooking Kargah Nullah.",
+  "audio_script_ur": "گلگت، Gilgit-Baltistan میں واقع کارگاہ بدھ کا چٹانی مجسمہ میں خوش آمدید۔ یہ c. 7th century CE کے دوران قدیم پٹولا شاہی / بدھ مت دور کے فنکار کے عہد میں تعمیر ہوا اور پہاڑی چٹان پر تراشیدہ بلند مجسمہ کا شاہکار ہے۔ گلگت شہر سے مغرب میں واقع ساتویں صدی عیسوی کا کارگاہ بدھ چٹان میں تراشا گیا ایک عظیم تاریخی مجسمہ ہے۔ کارگاہ نالے کے اوپر چٹان میں تراشا گیا تقریباً 50 فٹ بلند بدھ کا مجسمہ۔",
+  "timings_en": "Visible from the road/viewpoint during daylight hours.",
+  "timings_ur": "دن کی روشنی میں سڑک اور ویو پوائنٹ سے دیکھا جا سکتا ہے۔",
+  "ticket_en": "Free viewing.",
+  "ticket_ur": "مشاہدہ مفت ہے۔",
+  "how_to_reach_en": "About 10 km west of central Gilgit along Kargah Nullah road.",
+  "how_to_reach_ur": "گلگت شہر سے تقریباً 10 کلومیٹر مغرب میں کارگاہ نالہ روڈ پر واقع۔",
+  "visiting_notes_en": "Timings: Visible from the road/viewpoint during daylight hours. | Ticket: Free viewing. | How to reach: About 10 km west of central Gilgit along Kargah Nullah road.",
+  "visiting_notes_ur": "اوقات: دن کی روشنی میں سڑک اور ویو پوائنٹ سے دیکھا جا سکتا ہے۔ | ٹکٹ: مشاہدہ مفت ہے۔ | رسائی: گلگت شہر سے تقریباً 10 کلومیٹر مغرب میں کارگاہ نالہ روڈ پر واقع۔",
+  "visiting_last_verified": "2026-12-01",
+  "images": [
+    {
+      "kind": "hero",
+      "url_or_path": null,
+      "motif": "stupa",
+      "caption_en": "Architectural plate of Kargah Buddha Rock Carving",
+      "caption_ur": "کارگاہ بدھ کا چٹانی مجسمہ کا تعمیراتی خاکہ",
+      "credit": "Pakistani Panorama Vector Plate",
+      "licence": "CC-BY-4.0 (Project Illustration)",
+      "sort_order": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Department of Archaeology and Museums / UNESCO Heritage Records",
+      "url": "https://whc.unesco.org/en/statesparties/pk",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "dataset_version": 1
+}

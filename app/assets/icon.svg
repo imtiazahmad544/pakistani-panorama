@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0F4C3A"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#C59B27" stroke-width="10" opacity="0.85"/>
+  <!-- Crescent & Dome Silhouette -->
+  <path d="M136 352 H376 V318 H348 V246 C348 188 308 142 256 122 C204 142 164 188 164 246 V318 H136 Z" fill="#F8F6F1"/>
+  <path d="M214 352 V264 C214 236 232 216 256 206 C280 216 298 236 298 264 V352 Z" fill="#0F4C3A"/>
+  <!-- Gold Finial & Crescent -->
+  <rect x="252" y="84" width="8" height="40" fill="#C59B27"/>
+  <circle cx="256" cy="76" r="14" fill="#C59B27"/>
+  <circle cx="262" cy="73" r="11" fill="#0F4C3A"/>
+</svg>
