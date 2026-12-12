@@ -20,9 +20,9 @@ environment as applicable. Never paste keys into chat or source code.
 | Name | Where | Purpose |
 |---|---|---|
 | `GEMINI_API_KEY` | backend only | image recognition |
-| `GEMINI_MODEL` | backend | default `gemini-2.5-flash` |
+| `GEMINI_MODEL` | backend | default `gemini-3.5-flash-lite` |
 | `GROQ_API_KEY` | backend only | chatbot guide |
-| `GROQ_MODEL` | backend | default `llama-3.3-70b-versatile` |
+| `GROQ_MODEL` | backend | default `openai/gpt-oss-20b` |
 | `GOOGLE_MAPS_API_KEY` | backend | restricted Maps JS key, served via `/api/v1/maps/config` |
 | `APP_SHARED_SECRET` | backend | strong random string for install-token signing |
 | `BACKEND_BASE_URL` | APK build input / app Settings | public HTTPS backend URL |

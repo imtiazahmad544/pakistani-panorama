@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 ROOT_DIR = Path(__file__).resolve().parent.parent.parent
@@ -22,9 +23,9 @@ class Settings(BaseSettings):
 
     # AI providers — Gemini = image recognition ONLY, Groq = chatbot ONLY
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-2.5-flash"
+    gemini_model: str = "gemini-3.5-flash-lite"
     groq_api_key: str = ""
-    groq_model: str = "llama-3.3-70b-versatile"
+    groq_model: str = "openai/gpt-oss-20b"
 
     # Restricted Google Maps JS key served only to authenticated map config clients
     google_maps_api_key: str = ""
@@ -42,6 +43,13 @@ class Settings(BaseSettings):
     max_image_bytes: int = 2 * 1024 * 1024  # 2 MB
     provider_timeout_seconds: float = 25.0
     cors_origins: str = "*"
+
+    @field_validator("gemini_model", "groq_model", mode="before")
+    @classmethod
+    def _clean_model_name(cls, value):
+        if isinstance(value, str):
+            return value.strip().removesuffix("\n").strip()
+        return value
 
     # --- API key pools (auto-detected rotation) ---------------------------
     # First key: GEMINI_API_KEY; 2nd and beyond: GEMINI_API_KEY_1, _2, ...
