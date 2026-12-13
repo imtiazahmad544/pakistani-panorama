@@ -35,7 +35,7 @@ def main(page: ft.Page) -> None:
     page.theme_mode = ft.ThemeMode.LIGHT
 
     picker = ft.FilePicker()
-    page.overlay.append(picker)
+    page.services.append(picker)
 
     ui: dict = {"busy": False, "error": "", "photo_bytes": None, "photo_name": "",
                 "chat_busy": False, "audio_playing": False}
