@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 import sqlite3
+import tempfile
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
@@ -16,9 +17,29 @@ SEED_FILE = Path(__file__).resolve().parent.parent / "assets" / "seed" / "places
 
 
 def default_db_path() -> Path:
-    data_dir = Path(os.environ.get("PANORAMA_APP_DATA_DIR", Path.home() / ".pakistani_panorama"))
-    data_dir.mkdir(parents=True, exist_ok=True)
-    return data_dir / "panorama_client.db"
+    # On Android Path.home() is /data (not writable). Flet provides the
+    # app-private storage dir via FLET_APP_STORAGE_DATA.
+    candidates = [
+        os.environ.get("PANORAMA_APP_DATA_DIR"),
+        os.environ.get("FLET_APP_STORAGE_DATA"),
+        str(Path.home() / ".pakistani_panorama"),
+        str(Path(tempfile.gettempdir()) / "pakistani_panorama"),
+    ]
+    last_error = None
+    for candidate in candidates:
+        if not candidate:
+            continue
+        data_dir = Path(candidate)
+        try:
+            data_dir.mkdir(parents=True, exist_ok=True)
+            probe = data_dir / ".write_test"
+            probe.write_text("ok", encoding="utf-8")
+            probe.unlink(missing_ok=True)
+            return data_dir / "panorama_client.db"
+        except OSError as exc:
+            last_error = exc
+            continue
+    raise RuntimeError(f"No writable app data directory found: {last_error}")
 
 
 class ClientDB:
