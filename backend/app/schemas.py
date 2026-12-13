@@ -89,7 +89,7 @@ class RecognizedContext(BaseModel):
 
 class ChatTurn(BaseModel):
     role: Literal["user", "assistant"]
-    text: str = Field(min_length=1, max_length=1200)
+    text: str = Field(min_length=1, max_length=6000)
 
 
 class ChatRequest(BaseModel):
