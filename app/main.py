@@ -35,8 +35,7 @@ def main(page: ft.Page) -> None:
     page.theme_mode = ft.ThemeMode.LIGHT
 
     picker = ft.FilePicker()
-    launcher = ft.UrlLauncher()
-    page.overlay.extend([picker, launcher])
+    page.overlay.append(picker)
 
     ui: dict = {"busy": False, "error": "", "photo_bytes": None, "photo_name": "",
                 "chat_busy": False, "audio_playing": False}
@@ -267,7 +266,7 @@ def main(page: ft.Page) -> None:
 
         def directions(p):
             async def _open():
-                await launcher.launch_url(build_directions_url(
+                page.launch_url(build_directions_url(
                     p["latitude"], p["longitude"], p.get("name_en", "")))
             page.run_task(_open)
 
@@ -480,7 +479,7 @@ def main(page: ft.Page) -> None:
 
         def directions(e):
             async def _open():
-                await launcher.launch_url(build_directions_url(
+                page.launch_url(build_directions_url(
                     p["latitude"], p["longitude"], p.get("name_en", "")))
             page.run_task(_open)
 
