@@ -135,7 +135,11 @@ def chat_with_guide(
     elif req.recognized is not None:
         place_context = build_place_context_from_recognized(req.recognized)
 
-    messages = build_messages(place_context, req.history, question, language=req.language)
+    catalog_context = ""
+    if not place_context:
+        rows = session.exec(select(Place)).all()
+        catalog_context = "\n".join(f"- {r.name_en} ({r.city_en}, {r.province})" for r in rows)
+    messages = build_messages(place_context, req.history, question, catalog_context=catalog_context, language=req.language)
 
     if stream:
         def sse_gen() -> Iterator[str]:

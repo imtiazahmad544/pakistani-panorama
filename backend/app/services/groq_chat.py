@@ -58,12 +58,22 @@ def build_messages(
     history: list[ChatTurn],
     question: str,
     language: str = "en",
+    catalog_context: str = "",
 ) -> list[dict[str, str]]:
     context_block = (
         "Verified facts for this place. Use only these for timings/tickets; "
         "if unsure, say you are not sure.\n" + place_context
         if place_context
-        else "General Pakistan heritage mode. No specific monument selected."
+        else (
+            "General Pakistan heritage mode. No specific monument selected.\n"
+            "VERIFIED CATALOGUE (the ONLY places you may name or recommend):\n"
+            + catalog_context
+            + "\nRules: Never name, recommend, or describe any place that is not in the "
+            "verified catalogue above. If the user asks about a city or place with no "
+            "catalogue entry, clearly say it is not in the app catalogue and you cannot "
+            "verify places there; suggest the nearest catalogue places instead. "
+            "Never invent forts, mosques, timings, tickets, or histories."
+        )
     )
     if language == "ur":
         context_block += "\nUser interface language is Urdu; reply clearly in Urdu or Roman Urdu matching the user's message."
@@ -146,7 +156,7 @@ def complete_groq_answer(messages: list[dict[str, str]], pool=None) -> str:
                 resp = client.chat.completions.create(
                     model=settings.groq_model,
                     messages=messages,
-                    temperature=0.4,
+                    temperature=0.2,
                     max_completion_tokens=1600,
                     extra_body={"reasoning_effort": "low"},
                     stream=False,
@@ -185,7 +195,7 @@ def stream_groq_answer(messages: list[dict[str, str]], pool=None) -> Iterator[st
             stream = client.chat.completions.create(
                 model=settings.groq_model,
                 messages=messages,
-                temperature=0.4,
+                temperature=0.2,
                 max_completion_tokens=1600,
                 extra_body={"reasoning_effort": "low"},
                 stream=True,
